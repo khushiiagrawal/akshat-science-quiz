@@ -1,0 +1,297 @@
+Chapter - 6
+Control and Coordination
+
+---
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. Which of the following statements is correct about receptors?**
+(a) Gustatory receptors detect taste while olfactory receptors detect smell
+(b) Both gustatory and olfactory receptors detect smell
+(c) Auditory receptors detect smell and olfactory receptors detect taste
+(d) Olfactory receptors detect taste and gustatory receptors smell
+
+* **ANSWER: a (Gustatory receptors detect taste while olfactory receptors detect smell)**
+
+**Q.2. Cerebellum is situated in ___________.**
+(a) fore brain
+(b) midbrain
+(c) hindbrain
+(d) partly in A and B each
+
+* **ANSWER: c (hindbrain)**
+
+**Q.3. In a synapse, chemical signal is transmitted from:**
+(a) dendritic end of one neuron to axonal end of another neuron
+(b) axon to cell body of the same neuron
+(c) cell body to axonal end of the same neuron
+(d) axonal end of one neuron to dendritic end of another neuron
+
+* **ANSWER: d (axonal end of one neuron to dendritic end of another neuron)**
+
+**Q.4. A doctor advised a person to take an injection of insulin because:**
+(a) His blood pressure was low
+(b) His heart was beating slowly
+(c) He was suffering from goitre
+(d) His sugar level in blood was high
+
+* **ANSWER: d (His sugar level in blood was high)**
+
+**Q.5. Which is the correct sequence of the components of a reflex arc?**
+(a) Receptors → Muscles → Sensory neuron → Motor neuron → Spinal cord
+(b) Receptors → Motor neuron → Spinal cord → Sensory neuron → Muscle
+(c) Receptors → Spinal cord → Sensory neuron → Motor neuron → Muscle
+(d) Receptors → Sensory neuron → Spinal cord → Motor neuron → Muscle
+
+* **ANSWER: d (Receptors → Sensory neuron → Spinal cord → Motor neuron → Muscle)**
+
+**Q.6. In reflex action, the reflex arc is formed by:**
+(a) Muscles → receptor → brain
+(b) Muscles → effector → brain
+(c) Receptor → spinal cord → muscles
+(d) Spinal cord → receptor → muscles
+
+* **ANSWER: c (Receptor → spinal cord → muscles)**
+
+**Q.7. Posture and balance of the body is controlled by:**
+(a) cerebrum
+(b) cerebellum
+(c) medulla
+(d) pons
+
+* **ANSWER: b (cerebellum)**
+
+**Q.8. Damage of cerebellum will mostly affect the career of:**
+(a) architect
+(b) teacher
+(c) librarian
+(d) athlete
+
+* **ANSWER: d (athlete)**
+* *Explanation: The cerebellum controls voluntary motor movements, posture, balance, and coordination, which are most critical for an athlete.*
+
+**Q.9. The movement of shoot towards light is:**
+(a) geotropism
+(b) hydrotropism
+(c) chemotropism
+(d) phototropism
+
+* **ANSWER: d (phototropism)**
+
+**Q.10. The substance that triggers the fall of mature leaves and fruits from plants is due to:**
+(a) Auxin
+(b) Gibberellins
+(c) Cytokinin
+(d) Abscisic acid
+
+* **ANSWER: d (Abscisic acid)**
+
+**Q.11. Which of the following is not associated with growth of plant?**
+(a) Auxin
+(b) Gibberellins
+(c) Cytokinins
+(d) Abscisic acid
+
+* **ANSWER: d (Abscisic acid)**
+* *Explanation: Abscisic acid is a growth inhibitor, whereas the others are growth promoters.*
+
+**Q.12. The plant hormone which is essential for cell division is:**
+(a) Ethylene
+(b) Auxin
+(c) Gibberellin
+(d) Cytokinin
+
+* **ANSWER: d (Cytokinin)**
+
+**Q.13. Choose the incorrect statement about insulin:**
+(a) It is produced from pancreas
+(b) It regulates growth and development of the body
+(c) It regulates blood sugar level
+(d) Insufficient secretion of insulin will cause diabetes
+
+* **ANSWER: b (It regulates growth and development of the body)**
+* *Explanation: Growth and development are primarily regulated by Growth Hormone (from the pituitary gland) and Thyroxine (from the thyroid gland), not insulin.*
+
+**Q.14. The gap between two neurons is known as:**
+(a) synapse
+(b) synopsis
+(c) impulse
+(d) synaptic node
+
+* **ANSWER: a (synapse)**
+
+**Q.15. The shape of guard cells changes due to change in the:**
+(a) protein composition of cells
+(b) temperature of cells
+(c) amount of water in cells
+(d) position of nucleus in the cells
+
+* **ANSWER: c (amount of water in cells)**
+
+**Q.16. The substance that accelerates the growth in the stem is:**
+(a) auxin
+(b) cytokinin
+(c) enzyme
+(d) vitamin
+
+* **ANSWER: a (auxin)**
+
+**Q.17. The growth of pollen tubes towards ovules is due to:**
+(a) hydrotropism
+(b) chemotropism
+(c) geotropism
+(d) phototropism
+
+* **ANSWER: b (chemotropism)**
+
+**Q.18. In a synapse, chemical signal is transmitted from:**
+*(Note: Duplicate of Q.3)*
+(a) dendritic end of one neuron to axonal end of another neuron
+(b) axon to cell body of the same neuron
+(c) cell body to axonal end of the same neuron
+(d) axonal end of one neuron to dendritic end of another neuron
+
+* **ANSWER: d (axonal end of one neuron to dendritic end of another neuron)**
+
+**Q.19. The substance that triggers the fall of mature leaves and fruits from plants is due to:**
+*(Note: Duplicate of Q.10)*
+(a) auxin
+(b) gibberellin
+(c) abscisic acid
+(d) cytokinin
+
+* **ANSWER: c (abscisic acid)**
+
+**Q.20. Growth hormone is produced in ___________.**
+(a) hypothalamus
+(b) pituitary
+(c) pancreas
+(d) thyroid
+
+* **ANSWER: b (pituitary)**
+
+---
+
+### **ASSERTION AND REASON TYPE QUESTIONS**
+
+**Directions:** Following questions consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**1. Assertion (A):** Insulin regulates blood sugar level.
+**Reason (R):** Insufficient secretion of insulin will cause diabetes.
+
+* **ANSWER: a**
+
+**2. Assertion (A):** A growing plant appears to bend towards the direction of light.
+**Reason (R):** The plant hormone auxin diffuses towards the shady side of the root/shoot.
+
+* **ANSWER: a**
+
+**3. Assertion (A):** The effect of auxin hormone on the growth of root is exactly opposite to that on a stem.
+**Reason (R):** Auxin hormone increases the rate of growth in root and decreases the rate of growth in stem.
+
+* **ANSWER: c** *(Explanation: Reason is false. It is the exact opposite: Auxin INCREASES growth in the stem and INHIBITS growth in the root).*
+
+**4. Assertion (A):** The use of iodised salt prevents risk of goitre.
+**Reason (R):** Iodised salt provides iodine needed by thyroid gland to make sufficient thyroxin for our body.
+
+* **ANSWER: a**
+
+**5. Assertion (A):** The brain is also known as the central nervous system.
+**Reason (R):** Central nervous system controls and regulates the voluntary actions.
+
+* **ANSWER: d** *(Explanation: Assertion is false; the Central Nervous System consists of BOTH the brain and the spinal cord, not just the brain).*
+
+**6. Assertion (A):** Animals can react to stimuli in different ways.
+**Reason (R):** All animals have a nervous system and an endocrine system involving hormones.
+
+* **ANSWER: a**
+
+**7. Assertion (A):** A receptor is a specialized group of cells in a sense organ that perceive a particular type of stimulus.
+**Reason (R):** Different sense organs have different receptors for detecting stimuli.
+
+* **ANSWER: b**
+
+---
+
+### **CASE STUDY QUESTIONS**
+
+#### **Case Study 1**
+
+The human brain is a 3-pound (1.4-kilogram) mass of jelly-like fats and tissues—yet it's the most complex of all known living structures. The human brain is more complex than any other known structure in the universe. Weighing in at three pounds, on average, this spongy mass of fat and protein is made up of two overarching types of cells—called glia and neurons—and it contains many billions of each. Neurons are notable for their branch-like projections called axons and dendrites, which gather and transmit electrochemical signals. Different types of glial cells provide physical protection to neurons and help keep them, and the brain, healthy. Together, this complex network of cells gives rise to every aspect of our shared humanity. We could not breathe, play, love, or remember without the brain.
+
+**Q.1. Animals such as elephants, dolphins, and whales actually have larger brains, but humans have the most developed cerebrum. It's packed to capacity inside our skulls and is highly folded. Why is our brain highly folded?**
+
+* **ANSWER:** To increase the surface area of the brain to receive sensory impulses from various receptors, interpret the sensory information with the information that is stored in the brain, and respond accordingly.
+
+**Q.2. Which among these is NOT a function of the cerebrum?**
+(a) Thinking
+(b) Memory
+(c) Posture
+(d) Reasoning
+
+* **ANSWER: c (Posture)** *(Explanation: Posture is controlled by the cerebellum in the hindbrain).*
+
+**Q.3. Which among these protects our brain?**
+(I) Neurotransmitter
+(II) Cerebrospinal fluid
+(III) Meninges
+(IV) Grey matter
+(a) I and II only
+(b) II and III only
+(c) I and IV only
+(d) III and IV only
+
+* **ANSWER: b (II and III only - Cerebrospinal fluid and Meninges)**
+
+#### **Case Study 2**
+
+All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.
+
+**Q.1. Humans respond to changes in their surrounding environment. The changes are known as:**
+(a) reactions
+(b) stimuli
+(c) receptors
+(d) impulses
+
+* **ANSWER: b (stimuli)**
+
+**Q.2. You close your eyes when your friend points a torchlight towards your eye. Which sensory organ is involved?**
+(a) Skin
+(b) Eyes
+(c) Ears
+(d) Nose
+
+* **ANSWER: b (Eyes)**
+
+**Q.3. A baby cries when it hears thunder. What is the stimulus that is involved?**
+(a) sound
+(b) light
+(c) touch
+(d) pain
+
+* **ANSWER: a (sound)**
+
+**Q.4. Based on the situations below, which situations show a human responding to stimuli?**
+I - A boy pulls his hand when touching a hot object.
+II - A girl is reading a book.
+III - A girl closes her ear when hearing thunder.
+IV - A boy is walking to school.
+(a) I and II
+(b) II and IV
+(c) I and III
+(d) III and IV
+
+* **ANSWER: c (I and III)**
+
+**Q.5. A response is:**
+(a) The resting state of an organism
+(b) The internal condition of the body
+(c) A reaction to a change in the environment
+(d) A specialized nerve cell
+
+* **ANSWER: c (A reaction to a change in the environment)**
+

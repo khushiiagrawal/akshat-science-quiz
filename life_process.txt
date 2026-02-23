@@ -1,0 +1,453 @@
+Chapter - 5 Life Processes
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. The breakdown of pyruvate to give carbon dioxide, water and energy takes place in:**
+(a) cytoplasm.
+(b) mitochondria.
+(c) chloroplast.
+(d) nucleus.
+
+* **ANSWER: b (mitochondria)**
+
+**Q.2. In which of the following groups of organisms, food materials are broken down outside the body and absorbed?**
+(a) Mushroom, green plants, Amoeba
+(b) Yeast, mushroom, bread mould
+(c) Paramecium, Amoeba, Cuscuta
+(d) Cuscuta, lice, tapeworm
+
+* **ANSWER: b (Yeast, mushroom, bread mould)**
+
+**Q.3. Which of the following statements about the autotrophs is incorrect?**
+(a) They synthesise carbohydrates from carbon dioxide and water in the presence of sunlight and chlorophyll
+(b) They store carbohydrates in the form of starch
+(c) They convert carbon dioxide and water into carbohydrates in the absence of sunlight
+(d) They constitute the first trophic level in food chains
+
+* **ANSWER: c (They convert carbon dioxide and water into carbohydrates in the absence of sunlight)**
+
+**Q.4. The opening and closing of the stomatal pore depends upon:**
+(a) Oxygen
+(b) Temperature
+(c) water in the guard cells
+(d) concentration of CO2
+
+* **ANSWER: c (water in the guard cells)**
+
+**Q.5. Choose the correct path of urine in our body:**
+(a) kidney → ureter → urethra → urinary bladder
+(b) kidney → urinary bladder → urethra → ureter
+(c) kidney → ureters → urinary bladder → urethra
+(d) urinary bladder → kidney → ureter → urethra
+
+* **ANSWER: c (kidney → ureters → urinary bladder → urethra)**
+
+**Q.6. Which of the equations show correct conversion of CO2 and H2O into carbohydrates in plants?**
+*(Note: The options were missing in the original text. Here is the correct equation)*:
+
+* **ANSWER: **
+
+**Q.7. In normal expiration, the diaphragm is:**
+(a) Arched
+(b) Flattened
+(c) Perforated
+(d) None of these
+
+* **ANSWER: a (Arched)**
+
+**Q.8. How is food transported from phloem to the tissues according to plants’ needs?**
+(a) food is transported along with the water in the plant’s body.
+(b) food is transported in only one direction like water in the plant body through xylem.
+(c) food is transported from a region with low concentration to higher concentration.
+(d) food is transported from a region where it is produced to other parts of the plants.
+
+* **ANSWER: d (food is transported from a region where it is produced to other parts of the plants)**
+
+**Q.9. The correct pathway of blood in circulatory system is:**
+(a) atria → ventricles → arteries → veins
+(b) ventricles → atria → veins → arteries
+(c) ventricles → veins → arteries → atria
+(d) veins → ventricles → atria → arteries
+
+* **ANSWER: a (atria → ventricles → arteries → veins)**
+
+**Q.10. Which of the following events in the mouth cavity will be affected if salivary amylase is lacking in the saliva?**
+(a) Starch breaking down into sugars.
+(b) Proteins breaking down into amino acids.
+(c) Absorption of vitamins.
+(d) Fats breaking down into fatty acids and glycerol.
+
+* **ANSWER: a (Starch breaking down into sugars)**
+
+**Q.11. Full form of ATP?**
+(a) Adenosine Triphosphate
+(b) Adenosine Tetraphosphate
+(c) Adenine Triphosphate
+(d) Adinosine Tripolymer
+
+* **ANSWER: a (Adenosine Triphosphate)**
+
+**Q.12. Name the substances whose build up in the muscles during vigorous physical exercise may cause cramps?**
+(a) Ethanol + Carbon dioxide + Energy
+(b) Lactic acid + Energy
+(c) Carbon dioxide + Water + Energy
+(d) Pyruvate
+
+* **ANSWER: b (Lactic acid + Energy)**
+
+**Q.13. Why blood is red?**
+(a) due to presence of oxygen
+(b) due to presence of haemoglobin
+(c) due to presence of CO2
+(d) due to presence of WBC
+
+* **ANSWER: b (due to presence of haemoglobin)**
+
+**Q.14. Single circulation, i.e., blood flows through the heart only once during one cycle of passage through the body, is exhibited by which of the following:**
+(a) hyla, rana, draco
+(b) whale, dolphin, turtle
+(c) labeo, chameleon, salamander
+(d) hippocampus, exocoetus, anabas
+
+* **ANSWER: d (hippocampus, exocoetus, anabas)** *(Explanation: These are all types of fishes, which have a two-chambered heart and exhibit single circulation).*
+
+**Q.15. The autotrophic mode of nutrition requires:**
+(a) carbon dioxide and water.
+(b) chlorophyll.
+(c) sunlight.
+(d) all of the above
+
+* **ANSWER: d (all of the above)**
+
+**Q.16. Identify the correct path of urine in the human body.**
+(a) Kidney → urinary bladder → urethra → ureter
+(b) Urinary bladder → ureter → kidney → urethra
+(c) Kidney → ureter → urethra → urinary bladder
+(d) Kidney → ureter → urinary bladder → urethra
+
+* **ANSWER: d (Kidney → ureter → urinary bladder → urethra)**
+
+**Q.17. Chyme is:**
+(a) Digestive enzyme secreted by stomach.
+(b) Hormone secreted by islets of Pancreas
+(c) food which enters into the intestine from the stomach.
+(d) Part of bile juice which stores in gall bladder
+
+* **ANSWER: c (food which enters into the intestine from the stomach)**
+
+**Q.18. Water absorption in plants can be increased by keeping the potted plants:**
+(a) in the shade
+(b) in dim light
+(c) under the fan
+(d) covered with a polythene bag
+
+* **ANSWER: c (under the fan)** *(Explanation: Increased air movement increases the rate of transpiration, which in turn increases water absorption from the roots).*
+
+**Q.19. Which is the correct sequence of parts in the human alimentary canal?**
+(a) Mouth → stomach → small intestine → oesophagus → large intestine
+(b) Mouth → oesophagus → stomach → large intestine → small intestine
+(c) Mouth → stomach → oesophagus → small intestine → large intestine
+(d) Mouth → oesophagus → stomach → small intestine → large intestine
+
+* **ANSWER: d (Mouth → oesophagus → stomach → small intestine → large intestine)**
+
+**Q.20. Coagulation of blood in a cut or wound is brought about by:**
+(a) plasma
+(b) platelets
+(c) WBC
+(d) RBC
+
+* **ANSWER: b (platelets)**
+
+---
+
+### **ASSERTION AND REASON QUESTIONS**
+
+**Directions:** Following questions consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**1. Assertion (A):** Diffusion does not meet high energy requirements of multi-cellular organisms.
+**Reason (R):** Diffusion is a fast process but occurs at the surface of the body.
+
+* **ANSWER: c** *(Reason is false; diffusion is a very slow process).*
+
+**2. Assertion (A):** Kidneys perform a dual function in our body.
+**Reason (R):** Selective reabsorption occurs in the glomerulus.
+
+* **ANSWER: c** *(Reason is false; selective reabsorption occurs in the tubular part of the nephron, not the glomerulus).*
+
+**3. Assertion (A):** Mammals have double circulation.
+**Reason (R):** Higher energy need due to endothermy (warm blooded).
+
+* **ANSWER: a**
+
+**4. Assertion (A):** The purpose of making urine is to filter out undigested food from intestine.
+**Reason (R):** Kidneys filter the waste and produce urine.
+
+* **ANSWER: d** *(Assertion is false; urine filters nitrogenous waste from the blood, not undigested food from the intestine).*
+
+**5. Assertion (A):** Arteries always carry oxygenated blood.
+**Reason (R):** Arteries transport blood from the heart to different parts of the body.
+
+* **ANSWER: d** *(Assertion is false; the pulmonary artery carries deoxygenated blood).*
+
+**6. Assertion (A):** The inner lining of the small intestine has numerous finger-like projections called villi.
+**Reason (R):** The villi increase the surface area for absorption.
+
+* **ANSWER: a**
+
+**7. Assertion (A):** Photosynthesis takes place in green parts of the plants.
+**Reason (R):** Photosynthesis always takes place in leaves.
+
+* **ANSWER: c** *(Reason is false; photosynthesis can also take place in green stems).*
+
+**8. Assertion (A):** Ureters are the tubes which carry urine from kidneys to the bladder.
+**Reason (R):** Urine is stored in the urethra.
+
+* **ANSWER: c** *(Reason is false; urine is stored in the urinary bladder, not the urethra).*
+
+**9. Assertion (A):** Tracheal cartilage is present in the throat.
+**Reason (R):** The larynx plays an important role in human speech.
+
+* **ANSWER: b**
+
+**10. Assertion (A):** During transpiration the evaporating water carries away heat energy.
+**Reason (R):** Due to water loss the osmotic pressure inside leaves increases.
+
+* **ANSWER: b** *(Both statements are true, but R does not explain why evaporation causes cooling).*
+
+**11. Assertion (A):** In a healthy adult, the initial filtrate in the kidneys is about 180 L daily, but the actual volume excreted is only a litre a day.
+**Reason (R):** Most of the filtrate is lost from the body in the form of sweat.
+
+* **ANSWER: c** *(Reason is false; most of the filtrate is reabsorbed back into the blood).*
+
+---
+
+### **CASE STUDY QUESTIONS**
+
+#### **Case Study 1**
+
+There is a range of strategies by which the food is taken in and used by the organisms in heterotrophic nutrition. Some organism breakdown the food material outside the body and then absorb it. Others take in whole material and break it down inside their bodies. What can be taken in and broken down depends on the body design and functioning. Some others derive nutrition from plants and animals without killing them.
+
+**Q.1. Organisms which derive nutrition from plants and animals without killing them are:**
+(1) Parasites
+(2) Saprophytes
+(3) Heterotrophs
+(4) Autotrophs
+
+* **ANSWER: 1 (Parasites)**
+
+**Q.2. In which part of amoeba are complex food particles broken down into simpler ones?**
+(1) Cytoplasm
+(2) Pseudopodia
+(3) Nucleus
+(4) Food vacuole
+
+* **ANSWER: 4 (Food vacuole)**
+
+**Q.3. Which of the following is an example of a saprotroph?**
+(1) Cuscuta
+(2) Sugarcane
+(3) Bread mould
+(4) Amoeba
+
+* **ANSWER: 3 (Bread mould)**
+
+**Q.4. Taking in whole material and breaking it down inside the body is:**
+(1) Parasitic nutrition
+(2) Holozoic nutrition
+(3) Saprophytic nutrition
+(4) Symbiosis
+
+* **ANSWER: 2 (Holozoic nutrition)**
+
+**Q.5. Heterotrophic nutrition involves:**
+(1) Production of simple sugar from inorganic compounds
+(2) Utilisation of chemical energy to prepare food
+(3) Utilisation of energy obtained by plants
+(4) All of these
+
+* **ANSWER: 3 (Utilisation of energy obtained by plants)**
+
+#### **Case Study 2**
+
+Rishi experienced muscular cramps during the training session for his upcoming football match. Mr. Sen, his coach advised him on a schedule of some aerobic exercises to overcome his problem of muscular cramps. Rishi followed his coach’s advice and did not face the problem of muscular cramps again during his match.
+
+**Q.1. Which life process is depicted by the above passage?**
+(a) Respiration
+(b) Digestion
+(c) Nutrition
+(d) Excretion
+
+* **ANSWER: a (Respiration)**
+
+**Q.2. Lack of oxygen in muscles often leads to cramps due to:**
+(a) Conversion of pyruvate to ethanol
+(b) Conversion of glucose to pyruvate
+(c) Conversion of pyruvate to glucose
+(d) Conversion of pyruvate to lactic acid
+
+* **ANSWER: d (Conversion of pyruvate to lactic acid)**
+
+**Q.3. Lactic acid is produced by ________ respiration in yeast.**
+*(Note: Yeast primarily produces ethanol during anaerobic respiration, but lactic acid bacteria produce lactic acid. Assuming the question aims for the type of respiration):*
+(a) aerobic
+(b) anaerobic
+(c) oxidative
+(d) none of these
+
+* **ANSWER: b (anaerobic)**
+
+**Q.4. Why is there an increase in lactic acid concentration in the blood at the beginning of the exercise?**
+(a) Lack of oxygen
+(b) Excess of oxygen
+(c) Lack of carbon dioxide
+(d) Excess of carbon dioxide
+
+* **ANSWER: a (Lack of oxygen)**
+
+**Q.5. What else can be done for quick relief from muscular cramps?**
+(a) Massage
+(b) By applying heating pad or an ice pack
+(c) Painkillers
+(d) All of these
+
+* **ANSWER: d (All of these)**
+
+#### **Case Study 3**
+
+Blood transports food and waste materials in our bodies. It consists of plasma as a fluid medium. A pumping organ is required to push the blood around. The blood flows through the chambers of the organ in a specific manner and direction. While flowing throughout the body, blood exerts a pressure against the wall of a vessel.
+
+**Q.1. Which life process is depicted by the above passage?**
+(a) Respiration
+(b) Digestion
+(c) Transportation
+(d) Excretion
+
+* **ANSWER: c (Transportation)**
+
+**Q.2. Name the blood pumping organ.**
+(a) Lungs
+(b) Heart
+(c) Kidney
+(d) Liver
+
+* **ANSWER: b (Heart)**
+
+**Q.3. Oxygenated blood from lungs enters the left atrium through ...........**
+(a) Vena cava
+(b) Pulmonary artery
+(c) Pulmonary vein
+(d) Aorta
+
+* **ANSWER: c (Pulmonary vein)**
+
+**Q.4. Deoxygenated blood leaves the right ventricle through ..........**
+(a) Vena cava
+(b) Pulmonary artery
+(c) Pulmonary vein
+(d) Aorta
+
+* **ANSWER: b (Pulmonary artery)**
+
+**Q.5. Which of the following statements is true about the heart?**
+(i) It is a hollow muscular organ.
+(ii) It is a four chambered having three atria and one ventricle.
+(iii) It has different chambers to prevent the oxygen-rich blood from mixing with the blood containing carbon dioxide.
+(iv) Arteries always carry blood away from the heart.
+(a) (i) and (ii)
+(b) (ii) and (iii)
+(c) (i), (ii) and (iii)
+(d) (i), (iii) and (iv)
+
+* **ANSWER: d ((i), (iii) and (iv))**
+
+#### **Case Study 4**
+
+Amoeba is an animal having no fixed shape. It ingests food particles by formation of temporary finger-like projections. The food vacuole inside amoeba breaks down the food into small and soluble molecules. The digested food is thrown out by the amoeba by the rupture of cell membrane and it goes on for the search of next food particle.
+
+**Q.1. Which type of organism is Amoeba?**
+(a) Unicellular
+(b) Microscopic
+(c) Multicellular
+(d) Both a and b
+
+* **ANSWER: d (Both a and b)**
+
+**Q.2. What are the temporary projections made in amoeba called?**
+(a) walking legs
+(b) limbs
+(c) Pseudopodia
+(d) None of the above
+
+* **ANSWER: c (Pseudopodia)**
+
+**Q.3. What type of nutrition is followed by amoeba?**
+(a) Parasitic
+(b) Holozoic
+(c) Saprotrophic
+(d) Autotrophic
+
+* **ANSWER: b (Holozoic)**
+
+**Q.4. The process of throwing out of undigested food in Amoeba is called:**
+(a) Egestion
+(b) Digestion
+(c) Nutrition
+(d) None of the above
+
+* **ANSWER: a (Egestion)**
+
+**Q.5. Give an example of an organism which follows the same mode of nutrition as amoeba.**
+(a) Vertebrates
+(b) Fungi
+(c) Tapeworm
+(d) Cuscuta plants
+
+* **ANSWER: a (Vertebrates)** *(Explanation: Humans and other vertebrates also follow holozoic nutrition).*
+
+#### **Case Study 5**
+
+Our body needs to remove the wastes that build up from cell activities and from digestion. If these wastes are not removed, then our cells can stop working and we can get very sick. The organs of excretory system consist of a pair of kidneys, a pair of ureters, a urinary bladder and a urethra. Each kidney is made up of nearly one million complex tubular structures called nephrons. The formation of urine involves various processes that take place in the different parts of the nephrons. Each nephron consists of a cup-shaped upper end called Bowman’s capsule containing a bunch of capillaries called glomerulus. Bowman’s capsule leads to tubular structure, proximal convoluted tubule, loop of Henle and distal convoluted tubule which ultimately join the collecting tubule.
+
+**Q.1. The following substances are the excretory products in animals. Choose the least toxic form.**
+(1) Urea
+(2) Uric acid
+(3) Ammonia
+(4) All of these
+
+* **ANSWER: 2 (Uric acid)**
+
+**Q.2. Glomerular filtrate is first collected by:**
+(1) Distal convoluted tubule
+(2) proximal convoluted tubule
+(3) Bowman’s capsule space
+(4) loop of Henle
+
+* **ANSWER: 3 (Bowman’s capsule space)**
+
+**Q.3. The outline of principal events of urination is given below in random order.**
+I) stretch receptors on the wall of urinary bladder send signals to the CNS.
+II) The bladder fills with urine and become distended.
+III) Micturition (voiding out urine)
+IV) CNS passes on motor messages to initiate the contraction of smooth muscles of bladder and simultaneous relaxation of urethral sphincter.
+**The correct sequence of the events is:**
+(1) I → II → III → IV
+(2) IV → III → II → I
+(3) II → I → IV → III
+(4) III → II → I → IV
+
+* **ANSWER: 3 (II → I → IV → III)**
+
+**Q.4. Urine formation occurs through:**
+(1) Ultrafiltration, reabsorption, secretion.
+(2) Secretion, osmosis, ultrafiltration and reabsorption.
+(3) Only filtration and absorption.
+(4) Only osmosis and secretion.
+
+* **ANSWER: 1 (Ultrafiltration, reabsorption, secretion)**
+

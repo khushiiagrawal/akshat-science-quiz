@@ -1,0 +1,285 @@
+Chapter - 4
+Carbon and Its Compounds
+
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. Pentane has the molecular formula C5H12. It has:**
+(a) 5 covalent bonds
+(b) 12 covalent bonds
+(c) 16 covalent bonds
+(d) 17 covalent bonds
+
+* **ANSWER: c (16 covalent bonds)**
+* *Explanation: Pentane has 4 carbon-carbon (C-C) single bonds and 12 carbon-hydrogen (C-H) bonds. 4 + 12 = 16.*
+
+**Q.2. Identify the unsaturated compounds from the following:**
+(i) Propane (ii) Propene (iii) Propyne (iv) Chloropropane
+(a) (i) and (ii)
+(b) (ii) and (iv)
+(c) (iii) and (iv)
+(d) (ii) and (iii)
+
+* **ANSWER: d ((ii) and (iii))**
+* *Explanation: Unsaturated hydrocarbons contain double or triple bonds. Propene has a double bond (-ene) and propyne has a triple bond (-yne).*
+
+**Q.3. In which of the following compounds, —OH is the functional group?**
+(a) Butanone
+(b) Butanol
+(c) Butanoic acid
+(d) Butanal
+
+* **ANSWER: b (Butanol)**
+
+**Q.4. The hetero atoms present in CH3-CH2-O-CH2-CH2-Cl are:**
+(i) oxygen (ii) carbon (iii) hydrogen (iv) chlorine
+(a) (i) and (ii)
+(b) (ii) and (iii)
+(c) (iii) and (iv)
+(d) (i) and (iv)
+
+* **ANSWER: d ((i) and (iv))**
+* *Explanation: A heteroatom is any atom in an organic molecule that is not carbon or hydrogen. Here, oxygen and chlorine are the heteroatoms.*
+
+**Q.5. Oils on treating with hydrogen in the presence of palladium or nickel catalyst forms fats. This is an example of:**
+(a) addition reaction
+(b) substitution reaction
+(c) displacement reaction
+(d) oxidation reaction
+
+* **ANSWER: a (addition reaction)**
+
+**Q.6. The carbon exist in the atmosphere in the form of:**
+(a) Carbon monoxide only
+(b) Carbon monoxide in traces and carbon dioxide
+(c) carbon dioxide only
+(d) coal
+
+* **ANSWER: b (Carbon monoxide in traces and carbon dioxide)**
+
+**Q.7. Buckminsterfullerene is an allotropic form of:**
+(a) phosphorus
+(b) sulphur
+(c) carbon
+(d) tin
+
+* **ANSWER: c (carbon)**
+
+**Q.8. The functional group present in propanal is:**
+(a) -OH
+(b) -COOH
+(c) -CO-
+(d) -CHO
+
+* **ANSWER: d (-CHO)**
+* *Explanation: The suffix "-al" indicates an aldehyde, which corresponds to the -CHO functional group.*
+
+**Q.9. When vegetable oil is treated with hydrogen in the presence of nickel or (Palladium) as a catalyst, it forms vegetable ghee. This process shows:**
+(a) Anodising reaction
+(b) Substitution reaction
+(c) Displacement reaction
+(d) Addition reaction
+
+* **ANSWER: d (Addition reaction)**
+
+**Q.10. The number of structural isomers for alkane with a molecular weight 72 is:**
+(a) 2
+(b) 3
+(c) 4
+(d) 5
+
+* **ANSWER: b (3)**
+* *Explanation: An alkane with a molecular weight of 72 is Pentane (C5H12). Pentane has 3 structural isomers: n-pentane, isopentane, and neopentane.*
+
+**Q.11. Which of the following is incorrectly matched?**
+(a) Vinegar → carboxylic acid
+(b) C2H6 → alkane
+(c) Ethanol → alcohol
+(d) Methanol → ketone
+
+* **ANSWER: d (Methanol → ketone)**
+* *Explanation: Methanol is an alcohol, not a ketone.*
+
+**Q.12. While cooking, if bottom of the vessel is getting blackened on the outside, it means that:**
+(a) The food is not cooked properly
+(b) The fuel is not burning properly
+(c) The fuel is wet
+(d) The fuel is burning completely
+
+* **ANSWER: b (The fuel is not burning properly)**
+
+**Q.13. The chemical reaction shows the addition of chlorine gas to hydrocarbon in the presence of sunlight.**
+CHCl3 + Cl2 → CCl4 + HCl
+**How does chlorine react to a hydrocarbon compound in the presence of sunlight?**
+(a) it adds hydrogen into the compound
+(b) it adds an oxygen atom into the compound
+(c) it substitutes hydrogen atom from the compound
+(d) it breaks double and triple bonds into a single bond
+
+* **ANSWER: c (it substitutes hydrogen atom from the compound)**
+
+**Q.14. A carbon compound contains two atoms of carbon. Which name should the carbon compound bear?**
+(a) Butane
+(b) Ethane
+(c) Methane
+(d) Propane
+
+* **ANSWER: b (Ethane)**
+
+**Q.15. The electronic configuration of an element is found to be 2, 4. How many bonds can one carbon atom form in a compound?**
+(a) 1
+(b) 2
+(c) 4
+(d) 6
+
+* **ANSWER: c (4)**
+
+---
+
+### **CASE STUDY BASED QUESTIONS**
+
+#### **Case Study 1**
+
+The compounds which have the same molecular formula but differ from each other in physical or chemical properties are called isomers and the phenomenon is called isomerism. When the isomerism is due to difference in the arrangement of atoms within the molecule, without any reference to space, the phenomenon is called structural isomerism. In other words, Structural isomers are compounds that have the same molecular formula but different structural formulas, i.e., they are different in the order in which different atoms are linked. In these compounds, carbon atoms can be linked together in the form of straight chains, branched chains or even rings.
+
+**Q.1. Which of the following sets of compounds have the same molecular formula?**
+(a) Butane and iso-butane
+(b) Cyclohexane and hexene
+(c) Propanal and propanone
+(d) All of these
+
+* **ANSWER: d (All of these)**
+
+**Q.2. In order to form branching, an organic compound must have a minimum of carbon atoms:**
+(a) 2
+(b) 3
+(c) 4
+(d) 5
+
+* **ANSWER: c (4)**
+
+**Q.3. Which of the following is an isomeric pair?**
+(a) Ethane and propane
+(b) Ethane and ethene
+(c) Propane and butane
+(d) Butane and 2-methylpropane
+
+* **ANSWER: d (Butane and 2-methylpropane)**
+* *Correction Applied: Your original key mapped this to 'a', but ethane and propane are consecutive members of a homologous series, not isomers. Butane and 2-methylpropane both share the formula C4H10.*
+
+**Q.4. Among the following the one having longest chain is:**
+(a) neo-pentane
+(b) iso-pentane
+(c) 2-methylpentane
+(d) 2,2-dimethylbutane
+
+* **ANSWER: c (2-methylpentane)**
+* *Explanation: 2-methylpentane has a continuous chain of 5 carbon atoms. The others have 3, 4, and 4 respectively.*
+
+**Q.5. The number of isomers of pentane is:**
+(a) 2
+(b) 3
+(c) 4
+(d) 5
+
+* **ANSWER: b (3)**
+
+#### **Case Study 2**
+
+Nisha observed that the bottoms of cooking utensils were turning black in colour while the flame of her stove was yellow in colour. Her daughter suggested cleaning the air holes of the stove to get a clean, blue flame. She also told her mother that this would prevent the fuel from getting wasted.
+
+**Q.1. Identify the reasons behind the sooty flame arising from the stove.**
+
+* **ANSWER:** The sooty yellow flame and black deposits are due to the incomplete combustion of the fuel caused by a restricted supply of oxygen.
+
+**Q.2. Can you distinguish between saturated and unsaturated compounds by burning them? Justify your answer.**
+
+* **ANSWER:** Yes. Generally, saturated hydrocarbons burn in an excess of air with a clean, blue flame. Unsaturated hydrocarbons, however, burn with a yellow flame and produce lots of black smoke (sooty flame) because they have a higher percentage of carbon, which requires more oxygen for complete combustion.
+
+**Q.3. Why do you think the colour of the flame turns blue once the air holes of the stove are cleaned?**
+
+* **ANSWER:** Cleaning the air holes allows a sufficient supply of air (oxygen) to mix with the fuel, leading to complete combustion which produces a clean, blue flame.
+
+#### **Case Study 3**
+
+Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.
+
+**Q.1. From the given alternatives, whose chemical and physical properties are not same?**
+(a) Graphite and Diamond
+(b) Phosphorous and Sulphur
+(c) Carbon and Hydrogen
+(d) Methyl alcohol and Acetic acid
+
+* **ANSWER: d (Methyl alcohol and Acetic acid)**
+
+**Q.2. Which of the following statements is not correct?**
+(a) Graphite is much less dense than diamond
+(b) Graphite is black and soft
+(c) Graphite has low melting point
+(d) Graphite feels smooth and slippery
+
+* **ANSWER: c (Graphite has low melting point)**
+* *Explanation: Graphite actually has an extremely high melting point (over 3600°C) due to its strong network of covalent bonds.*
+
+**Q.3. Which of the following are isomers?**
+(a) Butane and isobutene
+(b) Ethane and ethene
+(c) Propane and propyne
+(d) Butane and isobutane
+
+* **ANSWER: d (Butane and isobutane)**
+
+**Q.4. Which one of the following is not an allotrope of carbon?**
+(a) Soot
+(b) Graphite
+(c) Diamond
+(d) Carborundum
+
+* **ANSWER: d (Carborundum)**
+* *Explanation: Carborundum is silicon carbide (SiC), not pure carbon.*
+
+**Q.5. Pentane has the molecular formula C5H12. It has:**
+*(Note: Duplicate of MCQ 1)*
+(a) 5 covalent bonds
+(b) 12 covalent bonds
+(c) 16 covalent bonds
+(d) 17 covalent bonds
+
+* **ANSWER: c (16 covalent bonds)**
+
+---
+
+### **ASSERTION AND REASON QUESTIONS**
+
+**DIRECTION:** Each of these questions contains an Assertion (A) followed by Reason (R). Read them carefully and answer the question on the basis of following options:
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**Q.1. Assertion (A):** Carbon is the only element that can form large number of compounds.
+**Reason (R):** Carbon is tetravalent and shows the property of catenation.
+
+* **ANSWER: d** *(Assertion is false; silicon and a few other elements can also form numerous compounds, so carbon is not the "only" one, even though it is the best at it).*
+
+**Q.2. Assertion (A):** Diamond and graphite are allotropes of carbon.
+**Reason (R):** Some elements can have several different structural forms while in the same physical state. These differing forms are called allotropes.
+
+* **ANSWER: a**
+
+**Q.3. Assertion (A):** In alkanes, alkenes and alkynes the valency of carbon is always four.
+**Reason (R):** All hydrocarbons except alkanes contain double bonds.
+
+* **ANSWER: c** *(Reason is false; alkynes contain triple bonds, not double bonds).*
+
+**Q.4. Assertion (A):** The functional group present in alcohols is –OH.
+**Reason (R):** It is the same group as present in water, hence water and alcohol have similar properties.
+
+* **ANSWER: c** *(Reason is false; alcohols and water have quite different chemical properties due to the alkyl group attached to the –OH in alcohols).*
+
+**Q.5. Assertion (A):** Carbon monoxide is extremely poisonous in nature.
+**Reason (R):** Carbon monoxide is formed by complete combustion of carbon.
+
+* **ANSWER: c** *(Reason is false; carbon monoxide is formed by the **incomplete** combustion of carbon).*
+

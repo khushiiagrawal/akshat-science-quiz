@@ -1,0 +1,246 @@
+Chapter - 13 Our Environment
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. In a given food chain if the amount of energy at the fourth trophic level is 6 kJ, what will be the energy available at the producer level?**
+(a) 6000 kJ
+(b) 20 kJ
+(c) 60 kJ
+(d) 600 kJ
+
+* **ANSWER: a (6000 kJ)** * *Explanation: According to the 10% law, energy multiplies by 10 as you move down the trophic levels. T4 = 6 kJ → T3 = 60 kJ → T2 = 600 kJ → T1 (Producer) = 6000 kJ.*
+
+**Q.2. Environment includes:**
+(a) Land, air, water
+(b) Light, temperature, rainfall
+(c) Plants, animals, microbes
+(d) All of these
+
+* **ANSWER: d (All of these)**
+
+**Q.3. Which of the following is a biodegradable waste?**
+(a) DDT
+(b) Aluminum can
+(c) Plastic bag
+(d) Cow dung
+
+* **ANSWER: d (Cow dung)**
+
+**Q.4. Which of the following is the best way for disposal of vegetable and fruit peels?**
+(a) Landfill
+(b) Recycling
+(c) Composting
+(d) Burning
+
+* **ANSWER: c (Composting)**
+
+**Q.5. Which group of waste materials can be classified as Non-biodegradable?**
+(a) Plant waste, used tea bags
+(b) Polythene bags, plastic toys
+(c) Used tea bags, paper straw
+(d) Old clothes, broken footwear
+
+* **ANSWER: b (Polythene bags, plastic toys)**
+
+**Q.6. Accumulation of non-biodegradable pesticides in the food chain in increasing amount at each higher trophic level is known as:**
+(a) Eutrophication
+(b) Pollution
+(c) Biomagnification
+(d) Accumulation
+
+* **ANSWER: c (Biomagnification)**
+
+**Q.7. The % of solar radiation absorbed by all green plants for photosynthesis is about:**
+(a) 1%
+(b) 5%
+(c) 8%
+(d) 10%
+
+* **ANSWER: a (1%)**
+* *Explanation: Plants capture only about 1% of the sunlight that falls on their leaves to convert into food energy.*
+
+**Q.8. In an ecosystem, the 10% of energy available for transfer from one trophic level to the next is in the form of:**
+(a) heat energy
+(b) light energy
+(c) chemical energy
+(d) mechanical energy
+
+* **ANSWER: c (chemical energy)**
+
+**Q.9. Which of the statements is incorrect?**
+(a) All green plants and blue-green algae are producers
+(b) Green plants get their food from organic compounds
+(c) Producers prepare their own food from inorganic compounds
+(d) Plants convert solar energy into chemical energy
+
+* **ANSWER: b (Green plants get their food from organic compounds)**
+* *Explanation: This statement is incorrect because plants synthesize their food using **inorganic** compounds like carbon dioxide and water.*
+
+**Q.10. If a grasshopper is eaten by a frog, then the energy transfer will be from:**
+(a) producers to decomposers
+(b) producer to primary consumer
+(c) primary consumer to secondary consumer
+(d) secondary consumer to primary consumer
+
+* **ANSWER: c (primary consumer to secondary consumer)**
+
+**Q.11. What will happen if Deer is missing in the food chain given below?**
+Grass → Deer → Tiger
+(a) The population of tiger increases
+(b) The population of grass decreases
+(c) Tiger will start eating grass
+(d) The population of tiger decreases and the population of grass increases
+
+* **ANSWER: d (The population of tiger decreases and the population of grass increases)**
+
+**Q.12. The transfer of Energy in a food chain is always:**
+(a) Unidirectional
+(b) Methane
+(c) Bi-directional
+(d) Random
+
+* **ANSWER: a (Unidirectional)**
+
+**Q.13. When is the World Environment Day celebrated?**
+(a) 16 June
+(b) 5 December
+(c) 5 June
+(d) 5 July
+
+* **ANSWER: c (5 June)**
+
+**Q.14. Which of these is a greenhouse gas?**
+(a) Hydrogen Sulphide
+(b) Methane
+(c) Ozone
+(d) Carbon monoxide
+
+* **ANSWER: b (Methane)**
+
+**Q.15. The decomposers are not included in the food chain. The correct reason for the same is because decomposers:**
+(a) Act at every trophic level of the food chain
+(b) Do not breakdown organic compounds
+(c) Convert organic material to inorganic forms
+(d) Release enzymes outside their body to convert organic material to inorganic forms
+
+* **ANSWER: a (Act at every trophic level of the food chain)**
+
+---
+
+### **ASSERTION-REASON TYPE QUESTIONS**
+
+**DIRECTION:** Read the assertion and reason carefully and answer the question on the basis of the following options.
+(a) If both Assertion and Reason are true and Reason is the correct explanation of Assertion.
+(b) If both Assertion and Reason are true but Reason is not a correct explanation of the Assertion.
+(c) If Assertion is true but the Reason is false.
+(d) If both Assertion and Reason are false.
+
+**Q.1. Assertion (A):** Garden is an artificial ecosystem.
+**Reason (R):** Biotic and abiotic components are manipulated by humans.
+
+* **ANSWER: a**
+
+**Q.2. Assertion (A):** Food chain is responsible for the entry of harmful chemicals in our bodies.
+**Reason (R):** The length and complexity of food chains vary greatly.
+
+* **ANSWER: b**
+
+**Q.3. Assertion (A):** Biotic components of the ecosystem continuously require energy to carry on life processes.
+**Reason (R):** Abiotic components are non-living factors of the ecosystem.
+
+* **ANSWER: b**
+
+---
+
+### **CASE STUDY QUESTIONS**
+
+#### **Case Study 1**
+
+Ganga river has been severely polluted. All the towns along its length contribute to the pollution load. It has been assessed that more than 80 per cent of the total pollution load (in terms of organic pollution expressed as biochemical oxygen demand (BOD)) arises from domestic sources, i.e., from the settlements along the river course. Due to over-abstraction of water for irrigation in the upper regions of the river, the dry weather flow has been reduced to a trickle. Rampant deforestation in the last few decades, resulting in topsoil erosion in the catchment area, has increased silt deposits which, in turn, raise the river bed and lead to devastating floods in the rainy season and stagnant flow in the dry season. Along the main river course, there are 25 towns with a population of more than 100,000 and about another 23 towns with populations above 50,000. In addition, there are 50 smaller towns with populations above 20,000. There are also about 100 identified major industries located directly on the river, of which 68 are considered as grossly polluting. Fifty-five of these industrial units have complied with the regulations and installed effluent treatment plants (ETPs) and legal proceedings are in progress for the remaining units. The natural assimilative capacity of the river is severely stressed.
+
+**Q.1. Which of the following activities may pollute the river water more?**
+(a) Bathing using detergent and soap
+(b) Discharging animal excreta
+(c) Deposit flowers and leaves as the part of puja
+(d) Bathing without soap and detergent
+
+* **ANSWER: b (Discharging animal excreta)**
+* *Explanation: Organic waste like excreta directly spikes the Biochemical Oxygen Demand (BOD), which the passage notes makes up 80% of the pollution load.*
+
+**Q.2. Which of the following organisms grow abundantly in water when the water gets mixed with nutrients like sulphates, phosphates, etc.?**
+(a) Algae
+(b) Zooplankton
+(c) Small fishes
+(d) Large fishes
+
+* **ANSWER: a (Algae)**
+
+**Q.3. When toxic chemicals and nutrients get deposited in the water bodies, which of the following gases get depleted in the water bodies?**
+(a) Oxygen
+(b) Carbon dioxide
+(c) Both oxygen and carbon dioxide
+(d) Nitrogen
+
+* **ANSWER: a (Oxygen)**
+
+**Q.4. Accumulation of toxic substances at higher trophic levels of an ecosystem through the food chain in water bodies affects which of the following organisms more?**
+(a) Phytoplankton
+(b) Zooplankton
+(c) Small fishes
+(d) Large fishes
+
+* **ANSWER: d (Large fishes)**
+* *Explanation: Due to biomagnification, the highest trophic level (large fishes) accumulates the most toxins.*
+
+**Q.5. Green Algae and Diatoms are the major producers of the Aquatic ecosystem. Which of the following will be more in the aquatic ecosystem:**
+(a) Small fishes
+(b) Large fishes
+(c) Algae and phytoplankton
+(d) Tadpole
+
+* **ANSWER: c (Algae and phytoplankton)**
+* *Explanation: In any stable ecosystem, producers must have the largest population/biomass to support the trophic levels above them.*
+
+#### **Case Study 2**
+
+The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is "good" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.
+
+**Q.1. Ozone holes are more pronounced at the:**
+(a) Equator
+(b) Tropic of cancer
+(c) Tropic of Capricorn
+(d) Poles
+
+* **ANSWER: d (Poles)**
+
+**Q.2. Ozone molecules consists of:**
+(a) Three oxygen atoms only
+(b) two oxygen atoms only
+(c) Only one atom of oxygen
+(d) None of the above
+
+* **ANSWER: a (Three oxygen atoms only)**
+
+**Q.3. U-V rays can cause diseases in humans like:**
+(a) Skin cancer only
+(b) Cataract only
+(c) Lung cancer
+(d) Both (a) and (b)
+
+* **ANSWER: d (Both a and b)**
+
+**Q.4. Which of the following is an ozone-depleting substance?**
+(a) Sulphur dioxide
+(b) Methyl chloride
+(c) Carbon dioxide
+(d) Methane
+
+* **ANSWER: b (Methyl chloride)**
+
+**Q.5. Depletion of the ozone layer is mainly due to:**
+(a) Use of CFCs
+(b) Use of halogens
+(c) Both (a) and (b)
+(d) None of the above
+
+* **ANSWER: a (Use of CFCs)**

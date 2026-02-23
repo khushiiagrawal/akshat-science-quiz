@@ -1,0 +1,244 @@
+Chapter - 2
+Acids, Bases & Salts
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. The colour of phenolphthalein in acidic medium is:**
+(a) Yellow
+(b) Pink
+(c) Colourless
+(d) Blue
+
+* **ANSWER: c (Colourless)**
+
+**Q.2. Generally, when certain metals react with an acid, they release gas:**
+(a) Nitrogen
+(b) Oxygen
+(c) Hydrogen
+(d) Argon
+
+* **ANSWER: c (Hydrogen)**
+
+**Q.3. Milkiness of lime water disappear when excess  is passed due to the formation of:**
+(a) Calcium hydroxide
+(b) Calcium chloride
+(c) Calcium bicarbonate
+(d) Calcium carbonate
+
+* **ANSWER: c (Calcium bicarbonate)**
+* *Explanation: Initially,  turns lime water milky due to insoluble calcium carbonate (). With excess , it forms calcium bicarbonate , which is soluble in water, making the milkiness disappear.*
+
+**Q.4. What is formed when zinc reacts with sodium hydroxide?**
+(a) Zinc hydroxide and sodium
+(b) Sodium zincate and hydrogen gas
+(c) Sodium zinc-oxide and hydrogen gas
+(d) Sodium zincate and water
+
+* **ANSWER: b (Sodium zincate and hydrogen gas)**
+
+**Q.5. The common name for the substance used as antacid is:**
+(a) Washing soda
+(b) Plaster of Paris
+(c) Bleaching powder
+(d) Baking soda
+
+* **ANSWER: d (Baking soda)**
+
+**Q.6. Rain is called acid rain when its:**
+(a) pH falls below 7
+(b) pH falls below 6
+(c) pH falls below 5.6
+(d) pH is above 7
+
+* **ANSWER: c (pH falls below 5.6)**
+
+**Q.7. When you clean a metal vessel with tamarind the reaction taking place is: Metal oxide + X  Salt + Water. What is X here?**
+(a) Acid
+(b) Base
+(c) Hydrogen
+(d) Carbon dioxide
+
+* **ANSWER: a (Acid)**
+* *Explanation: Tamarind contains tartaric acid. The basic metal oxide reacts with the acid to undergo a neutralization reaction, forming salt and water.*
+
+**Q.8. Sodium hydroxide turns phenolphthalein solution:**
+(a) pink
+(b) yellow
+(c) colourless
+(d) orange
+
+* **ANSWER: a (pink)**
+
+**Q.9. Sodium carbonate is a basic salt because it is a salt of a:**
+(a) strong acid and strong base
+(b) weak acid and weak base
+(c) strong acid and weak base
+(d) weak acid and strong base
+
+* **ANSWER: d (weak acid and strong base)**
+* *Explanation: Sodium carbonate () is formed from carbonic acid (a weak acid) and sodium hydroxide (a strong base).*
+
+**Q.10. Which one of the given is true, if a substance has a pH value of 7?**
+(a) The substance is a base
+(b) The substance is an acid
+(c) The substance is a neutral substance
+(d) Either (A) or (B)
+
+* **ANSWER: c (The substance is a neutral substance)**
+
+---
+
+### **ASSERTION AND REASON QUESTIONS**
+
+**DIRECTION:** Each of these questions contains an Assertion (A) followed by Reason (R). Read them carefully and answer the question on the basis of following options. You have to select the one that best describes the two statements.
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true and R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**Q.1. Assertion (A):** The acid must be added to water with constant stirring.
+**Reason (R):** Mixing of an acid with water decreases the concentration of  ions per unit volume.
+
+* **ANSWER: b** *(Explanation: Both statements are true. However, the reason we add acid to water (and not water to acid) is because the reaction is highly exothermic and can cause splashing, not just because it dilutes the ions).*
+
+**Q.2. Assertion (A):** On heating, colour of hydrated copper sulphate changes from blue to white.
+**Reason (R):** On strong heating, Copper sulphate crystals lose all the water of crystallisation and form anhydrous salt.
+
+* **ANSWER: a**
+
+**Q.3. Assertion (A):** The aqueous solution of glucose and alcohol do not show acidic character.
+**Reason (R):** Aqueous solution of glucose and alcohol do not give  ions.
+
+* **ANSWER: a**
+
+**Q.4. Assertion (A):**  gas does not change the colour of dry blue litmus paper.
+**Reason (R):**  gas dissolves in the water present in wet litmus paper to form  ions.
+
+* **ANSWER: b** *(Explanation: Both statements are technically true factual statements. While R explains why wet litmus changes color, the direct explanation for A is the absence of moisture preventing dissociation).*
+
+**Q.5. Assertion (A):** Weak acids have low electrical conductivity.
+**Reason (R):** Strong acids and weak acids have equal concentration of  ions in their solutions.
+
+* **ANSWER: c** *(Explanation: Reason is false; strong acids completely dissociate and have a much higher concentration of  ions compared to weak acids).*
+
+---
+
+### **CASE STUDY BASED QUESTIONS**
+
+#### **Case Study 1**
+
+A copper vessel gets tarnished due to formation of an oxide layer on its surface. On rubbing lemon on the vessel, the surface is cleaned, and the vessel begins to shine again. This is due to the fact that it reacts with the acid present in lemon to form a salt which is washed away with water. As a result, the layer of copper oxide is removed from the surface of the vessel and the shining surface is exposed.
+
+**Q.1. Which of the following acids is present in lemon?**
+(a) Formic acid
+(b) Acetic acid
+(c) Citric acid
+(d) Hydrochloric acid
+
+* **ANSWER: c (Citric acid)**
+
+**Q.2. The nature of copper oxide is:**
+(a) acidic
+(b) basic
+(c) neutral
+(d) amphoteric
+
+* **ANSWER: b (basic)**
+
+**Q.3. Name the salt formed in the above reaction:**
+(a) copper carbonate
+(b) copper chloride
+(c) copper citrate
+(d) copper citrate
+
+* **ANSWER: c/d (copper citrate)**
+
+**Q.4. The phenomenon of copper getting tarnished is:**
+(a) corrosion
+(b) rancidity
+(c) displacement
+(d) none of these
+
+* **ANSWER: a (corrosion)**
+
+#### **Case Study 2**
+
+Taj Mahal, the seventh wonder of the world, is made of white stone. This white stone contains the same substance ‘A’ that is present in chalk powder and lime-stone. It is turning yellow due to polluted air. If it is cleaned by an acidic cleaner, a gas ‘B’ is released, which when passed through a solution ‘C’, forms the same substance which is present in the white stone that was used to make Taj mahal.
+
+**Q.2.1. The substance A is:**
+(a) 
+(b) 
+(c) 
+(d) 
+
+* **ANSWER: b ()**
+
+**Q.2.2. Gas B is:**
+(a) Hydrogen
+(b) Nitrogen
+(c) Chlorine
+(d) Carbon dioxide
+
+* **ANSWER: d (Carbon dioxide)**
+
+**Q.2.3. Solution C is:**
+(a) 
+(b) 
+(c) 
+(d) 
+
+* **ANSWER: c ()** *(Explanation: Solution C is lime water).*
+
+**Q.2.4. What is the nature of the substance A?**
+(a) Acidic
+(b) Basic
+(c) Neutral
+(d) None
+
+* **ANSWER: b (Basic)** *(Explanation: Calcium carbonate acts as a basic salt).*
+
+**Q.2.5. The polluted air around Taj mahal leads to the following problem because of which it is getting Marble cancer:**
+(a) Global Warming
+(b) Acid Rain
+(c) Green House Effect
+(d) All are correct
+
+* **ANSWER: b (Acid Rain)**
+
+#### **Case Study 3**
+
+Salt of a strong acid and strong base is neutral with a pH value of 7.  common salt is formed by a combination of hydrochloric acid and sodium hydroxide solution. This is the salt that is used in food. Some salt is called rock salt which was formed when seas of bygone ages dried up. The common salt thus obtained is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, and bleaching powder.
+
+**Q.1. Which of the following does not form an acidic salt?**
+(a) Phosphoric acid
+(b) Carbonic acid
+(c) Hydrochloric acid
+(d) Sulphuric acid
+
+* **ANSWER: b (Carbonic acid)** *(Explanation: Carbonic acid is a weak acid, so it forms neutral or basic salts depending on the base).*
+
+**Q.2. Which of the following salts has no water of crystallization?**
+(a) Copper sulphate
+(b) Washing soda
+(c) Baking soda
+(d) Gypsum
+
+* **ANSWER: c (Baking soda)**
+
+**Q.3. The formula of baking soda is:**
+(a) 
+(b) 
+(c) 
+(d) 
+
+* **ANSWER: c ()**
+
+**Q.4. Which of the following is treated with chlorine to obtain bleaching powder?**
+(a) 
+(b) 
+(c) 
+(d) 
+
+* **ANSWER: b ()**
+

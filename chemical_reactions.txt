@@ -1,0 +1,219 @@
+Chapter - 1
+Chemical Reactions and Equations
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. When Ag is exposed to air it gets a black coating of:**
+(a) AgNO3
+(b) Ag2S
+(c) Ag2O
+(d) Ag2CO3
+
+* **ANSWER: b (Ag2S)**
+* *Explanation: Silver reacts with hydrogen sulphide (H2S) in the air to form a black coating of silver sulphide (Ag2S).*
+
+**Q.2. Which of the reactions is used in black and white photography?**
+(a) Combination Reaction
+(b) Decomposition Reaction
+(c) Displacement reaction
+(d) Oxidation reaction
+
+* **ANSWER: b (Decomposition Reaction)**
+* *Explanation: The decomposition of silver chloride or silver bromide in the presence of sunlight is used in black and white photography.*
+
+**Q.3. Identify the substance oxidized in the below equation:**
+MnO2 + 4HCl → MnCl2 + 2H2O + Cl2
+(a) MnCl2
+(b) HCl
+(c) H2O
+(d) MnO2
+
+* **ANSWER: b (HCl)**
+* *Explanation: HCl is oxidized to Cl2 because it loses hydrogen (removal of hydrogen is oxidation).*
+
+**Q.4. Zinc reacts with silver nitrate to form which compounds?**
+(a) Zn(NO3)2 + Ag
+(b) ZnNO3 + Ag
+(c) AgNO3 + Zn(NO3)2
+(d) Ag + Zn(NO3)3
+
+* **ANSWER: a (Zn(NO3)2 + Ag)**
+* *Explanation: Zinc is more reactive than silver, so it displaces silver from silver nitrate to form zinc nitrate and silver metal.*
+
+**Q.5. In the double displacement reaction between aqueous potassium iodide and aqueous lead nitrate, a yellow precipitate of lead iodide is formed. While performing the activity if lead nitrate is not available, which of the following can be used in place of lead nitrate?**
+(a) Lead sulphate (insoluble)
+(b) Lead acetate
+(c) Ammonium nitrate
+(d) Potassium sulphate
+
+* **ANSWER: b (Lead acetate)**
+* *Explanation: You need another soluble lead salt to provide the lead ions. Lead acetate is soluble in water, whereas lead sulphate is not.*
+
+**Q.6. The brown gas evolved on heating of copper nitrate is:**
+(a) O2
+(b) NO2
+(c) N2
+(d) NO
+
+* **ANSWER: b (NO2)**
+
+**Q.7. Electrolysis of water is a decomposition reaction. The mole ratio of hydrogen and oxygen gases liberated during electrolysis of water is:**
+(a) 1:1
+(b) 2:1
+(c) 4:1
+(d) 1:2
+
+* **ANSWER: b (2:1)**
+* *Explanation: Water (H2O) contains two parts hydrogen for every one part oxygen.*
+
+**Q.8. A substance ‘X’ is used in white-washing and is obtained by heating limestone in the absence of air. Identify ‘X’.**
+(a) CaOCl2
+(b) Ca(OH)2
+(c) CaO
+(d) CaCO3
+
+* **ANSWER: c (CaO)**
+* *Explanation: Heating limestone (CaCO3) produces quicklime (CaO). Quicklime is then added to water to form slaked lime (Ca(OH)2) for white-washing.*
+
+**Q.9. 2HNO3 + Ca(OH)2 → Ca(NO3)2 + 2H2O; is an example of:**
+(i) displacement reaction
+(ii) double displacement reaction
+(iii) neutralisation reaction
+(iv) combination reaction.
+(a) (i) and (ii)
+(b) (ii) and (iii)
+(c) (iii) and (iv)
+(d) (i) and (iv)
+
+* **ANSWER: b ((ii) and (iii))**
+
+**Q.10. A substance X which is a group 2 element is used intensively in the cement industry. This element is present in bones also. On treatment with water, it forms a solution which turns red litmus blue. Element X is:**
+(a) Cu
+(b) Ca
+(c) Na
+(d) Al
+
+* **ANSWER: b (Ca)**
+
+---
+
+### **ASSERTION-REASON TYPE QUESTIONS**
+
+**DIRECTION:** Each of these questions contains an assertion (A) followed by reason (R). Read them carefully and answer the question on the basis of the following options:
+(a) If both Assertion and Reason are correct and reason is the correct explanation of Assertion.
+(b) If both Assertion and Reason are correct, but reason is not the correct explanation of Assertion.
+(c) If Assertion is correct but Reason is incorrect.
+(d) If Assertion is incorrect but Reason is correct.
+
+**Q.1. Assertion (A):** Photosynthesis is considered as an endothermic reaction.
+**Reason (R):** Energy gets released in the process of photosynthesis.
+
+* **ANSWER: c** *(Reason is incorrect; energy is absorbed from sunlight during photosynthesis, not released).*
+
+**Q.2. Assertion (A):** MnO2 + 4HCl → MnCl2 + Cl2 + 2H2O is a redox reaction.
+**Reason (R):** MnO2 oxidises HCl to Cl2 and gets reduced to MnCl2.
+
+* **ANSWER: a**
+
+**Q.3. Assertion (A):** When HCl is added to zinc granules, a chemical reaction occurs.
+**Reason (R):** Evolution of a gas indicates that the chemical reaction is taking place.
+
+* **ANSWER: a**
+
+**Q.4. Assertion (A):** White silver chloride turns grey in sunlight.
+**Reason (R):** Decomposition of silver chloride in presence of sunlight takes place to form silver metal and chlorine gas.
+
+* **ANSWER: a**
+
+**Q.5. Assertion (A):** Chemical reaction changes the physical and chemical properties of a substance.
+**Reason (R):** Chemical change involves a change in the chemical composition of matter, and a new substance is formed.
+
+* **ANSWER: a**
+
+---
+
+### **CASE STUDY QUESTIONS**
+
+#### **Case Study 1**
+
+A chemical reaction is a representation of chemical change in terms of symbols and formulae of reactants and products. There are various types of chemical reactions like combination, decomposition, displacement, double displacement, oxidation and reduction reactions. Reactions in which heat is released along with the formation of products are called exothermic chemical reactions. All combustion reactions are exothermic reactions.
+
+**Q(i) The massive force that pushes the rocket forward through space is generated due to the:**
+(a) combination reaction
+(b) decomposition reaction
+(c) displacement reaction
+(d) double displacement reaction
+
+* **ANSWER: b (decomposition reaction)**
+* *Explanation: Hydrogen peroxide decomposes rapidly to provide a considerable reaction force/thrust for rockets.*
+
+**Q(ii) A white salt on heating decomposes to give brown fumes and a yellow residue is left behind. The yellow residue left is of:**
+(a) lead nitrate
+(b) nitrogen oxide
+(c) lead oxide
+(d) oxygen gas
+
+* **ANSWER: c (lead oxide)**
+* *Explanation: Lead nitrate (white) decomposes on heating to give brown fumes of nitrogen dioxide and a yellow residue of lead oxide (PbO).*
+
+**Q(iii) Which of the following reactions represents a combination reaction?**
+(a) CaO (s) + H2O (l) → Ca(OH)2 (aq)
+(b) CaCO3 (s) → CaO (s) + CO2 (g)
+(c) Zn (s) + CuSO4 (aq) → ZnSO4 (aq) + Cu (s)
+(d) 2FeSO4 (s) → Fe2O3 (s) + SO2 (g) + SO3 (g)
+
+* **ANSWER: a (CaO + H2O → Ca(OH)2)**
+
+**Q(iv) Complete the following statements by choosing the correct type of reaction for X and Y.**
+Statement 1: The heating of lead nitrate is an example of ‘X’ reaction.
+Statement 2: The burning of magnesium is an example of ‘Y’ reaction.
+(a) X-Combination, Y-Decomposition
+(b) X-Decomposition, Y-Combination
+(c) X-Combination, Y-Displacement
+(d) X-Displacement, Y-Decomposition
+
+* **ANSWER: b (X-Decomposition, Y-Combination)**
+
+#### **Case Study 2**
+
+Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.
+
+**Q(i) When hydrogen sulphide gas is passed through a blue solution of copper sulphate, a black precipitate of copper sulphide is obtained, and the sulphuric acid so formed remains in the solution. The reaction is an example of a:**
+(a) combination reaction
+(b) displacement reaction
+(c) decomposition reaction
+(d) double displacement reaction
+
+* **ANSWER: d (double displacement reaction)**
+
+**Q(ii) Barium chloride on reaction with ammonium sulphate forms barium sulphate and ammonium chloride. Which of the following correctly represents the type of the reaction involved?**
+(I) Displacement reaction
+(II) Precipitation reaction
+(III) Combination reaction
+(IV) Double displacement reaction
+(a) (I) only
+(b) (II) only
+(c) (III) and (IV) only
+(d) (II) and (IV) only
+
+* **ANSWER: d ((II) and (IV) only)** *(Note: Corrected a typo from your original key which listed 'V' instead of 'IV')*
+
+**Q(iii) Identify A in the following reaction:**
+AlCl3 (aq) + 3NH4OH (aq) → A + 3NH4Cl (aq)
+(a) Al(OH)3
+(b) Al2O3
+(c) AlH3
+(d) AlN
+
+* **ANSWER: a (Al(OH)3)**
+
+**Q(iv) Consider the following reaction: BaCl2 + Na2SO4 → BaSO4 + 2NaCl. Which of the following is true about the precipitate formed in this reaction?**
+*(Note: I reconstructed this question and its options to complete your study guide based on your answer key).*
+(a) A yellow precipitate of BaSO4 is formed.
+(b) A white precipitate of BaSO4 is formed.
+(c) A brown precipitate of BaSO4 is formed.
+(d) No precipitate is formed; it is purely a neutralisation reaction.
+
+* **ANSWER: b (A white precipitate of BaSO4 is formed)**
+

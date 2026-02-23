@@ -1,0 +1,376 @@
+Chapter - 3
+Metals & Non-Metals
+
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. The most abundant metal in the earth’s crust is:**
+(a) Iron
+(b) Aluminium
+(c) Calcium
+(d) Sodium
+**ANSWER: b (Aluminium)**
+
+**Q.2. The electronic configuration of three elements X, Y and Z are as follows: X = 2, 4 | Y = 2, 7 | Z = 2, 1. Which two elements will combine to form an ionic compound and write the correct formula?**
+(a) X2Y
+(b) ZY
+(c) XZ3
+(d) Y2Z
+**ANSWER: b (ZY)**
+
+**Q.3. Which of the following property is generally not shown by metals?**
+(a) Electrical conduction
+(b) Sonorous
+(c) Dullness
+(d) Ductility
+**ANSWER: c (Dullness)**
+
+**Q.4. Which one of the following metals do not react with cold as well as hot water?**
+(a) Na
+(b) Ca
+(c) Mg
+(d) Fe
+**ANSWER: d (Fe)**
+
+**Q.5. Which of the following pair of metals exist in their native state in nature?**
+(a) Ag and Au
+(b) Ag and Zn
+(c) Au and Hg
+(d) Au and Fe
+**ANSWER: a (Ag and Au)**
+
+**Q.6. Which property of metals is used for making bells and strings of musical instruments like Sitar and Violin?**
+(a) Sonorousness
+(b) Malleability
+(c) Ductility
+(d) Conductivity
+**ANSWER: a (Sonorousness)**
+
+**Q.7. The atomic number of an element ‘X’ is 12. Which inert gas is nearest to X?**
+(a) He
+(b) Ar
+(c) Ne
+(d) Kr
+**ANSWER: c (Ne)**
+
+**Q.8. The process in which a carbonate ore is heated strongly in the absence of air to convert it into metal oxide is called:**
+(a) Roasting
+(b) Reduction
+(c) Calcination
+(d) Smelting
+**ANSWER: c (Calcination)**
+
+**Q.9. Which of the following metals exist in their native state in nature?**
+(i) Cu  (ii) Au  (iii) Zn  (iv) Ag
+(a) (i) and (ii)
+(b) (ii) and (iii)
+(c) (ii) and (iv)
+(d) (iii) and (iv)
+**ANSWER: c ((ii) and (iv))**
+
+**Q.10. The chemical reaction between a piece of copper and nitric acid is given by the chemical equations:**
+Cu + HNO3 → Cu(NO3)2 + H2
+H2 + HNO3 → H2O + NO2
+**What can be inferred from the chemical equation?**
+(a) Copper causes the oxidation of HNO3 to form NO2.
+(b) Hydrogen gas gets oxidized by HNO3 to form water.
+(c) Gas reacts with oxygen in the air to form water.
+(d) Nitrate reacts with hydrogen to form NO2 and H2O.
+**ANSWER: b (Hydrogen gas gets oxidized by HNO3 to form water)**
+
+**Q.11. Which of the following is the correct arrangement of the given metals in descending order of their reactivity? (Zinc, Iron, Magnesium, Sodium)**
+*(Note: Corrected from "ascending" to "descending" to match the greater-than `>` symbols in the correct option).*
+(a) Zinc > Iron > Magnesium > Sodium
+(b) Sodium > Magnesium > Iron > Zinc
+(c) Sodium > Zinc > Magnesium > Iron
+(d) Sodium > Magnesium > Zinc > Iron
+**ANSWER: d (Sodium > Magnesium > Zinc > Iron)**
+
+**Q.12. Which one among the following is an acidic oxide?**
+(a) Na2O
+(b) CO
+(c) CO2
+(d) Al2O3
+**ANSWER: c (CO2)**
+
+**Q.13. Which of the given non-metal is a liquid?**
+(a) Hydrogen
+(b) Bromine
+(c) Chlorine
+(d) Mercury
+**ANSWER: b (Bromine)**
+
+**Q.14. Metallic oxide are generally _______ in nature.**
+(a) Acidic
+(b) Basic
+(c) Neutral
+(d) Amphoteric
+**ANSWER: b (Basic)**
+
+**Q.15. Galvanisation is a method of protecting iron from rusting by coating with a thin layer of:**
+(a) Gallium
+(b) Aluminium
+(c) Zinc
+(d) Silver
+**ANSWER: c (Zinc)**
+
+**Q.16. Non-metals form covalent chlorides because:**
+(a) they can give electrons to chlorine
+(b) they can share electrons with chlorine
+(c) they can give electrons to chlorine atoms to form chloride ions
+(d) they cannot share electrons with chlorine atoms
+**ANSWER: b (they can share electrons with chlorine)**
+
+**Q.17. An element X is soft and can be cut with a knife. This is very reactive to air and cannot be kept open in air. It reacts vigorously with water. Identify the element from the following.**
+(a) Mg
+(b) Na
+(c) P
+(d) Ca
+**ANSWER: b (Na)**
+
+**Q.18. Sodium chloride is a _________ compound.**
+(a) Covalent
+(b) Ionic
+(c) Non-ionic
+(d) None of these
+**ANSWER: b (Ionic)**
+
+**Q.19. A student adds some metallic ash in water taken in a test tube. The ash gets completely dissolved in water and the solution changes its colour. What should the student do next to test the chemical properties of the product formed?**
+(a) Evaporate the solution to get crystals.
+(b) Measure the temperature change using a thermometer.
+(c) Test the acidity using a blue litmus paper.
+(d) Test the basicity using a red litmus paper.
+**ANSWER: d (Test the basicity using a red litmus paper)**
+
+**Q.20. Which of the following is the correct arrangement of the given metals in descending order of their reactivity? (Zinc, Iron, Magnesium, Sodium)**
+*(Note: This is a duplicate of Q.11 in your original text).*
+(a) Zinc > Iron > Magnesium > Sodium
+(b) Sodium > Magnesium > Iron > Zinc
+(c) Sodium > Zinc > Magnesium > Iron
+(d) Sodium > Magnesium > Zinc > Iron
+**ANSWER: d (Sodium > Magnesium > Zinc > Iron)**
+
+**Q.21. Which of the following are not ionic compounds?**
+(i) KCl  (ii) HCl  (iii) CCl4  (iv) NaCl
+(a) (i) and (ii)
+(b) (ii) and (iii)
+(c) (iii) and (iv)
+(d) (i) and (iii)
+**ANSWER: b ((ii) and (iii))**
+
+**Q.22. Reaction between X and Y forms compound Z. X loses electron and Y gains electron. Which of the following properties is not shown by Z?**
+(a) Has high melting point
+(b) Has low melting point
+(c) Conducts electricity in molten state
+(d) Occurs as solid
+**ANSWER: b (Has low melting point)**
+
+**Q.23. The ability of metals to be drawn into thin wire is known as:**
+(a) ductility
+(b) malleability
+(c) sonorousity
+(d) conductivity
+**ANSWER: a (ductility)**
+
+**Q.24. Aluminium is used for making cooking utensils. Which of the following properties of aluminium are responsible for the same?**
+(i) Good thermal conductivity
+(ii) Good electrical conductivity
+(iii) Ductility
+(iv) High melting point
+(a) (i) and (ii)
+(b) (i) and (iii)
+(c) (ii) and (iii)
+(d) (i) and (iv)
+**ANSWER: d ((i) and (iv))**
+
+**Q.25. A student makes an electric circuit using an LED, a battery and connecting wires to test the conductivity of distilled water. The student notices that the LED does not glow. He replaces the distilled water with a salt solution and observes that the LED glows. How does the salt solution help the LED to glow?**
+(a) Salt solution is covalent in nature and conducts electricity.
+(b) Salt solution has a low melting point which allows the current to flow through it.
+(c) Salt solution has a high boiling point which allows the flow of current in the circuit without getting hot.
+(d) Salt solution contains ions which makes it conductive and allows the electricity to flow through it.
+**ANSWER: d (Salt solution contains ions which makes it conductive...)**
+
+---
+
+### **ASSERTION AND REASON QUESTIONS**
+
+**DIRECTION:** Each of these questions contains an Assertion (A) followed by Reason (R). Read them carefully and answer the question on the basis of the following options:
+(a) Both A and R are correct and R is the correct explanation of A.
+(b) Both A and R are correct but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**1. Assertion (A):** Iron is found in the free state in nature.
+**Reason (R):** Iron is a highly reactive element.
+**ANSWER: d**
+
+**2. Assertion (A):** Ionic compounds have high melting and boiling points.
+**Reason (R):** A large amount of energy is required to break the strong inter-ionic attraction in ionic compounds.
+**ANSWER: a**
+
+**3. Assertion (A):** Silver becomes black in colour when exposed to the atmosphere.
+**Reason (R):** Silver reacts with H2S gas to form Ag2S which is black in colour.
+**ANSWER: a**
+
+**4. Assertion (A):** Ionic compounds and solids are somewhat hard.
+**Reason (R):** They are electrovalent compounds and have strong force of attraction between oppositely charged ions.
+**ANSWER: a**
+
+**5. Assertion (A):** Copper does not react with the H2SO4.
+**Reason (R):** Copper is more reactive than hydrogen.
+**ANSWER: c**
+
+**6. Assertion (A):** Rusting of iron is a slow combustion.
+**Reason (R):** Iron slowly reacts with oxygen and form iron oxide.
+**ANSWER: a**
+
+**7. Assertion (A):** Nitrogen is a non-metal.
+**Reason (R):** Nitrogen has 5 valence electrons.
+**ANSWER: b**
+
+**8. Assertion (A):** Al2O3 is an amphoteric oxide.
+**Reason (R):** Al2O3 reacts with acid as well as base to form salt and water.
+**ANSWER: a**
+
+**9. Assertion (A):** Iron is the most widely used metal. But it is never used in its pure state.
+**Reason (R):** Pure iron is very soft and stretches easily when hot.
+**ANSWER: a**
+
+**10. Assertion (A):** All non-metals are insulators.
+**Reason (R):** Graphite is a good conductor of electricity.
+**ANSWER: d**
+
+---
+
+### **CASE STUDY QUESTIONS**
+
+#### **Case Study 1**
+
+On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be a reactive metal. On the other hand, if a metal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.
+
+**Q(i) Which of the following metals is less reactive than hydrogen?**
+(a) Copper  (b) Zinc  (c) Magnesium  (d) Lead
+**ANSWER: a (Copper)**
+
+**Q(ii) Which of the following elements is not present in stainless steel?**
+(a) Iron  (b) Chromium  (c) Tungsten  (d) Nickel
+**ANSWER: c (Tungsten)**
+
+**Q(iii) Which of the following metals reacts vigorously with oxygen?**
+(a) Zinc  (b) Magnesium  (c) Sodium  (d) Copper
+**ANSWER: c (Sodium)**
+
+**Q(iv) Which of the following represents the correct order of reactivity for the given metals?**
+(a) Na > Mg > Al > Cu
+(b) Mg > Na > Al > Cu
+(c) Na > Mg > Cu > Al
+(d) Mg > Al > Na > Cu
+**ANSWER: a (Na > Mg > Al > Cu)**
+
+**Q(v) Hydrogen gas is not evolved when a metal reacts with nitric acid. It is because HNO3, is a strong oxidising agent. It oxidises the H2 produced to water and itself gets reduced to any of the nitrogen oxides (N2O, NO, NO2). But _____________ and _____________ react with very dilute HNO3 to evolve H2 gas.**
+(a) Pb, Cu  (b) Na, K  (c) Mg, Mn  (d) Al, Zn
+**ANSWER: c (Mg, Mn)**
+
+#### **Case Study 2**
+
+Alloying is a very good method of improving the properties of a metal. This gives the desired properties of the metal. For example, iron is the most widely used metal. But it is never used in its pure state. This is because pure iron is very soft and stretches easily when hot. But, if it is mixed with a small amount of carbon (about 0.05%), it becomes hard and strong. When iron is mixed with nickel and chromium, we get stainless steel, which is hard and does not rust. Thus, if iron is mixed with some other substance, its properties change. In fact, the properties of any metal can be changed, if it is mixed with some other substance. The substance added may be a metal or a non-metal.
+
+**Q(i) Which among the following alloys contain non-metal as one of its constituents?**
+(a) Brass  (b) Bronze  (c) Amalgam  (d) Steel
+**ANSWER: d (Steel)**
+
+**Q(ii) An alloy can be one of the following types:**
+(a) Homogenous  (b) Heterogeneous  (c) Intermetallic  (d) All of the above
+**ANSWER: a (Homogenous)**
+
+**Q(iii) By adding silicon to stainless steel which of the following property is enhanced?**
+(a) Resistance to corrosion  (b) Electrical characteristics  (c) Ductility  (d) Magnetic property
+**ANSWER: b (Electrical characteristics)**
+
+**Q(iv) Which of the following alloy(s) contain mercury as one of its constituents?**
+(a) Zinc amalgam  (b) Alnico  (c) Solder  (d) Bronze
+**ANSWER: a (Zinc amalgam)**
+
+#### **Case Study 3**
+
+When a silvery grey powder of a solid (A) is mixed with a powder solid (B) no reaction occurs. But if the mixture is ignited and lighted using magnesium ribbon a reaction occurs with evolution of large amount of heat forming product (C) which settles down as liquid metal and the solid product (D) formed floats on the liquid (C). (C) in solid form reacts with moisture to form rust. The amount of heat generated during the reaction is so high that the reaction is used in welding of electric conductors, joints in railway tracks. Based on this information, answer the following questions.
+
+**Q(i) Identify A and C?**
+(a) A- Al and C- Fe
+(b) A- Fe and C- Al
+(c) A- Mg and C- Al
+(d) A- Al and C- Cu
+**ANSWER: a (A- Al and C- Fe)**
+
+**Q(ii) Identify B and D which are oxides of:**
+(a) B- Fe, D- Al
+(b) B- Mg, D- Al
+(c) B- Al, D- Cu
+(d) B- Al, D- Fe
+**ANSWER: a (B- Fe, D- Al)**
+
+**Q(iii) Amphoteric oxides are:**
+(a) metal oxides which do not react with acids but react with bases
+(b) metal oxides which react with both acids as well as bases
+(c) metal oxides which react with acids but do not react with bases
+(d) metal oxides which show no reaction with either acids or bases
+**ANSWER: b (metal oxides which react with both acids as well as bases)**
+
+**Q(iv) Which of the following is amphoteric in nature?**
+(a) Both aluminium oxide and zinc oxide
+(b) Only Zinc oxide
+(c) Only Aluminium oxide
+(d) Neither of them
+**ANSWER: a (Both aluminium oxide and zinc oxide)**
+
+#### **Case Study 4**
+
+Metals as we know, are very useful in all fields, industries in particular. Non-metals are no less in any way. Oxygen present in air is essential for breathing as well as for combustion. Non-metals form a large number of compounds which are extremely useful, e.g., ammonia, nitric acid, sulphuric acid, etc. Non-metals are found to exist in three states of matter. Only solid non-metals are expected to be hard however, they have low density and are brittle. They usually have low melting and boiling points and are poor conductors of electricity.
+
+**Q(i) ____________ is a non-metal but is lustrous.**
+(a) Phosphorus  (b) Sulphur  (c) Bromine  (d) Iodine
+**ANSWER: d (Iodine)**
+
+**Q(ii) Which of the following is known as 'King of chemicals'?**
+(a) Urea  (b) Ammonia  (c) Sulphuric acid  (d) Nitric acid
+**ANSWER: c (Sulphuric acid)**
+
+**Q(iii) Which of the following non-metals is a liquid?**
+(a) Carbon  (b) Bromine  (c) Iodine  (d) Sulphur
+**ANSWER: b (Bromine)**
+
+**Q(iv) Hydrogen is used:**
+(a) for the synthesis of ammonia
+(b) for the synthesis of methyl alcohol
+(c) in welding torches
+(d) all of these
+**ANSWER: d (all of these)**
+
+**Q(v) Generally, non-metals are bad conductors of electricity but 'X' which is a form of carbon is a good conductor of electricity and is an exceptional non-metal. 'X' is:**
+(a) diamond  (b) graphite  (c) coal  (d) coke
+**ANSWER: b (graphite)**
+
+#### **Case Study 5**
+
+*(Note: This case study is largely a duplicate of Case Study 1 in your original text).*
+On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be are active metal. On the other hand, if a meal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.
+
+**Q(i) Which of the following metal is less reactive than hydrogen?**
+(a) Copper  (b) Zinc  (c) Magnesium  (d) Lead
+**ANSWER: a (Copper)**
+
+**Q(ii) Which of the following represents the correct order of reactivity for the given metals?**
+(a) Na > Mg > Al > Cu
+(b) Mg > Na > Al > Cu
+(c) Na > Mg > Cu > Al
+(d) Mg > Al > Na > Cu
+**ANSWER: a (Na > Mg > Al > Cu)**
+
+**Q(iii) Hydrogen gas is not evolved when a metal reacts with nitric acid. It is because HNO3 is a strong oxidising agent. It oxidises the H2 produced to water and itself gets reduced to any of the nitrogen oxides (N2O, NO, NO2). But ___________ and ___________ react with very dilute HNO3 to evolve H2 gas.**
+(a) Pb, Cu  (b) Na, K  (c) Mg, Mn  (d) Al, Zn
+**ANSWER: c (Mg, Mn)**
+
+**Q(iv) Which of the following metals reacts vigorously with oxygen?**
+(a) Zinc  (b) Magnesium  (c) Sodium  (d) Copper
+**ANSWER: c (Sodium)**

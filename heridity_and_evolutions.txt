@@ -1,0 +1,113 @@
+Chapter - 8 Heredity and Evolution
+MULTIPLE CHOICE QUESTIONS
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. Mendel went on to study science and mathematics at the:**
+(a) University of Vienna
+(b) University of Austria
+(c) University of Australia
+(d) None
+
+* **ANSWER: a (University of Vienna)**
+
+**Q.2. In human males all the chromosomes are paired perfectly except one pair. This/these unpaired chromosome is/are:**
+(i) large chromosome
+(ii) small chromosome
+(iii) Y-chromosome
+(iv) X-chromosome
+(a) (i) and (ii)
+(b) (iii) only
+(c) (iii) and (iv)
+(d) (ii) and (iv)
+
+* **ANSWER: c ((iii) and (iv))**
+* *Explanation: Human females have a perfect pair of sex chromosomes (XX), but human males have a mismatched pair (XY), making both the X and the Y imperfectly paired in males.*
+
+**Q.3. If a normal cell of human body contains 46 chromosomes, then the number of chromosomes in a sex cell of a human being is most likely to be:**
+*(Note: I corrected the wording of your question here. A normal human cell contains 46 total chromosomes, which is 23 pairs. It does not contain 46 pairs).*
+(a) 60
+(b) 23
+(c) 22
+(d) 40
+
+* **ANSWER: b (23)**
+* *Explanation: Sex cells (gametes like sperm and eggs) are haploid, meaning they carry exactly half the number of chromosomes of a normal body cell.*
+
+**Q.4. Which part of the DNA provides information for a protein?**
+(a) Chromosome
+(b) Mitochondria
+(c) RNA
+(d) Gene
+
+* **ANSWER: d (Gene)**
+
+**Q.5. In peas, a pure tall plant (TT) is crossed with a pure short plant (tt). The ratio of pure tall plants to pure short plants in F2 generation will be:**
+(a) 1 : 3
+(b) 3 : 1
+(c) 1 : 1
+(d) 2 : 1
+
+* **ANSWER: c (1 : 1)**
+* *Explanation: This is a great trick question! The overall phenotypic ratio of tall to short in the F2 generation is 3:1. However, the genotype ratio is 1(TT) : 2(Tt) : 1(tt). The question specifically asks for the ratio of **pure tall (TT)** to **pure short (tt)**, which is exactly 1:1.*
+
+**Q.6. A trait in an organism is influenced by:**
+(a) paternal DNA only
+(b) maternal DNA only
+(c) both maternal and paternal DNA
+(d) neither by paternal nor by maternal DNA
+
+* **ANSWER: c (both maternal and paternal DNA)**
+
+**Q.7. Which of the following determines the sex of a child?**
+(a) The length of the mother’s pregnancy
+(b) The length of time between ovulation and copulation
+(c) The presence of an X chromosome in an ovum
+(d) The presence of a Y chromosome in a sperm
+
+* **ANSWER: d (The presence of a Y chromosome in a sperm)**
+* *Explanation: All eggs (ova) carry an X chromosome. It is the sperm that carries either an X or a Y, thus determining the biological sex of the child.*
+
+**Q.8. Which chromosome is not in a perfect pair in human males?**
+(a) Chromosome 13
+(b) X chromosome
+(c) Y chromosome
+(d) Both (b) and (c)
+
+* **ANSWER: d (Both b and c)**
+
+**Q.9. What is the scientific/ancient name for all human beings?**
+(a) Monkey
+(b) Chimpanzee
+(c) Homo sapiens
+(d) Invertebrates
+
+* **ANSWER: c (Homo sapiens)**
+
+**Q.10. The genetic constitution of an individual organism is known as its:**
+(a) phenotype
+(b) homozygous
+(c) genotype
+(d) allele
+
+* **ANSWER: c (genotype)**
+
+---
+
+### **CASE STUDY QUESTION**
+
+**Case Study:**
+Reproduction results in variation from one generation to the next. The variation produced in the organisms during the successive generation gets accumulated over a long period of time in an organism. After several generations, these variations come up in the organisms and the organisms start showing different characteristics and hence leads to the appearance of new species. The main advantage of variation in a species is that it increases the chance of its survival in a changing environment. The organisms which show positive variation, survive. Those who do not show variations get extinct.
+
+**Q(a) What are variations?**
+
+* **ANSWER:** The difference in the characteristics of individuals in a population is called variation.
+
+**Q(b) Why are the variations accumulated over generations?**
+
+* **ANSWER:** Due to their inheritance. Traits and mutations are passed down from parents to offspring through their DNA.
+
+**Q(c) What are the positive variations?**
+
+* **ANSWER:** Variations that provide a survival advantage to an organism in a changing environment.
+

@@ -1,0 +1,204 @@
+Chapter - 11 Electricity
+MULTIPLE-CHOICE QUESTIONS
+
+### **MULTIPLE-CHOICE QUESTIONS**
+
+**Q.1. When electric current is passed, electrons move from:**
+(a) high potential to low potential.
+(b) low potential to high potential.
+(c) in the direction of the current.
+(d) against the direction of the current.
+
+* **ANSWER: b (low potential to high potential)**
+* *Explanation: Conventional electric current flows from high to low potential. However, electrons are negatively charged, so they are physically repelled by the negative terminal (low potential) and attracted to the positive terminal (high potential).*
+
+**Q.2. The unit of resistivity is:**
+(a) V A
+(b) V A
+(c) V m / A
+(d) VA / m
+
+* **ANSWER: c (V m / A)**
+* *Explanation: The SI unit of resistance is the Ohm (Ω), which is equal to Volts per Ampere (V/A). Resistivity is measured in Ohm-meters (Ω·m). Substituting V/A for Ohms gives us (V·m)/A.*
+
+**Q.3. What is the commercial unit of electrical energy?**
+(a) Joules
+(b) Kilojoules
+(c) Kilowatt-hour
+(d) Watt-hour
+
+* **ANSWER: c (Kilowatt-hour)**
+
+**Q.4. The instrument used for measuring electric current is:**
+(a) Ammeter
+(b) Galvanometer
+(c) Voltmeter
+(d) Potentiometer
+
+* **ANSWER: a (Ammeter)**
+
+**Q.5. Electrical resistivity of any given metallic wire depends upon:**
+(a) its thickness
+(b) its shape
+(c) nature of the material
+(d) its length
+
+* **ANSWER: c (nature of the material)**
+* *Explanation: Resistance depends on length and thickness, but resistivity is a fundamental property of the material itself (and its temperature).*
+
+**Q.6. In an electrical circuit two resistors of 2 Ω and 4 Ω respectively are connected in series to a 6 V battery. The heat dissipated by the 4 Ω resistor in 5 s will be:**
+(a) 5 J
+(b) 10 J
+(c) 20 J
+(d) 30 J
+
+* **ANSWER: c (20 J)**
+* *Explanation: Total resistance in series = 2 + 4 = 6 Ω. Current (I) = V/R = 6/6 = 1 A. Heat (H) = I²Rt = (1)² × 4 × 5 = 20 Joules.*
+
+**Q.7. The heating element of an electric iron is made up of:**
+(a) copper
+(b) nichrome
+(c) aluminium
+(d) iron
+
+* **ANSWER: b (nichrome)**
+
+**Q.8. Work of 14 J is done to move 2 C charge between two points on a conducting wire. What is the potential difference between the two points?**
+(a) 28 V
+(b) 14 V
+(c) 7 V
+(d) 3.5 V
+
+* **ANSWER: c (7 V)**
+* *Explanation: Potential difference (V) = Work done (W) / Charge (Q). Therefore, 14 J / 2 C = 7 V.*
+
+**Q.9. While a cell is being charged, energy is converted into ________ energy.**
+(a) mechanical, electrical
+(b) electrical, chemical
+(c) heat, electrical
+(d) chemical, heat
+
+* **ANSWER: b (electrical, chemical)**
+
+**Q.10. The unit of potential difference is:**
+(a) Volt
+(b) Ohm
+(c) Ampere
+(d) Faraday
+
+* **ANSWER: a (Volt)**
+
+**Q.11. Copper is not preferred to make fuse wire because it:**
+(a) is a good conductor of electricity
+(b) has a low melting point
+(c) has a high melting point
+(d) is not easily available
+
+* **ANSWER: c (has a high melting point)**
+* *Explanation: A fuse is designed to melt and break the circuit if the current gets too high. Copper has a very high melting point, meaning it won't melt fast enough to protect your appliances from a power surge.*
+
+**Q.12. Coulomb is the SI unit of:**
+(a) Charge
+(b) current
+(c) potential difference
+(d) resistance
+
+* **ANSWER: a (Charge)**
+
+---
+
+### **ASSERTION-REASON TYPE QUESTIONS**
+
+**DIRECTION:** Following questions consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+
+**Q.1. Assertion (A):** When resistances are connected between the same two points they are said to be in series.
+**Reason (R):** When resistors are connected in series the current through each resistor is the same.
+
+* **ANSWER: d** *(Assertion is false; connecting components between the exact same two points means they are in **parallel**, not series).*
+
+**Q.2. Assertion (A):** Tungsten metal is used for making filaments of incandescent lamps.
+**Reason (R):** The melting point of tungsten is very low.
+
+* **ANSWER: c** *(Reason is false; tungsten is used specifically because its melting point is very **high**, allowing it to glow white-hot without melting).*
+
+**Q.3. Assertion (A):** If a graph is plotted between potential difference and current the graph is a straight line passing through the origin.
+**Reason (R):** Current is directly proportional to the potential difference.
+
+* **ANSWER: a**
+
+**Q.4. Assertion (A):** Longer wires have greater resistance and the smaller wires have lesser resistance.
+**Reason (R):** Resistance is inversely proportional to the length of the wire.
+
+* **ANSWER: c** *(Reason is false; resistance is **directly** proportional to the length of the wire).*
+
+**Q.5. Assertion (A):** Alloys are commonly used in electrical heating devices, like electrical iron, toasters etc.
+**Reason (R):** Alloys do not oxidise (burn) readily at high temperatures.
+
+* **ANSWER: a**
+
+**Q.6. Assertion (A):** Bending a wire does not affect electrical resistance.
+**Reason (R):** Resistance of a wire is proportional to resistivity of material.
+
+* **ANSWER: b** *(Explanation: Both statements are true, but R does not explain A. Bending a wire doesn't change its resistance because bending doesn't change its length or cross-sectional area).*
+
+**Q.7. Assertion (A):** A cell converts chemical energy into electrical energy.
+**Reason (R):** A cell maintains a potential difference across its terminals due to chemical reactions.
+
+* **ANSWER: b**
+
+---
+
+### **CASE STUDY BASED QUESTION**
+
+**Case Study:**
+Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions.
+
+| Material | Resistivity at 20°C |
+| --- | --- |
+| **Silver** | 1.60 × 10⁻⁸ Ωm |
+| **Copper** | 1.62 × 10⁻⁸ Ωm |
+| **Tungsten** | 5.20 × 10⁻⁸ Ωm |
+| **Mercury** | 94.0 × 10⁻⁸ Ωm |
+| **Iron** | 10.0 × 10⁻⁸ Ωm |
+| **Nichrome** | 100 × 10⁻⁸ Ωm |
+
+**Q.1. Which is a better conductor of electric current?**
+(A) Silver
+(B) Copper
+(C) Tungsten
+(D) Mercury
+
+* **ANSWER: A (Silver)**
+* *Explanation: Silver is a better conductor because it has the lowest resistivity on the chart (1.60 × 10⁻⁸ Ωm).*
+
+**Q.2. Which element will be used for electrical transmission lines?**
+(A) Iron
+(B) Copper
+(C) Tungsten
+(D) Mercury
+
+* **ANSWER: B (Copper)**
+* *Explanation: Copper is used because it has very low resistivity (second only to silver), is highly ductile, less oxidative, and much more economical than silver.*
+
+**Q.3. Nichrome is used in the heating elements of electric heating devices because:**
+(A) It has high resistivity
+(B) It does not oxidise readily at high temperature
+(C) Both of the above
+(D) None of the above
+
+* **ANSWER: C (Both of the above)**
+* *Explanation: Nichrome is an alloy with a high resistivity (generating more heat when current passes through) and it does not easily burn/oxidize at high temperatures.*
+
+**Q.4. Series arrangement is not used for domestic circuits because:**
+(A) Current drawn is less
+(B) Current drawn is more
+(C) Neither of the above
+(D) Both of the above
+
+* **ANSWER: A (Current drawn is less)**
+* *Explanation: In a series arrangement, the equivalent resistance of the entire circuit becomes very high. According to Ohm's law, a higher resistance means the total current drawn from the mains becomes much less, preventing appliances from operating properly. Additionally, if one appliance fails, the whole circuit breaks.*
+

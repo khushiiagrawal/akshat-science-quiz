@@ -1,0 +1,3921 @@
+[
+  {
+    "id": "physics",
+    "name": "Physics",
+    "color": "amber",
+    "chapters": [
+      {
+        "id": "ch10",
+        "title": "Light – Reflection and Refraction",
+        "chapterNum": 10,
+        "questions": [
+          {
+            "id": "ch10_mcq_q1",
+            "type": "mcq",
+            "text": "Rays from the sun converge at a point 15 cm in front of a concave mirror. Where should an object be placed so that the size of its image is equal to the size of the object?",
+            "options": [
+              "15 cm in front of the mirror",
+              "30 cm in front of the mirror",
+              "between 15 cm and 30 cm in front of the mirror",
+              "more than 30 cm in front of the mirror"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "The focal length is 15 cm. For the image to be the exact same size as the object, the object must be placed at the center of curvature (C), which is twice the focal length ( cm)."
+          },
+          {
+            "id": "ch10_mcq_q2",
+            "type": "mcq",
+            "text": "No matter how far you stand from a mirror, your image appears erect. The mirror is likely to be:",
+            "options": [
+              "Plane",
+              "Concave",
+              "Convex",
+              "Either plane or convex"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_mcq_q3",
+            "type": "mcq",
+            "text": "You are given water, mustard oil, glycerine and kerosene. In which of these media, a ray of light incident obliquely at same angle would bend the most?",
+            "options": [
+              "Kerosene",
+              "Water",
+              "Mustard oil",
+              "Glycerine"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Glycerine has the highest refractive index among the given options, so it slows down light the most and causes the greatest bending."
+          },
+          {
+            "id": "ch10_mcq_q4",
+            "type": "mcq",
+            "text": "As light travels from a rarer to a denser medium it will have:",
+            "options": [
+              "Increased velocity",
+              "Decreased velocity",
+              "Decreased wavelength",
+              "both (b) and (c)"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "When light enters a denser medium, its speed decreases. Because its frequency remains constant, its wavelength must also decrease ()."
+          },
+          {
+            "id": "ch10_mcq_q5",
+            "type": "mcq",
+            "text": "How will the image formed by a convex lens be affected if the upper half of the lens is wrapped with a black paper?",
+            "options": [
+              "The size of the image is reduced to one-half.",
+              "The upper half of the image will be absent.",
+              "The brightness of the image is reduced.",
+              "There will be no effect"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch10_mcq_q6",
+            "type": "mcq",
+            "text": "The velocity of light is maximum in a medium of:",
+            "options": [
+              "glass",
+              "water",
+              "vacuum",
+              "diamond"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch10_mcq_q7",
+            "type": "mcq",
+            "text": "A full length image of a distant tall building can definitely be seen by using:",
+            "options": [
+              "a concave mirror",
+              "a convex mirror",
+              "a plane mirror",
+              "both concave as well as plane mirror"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch10_mcq_q8",
+            "type": "mcq",
+            "text": "A student conducts an activity using a flask of height 15 cm and a concave mirror. He finds that the image formed is 45 cm in height. What is the magnification of the image?",
+            "options": [
+              "45 times",
+              "1/45 times",
+              "1/3 times",
+              "3 times"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_mcq_q9",
+            "type": "mcq",
+            "text": "A student determines the focal length of a device 'X' by focusing the image of a distant object on a screen placed 20 cm from the device on the same side as the object. The device 'X' is:",
+            "options": [
+              "Concave lens of focal length 10 cm",
+              "Convex lens of focal length 20 cm",
+              "Concave mirror of focal length 10 cm",
+              "Concave mirror of focal length 20 cm"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_mcq_q10",
+            "type": "mcq",
+            "text": "A student conducts an experiment using a convex lens of focal length 20 cm and an object of height 15 cm. He placed the object at 25 cm from the lens. Can the image be formed on a screen?",
+            "options": [
+              "yes, because a real image will be formed",
+              "no, because a virtual image will be formed",
+              "yes, because an erect image will be formed",
+              "No, because the image is Inverted"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): A ray incident along normal to the mirror retraces its path. | Reason (R): In reflection, angle of incidence is always equal to angle of reflection.",
+            "assertionText": "A ray incident along normal to the mirror retraces its path.",
+            "reasonText": "In reflection, angle of incidence is always equal to angle of reflection.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): A convex lens is made of two different materials. A point object is placed on the principal axis. The number of images formed by the lens will be two. | Reason (R): The image formed by convex lens is always virtual.",
+            "assertionText": "A convex lens is made of two different materials. A point object is placed on the principal axis. The number of images formed by the lens will be two.",
+            "reasonText": "The image formed by convex lens is always virtual.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch10_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): When a concave mirror is held in water, its focal length will decrease. | Reason (R): The focal length of a concave mirror depends on the density of the medium in which it is placed.",
+            "assertionText": "When a concave mirror is held in water, its focal length will decrease.",
+            "reasonText": "The focal length of a concave mirror depends on the density of the medium in which it is placed.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): Full length image of a distant object, such as a tall building, can be seen in a convex mirror. | Reason (R): A convex mirror has a greater focal length than a concave mirror of the same aperture.",
+            "assertionText": "Full length image of a distant object, such as a tall building, can be seen in a convex mirror.",
+            "reasonText": "A convex mirror has a greater focal length than a concave mirror of the same aperture.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch10_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Higher is the refractive index of the medium, lesser is the velocity of light in that medium. | Reason (R): Refractive index of a medium is inversely proportional to the velocity of light.",
+            "assertionText": "Higher is the refractive index of the medium, lesser is the velocity of light in that medium.",
+            "reasonText": "Refractive index of a medium is inversely proportional to the velocity of light.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_cs1_q1",
+            "type": "case_study",
+            "text": "How is absolute refractive index () related to the speed of light in a vacuum () and the speed of light in the medium ()?",
+            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "options": [
+              "(b)",
+              "—",
+              "(d)",
+              "—"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_cs1_q2",
+            "type": "case_study",
+            "text": "In which of the materials given in the above table, does light travel fastest?",
+            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch10_cs1_q3",
+            "type": "case_study",
+            "text": "The speed of light in air is 3 × 10⁸ m/s and that in medium A is",
+            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "options": [
+              "1.2",
+              "0.5",
+              "4.5",
+              "1.5"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_cs1_q4",
+            "type": "case_study",
+            "text": "When light travels from air to glass:",
+            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "options": [
+              "angle of incidence > angle of refraction",
+              "angle of incidence < angle of refraction",
+              "angle of incidence = angle of refraction",
+              "Can't say"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_cs1_q7",
+            "type": "case_study",
+            "text": "Find the refractive index of Q with respect to P.",
+            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "options": [
+              "0.5",
+              "0.2",
+              "2",
+              "2.5"
+            ],
+            "correctOptionIndex": 0
+          }
+        ]
+      },
+      {
+        "id": "ch11",
+        "title": "The Human Eye and Colourful World",
+        "chapterNum": 11,
+        "questions": [
+          {
+            "id": "ch11_mcq_q1",
+            "type": "mcq",
+            "text": "Colour of sky appears blue, due to the:",
+            "options": [
+              "atmospheric refraction",
+              "presence of plants in water",
+              "scattering of light",
+              "none of these"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch11_mcq_q2",
+            "type": "mcq",
+            "text": "Twinkling of stars is due to:",
+            "options": [
+              "Reflection of light by clouds",
+              "scattering of light by dust particles",
+              "dispersion of light by water drops",
+              "atmospheric refraction of starlight"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch11_mcq_q3",
+            "type": "mcq",
+            "text": "Red colour is used as danger sign as:",
+            "options": [
+              "red colour scattered least by smoke",
+              "red colour scattered most by smoke",
+              "Red colour absorbs by the smoke",
+              "red colour moves fast in air"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Because red light has the longest wavelength in the visible spectrum, it is scattered the least by fog, smoke, or rain, allowing it to be seen from the farthest distance."
+          },
+          {
+            "id": "ch11_mcq_q4",
+            "type": "mcq",
+            "text": "The scattering of light by colloidal particles is called:",
+            "options": [
+              "Tyndall effect",
+              "dispersion",
+              "atmospheric refraction",
+              "internal reflection"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_mcq_q5",
+            "type": "mcq",
+            "text": "Which colour of light refracts most when passes through a prism?",
+            "options": [
+              "yellow",
+              "Red",
+              "orange",
+              "indigo"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Violet refracts the most. Since violet is not an option here, indigo is the next closest colour that bends the most among the choices provided."
+          },
+          {
+            "id": "ch11_mcq_q6",
+            "type": "mcq",
+            "text": "Which of the following controls the amount of light entering the eye?",
+            "options": [
+              "pupil",
+              "iris",
+              "cornea",
+              "lens"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "The iris controls the amount of light by expanding or contracting to adjust the size of the pupil."
+          },
+          {
+            "id": "ch11_mcq_q7",
+            "type": "mcq",
+            "text": "When white light passes through a prism, the component colour which undergoes maximum bending is:",
+            "options": [
+              "red",
+              "green",
+              "violet",
+              "blue"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch11_mcq_q8",
+            "type": "mcq",
+            "text": "The change of focal length of eye lens is caused by the action of the:",
+            "options": [
+              "ciliary muscles",
+              "iris",
+              "cornea",
+              "pupil"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_mcq_q9",
+            "type": "mcq",
+            "text": "Sunlight is passed through a transparent medium having very fine particles. These particles scatter light. Which among the given components of light undergoes more scattering?",
+            "options": [
+              "red",
+              "orange",
+              "yellow",
+              "blue"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch11_mcq_q10",
+            "type": "mcq",
+            "text": "The least distance of distinct vision for a young adult with normal vision is about:",
+            "options": [
+              "25 m",
+              "2.5 cm",
+              "25 cm",
+              "2.5 m"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch11_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): A rainbow is a natural spectrum appearing in the sky after a rain shower. | Reason (R): A rainbow is always formed in a direction opposite to that of the Sun.",
+            "assertionText": "A rainbow is a natural spectrum appearing in the sky after a rain shower.",
+            "reasonText": "A rainbow is always formed in a direction opposite to that of the Sun.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch11_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Myopia is called far-sightedness. | Reason (R): Myopia is corrected by using a concave lens in front of eye lens.",
+            "assertionText": "Myopia is called far-sightedness.",
+            "reasonText": "Myopia is corrected by using a concave lens in front of eye lens.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch11_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): When a beam of light strike fine particles of smoke, the path of the beam becomes visible. | Reason (R): Fine particles of smoke scatter light.",
+            "assertionText": "When a beam of light strike fine particles of smoke, the path of the beam becomes visible.",
+            "reasonText": "Fine particles of smoke scatter light.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): White light is dispersed into its seven-colour components by a prism. | Reason (R): Different colours of light bend through different angles with respect to the incident ray, as they pass through a prism.",
+            "assertionText": "White light is dispersed into its seven-colour components by a prism.",
+            "reasonText": "Different colours of light bend through different angles with respect to the incident ray, as they pass through a prism.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): The stars twinkle, while the planets do not. | Reason (R): The stars are much bigger in size than the planets.",
+            "assertionText": "The stars twinkle, while the planets do not.",
+            "reasonText": "The stars are much bigger in size than the planets.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch11_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): Cataract can be corrected by using bi-focal lens. | Reason (R): The crystalline lens of old peoples become milky and cloudy; this is due to the age of person.",
+            "assertionText": "Cataract can be corrected by using bi-focal lens.",
+            "reasonText": "The crystalline lens of old peoples become milky and cloudy; this is due to the age of person.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch11_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): Atmospheric refraction is responsible for advance sunrise and delayed sunset. | Reason (R): This is happening due to the temperature difference between the layers of air.",
+            "assertionText": "Atmospheric refraction is responsible for advance sunrise and delayed sunset.",
+            "reasonText": "This is happening due to the temperature difference between the layers of air.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_cs1_q1",
+            "type": "case_study",
+            "text": "For which colour the angle of deviation is minimum?",
+            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "options": [
+              "Red",
+              "Blue",
+              "Violet",
+              "Yellow"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_cs1_q2",
+            "type": "case_study",
+            "text": "When a white light falls on a prism, the ray at its surface suffers:",
+            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "options": [
+              "Refraction only",
+              "dispersion only",
+              "deviation only",
+              "all of above"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch11_cs1_q3",
+            "type": "case_study",
+            "text": "In nature, dispersion of light is happening in:",
+            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "options": [
+              "Blue colour of sky",
+              "Formation of rainbow",
+              "Twinkling of stars",
+              "advance sunrise"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch11_cs1_q4",
+            "type": "case_study",
+            "text": "The cause of dispersion of light is:",
+            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "options": [
+              "All colours of light travel with the speed more than the speed of light",
+              "All colours have different angle of deviation",
+              "All the colours of light do not travel with same speed",
+              "All the colours have same wavelength"
+            ],
+            "correctOptionIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "ch12",
+        "title": "Electricity",
+        "chapterNum": 12,
+        "questions": [
+          {
+            "id": "ch12_mcq_q1",
+            "type": "mcq",
+            "text": "When electric current is passed, electrons move from:",
+            "options": [
+              "high potential to low potential.",
+              "low potential to high potential.",
+              "in the direction of the current.",
+              "against the direction of the current."
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Conventional electric current flows from high to low potential. However, electrons are negatively charged, so they are physically repelled by the negative terminal (low potential) and attracted to the positive terminal (high potential)."
+          },
+          {
+            "id": "ch12_mcq_q2",
+            "type": "mcq",
+            "text": "The unit of resistivity is:",
+            "options": [
+              "V A",
+              "V A",
+              "V m / A",
+              "VA / m"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "The SI unit of resistance is the Ohm (Ω), which is equal to Volts per Ampere (V/A). Resistivity is measured in Ohm-meters (Ω·m). Substituting V/A for Ohms gives us (V·m)/A."
+          },
+          {
+            "id": "ch12_mcq_q3",
+            "type": "mcq",
+            "text": "What is the commercial unit of electrical energy?",
+            "options": [
+              "Joules",
+              "Kilojoules",
+              "Kilowatt-hour",
+              "Watt-hour"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch12_mcq_q4",
+            "type": "mcq",
+            "text": "The instrument used for measuring electric current is:",
+            "options": [
+              "Ammeter",
+              "Galvanometer",
+              "Voltmeter",
+              "Potentiometer"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch12_mcq_q5",
+            "type": "mcq",
+            "text": "Electrical resistivity of any given metallic wire depends upon:",
+            "options": [
+              "its thickness",
+              "its shape",
+              "nature of the material",
+              "its length"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Resistance depends on length and thickness, but resistivity is a fundamental property of the material itself (and its temperature)."
+          },
+          {
+            "id": "ch12_mcq_q6",
+            "type": "mcq",
+            "text": "In an electrical circuit two resistors of 2 Ω and 4 Ω respectively are connected in series to a 6 V battery. The heat dissipated by the 4 Ω resistor in 5 s will be:",
+            "options": [
+              "5 J",
+              "10 J",
+              "20 J",
+              "30 J"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Total resistance in series = 2 + 4 = 6 Ω. Current (I) = V/R = 6/6 = 1 A. Heat (H) = I²Rt = (1)² × 4 × 5 = 20 Joules."
+          },
+          {
+            "id": "ch12_mcq_q7",
+            "type": "mcq",
+            "text": "The heating element of an electric iron is made up of:",
+            "options": [
+              "copper",
+              "nichrome",
+              "aluminium",
+              "iron"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch12_mcq_q8",
+            "type": "mcq",
+            "text": "Work of 14 J is done to move 2 C charge between two points on a conducting wire. What is the potential difference between the two points?",
+            "options": [
+              "28 V",
+              "14 V",
+              "7 V",
+              "3.5 V"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Potential difference (V) = Work done (W) / Charge (Q). Therefore, 14 J / 2 C = 7 V."
+          },
+          {
+            "id": "ch12_mcq_q9",
+            "type": "mcq",
+            "text": "While a cell is being charged, energy is converted into ________ energy.",
+            "options": [
+              "mechanical, electrical",
+              "electrical, chemical",
+              "heat, electrical",
+              "chemical, heat"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch12_mcq_q10",
+            "type": "mcq",
+            "text": "The unit of potential difference is:",
+            "options": [
+              "Volt",
+              "Ohm",
+              "Ampere",
+              "Faraday"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch12_mcq_q11",
+            "type": "mcq",
+            "text": "Copper is not preferred to make fuse wire because it:",
+            "options": [
+              "is a good conductor of electricity",
+              "has a low melting point",
+              "has a high melting point",
+              "is not easily available"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "A fuse is designed to melt and break the circuit if the current gets too high. Copper has a very high melting point, meaning it won't melt fast enough to protect your appliances from a power surge."
+          },
+          {
+            "id": "ch12_mcq_q12",
+            "type": "mcq",
+            "text": "Coulomb is the SI unit of:",
+            "options": [
+              "Charge",
+              "current",
+              "potential difference",
+              "resistance"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch12_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): When resistances are connected between the same two points they are said to be in series. | Reason (R): When resistors are connected in series the current through each resistor is the same.",
+            "assertionText": "When resistances are connected between the same two points they are said to be in series.",
+            "reasonText": "When resistors are connected in series the current through each resistor is the same.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch12_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Tungsten metal is used for making filaments of incandescent lamps. | Reason (R): The melting point of tungsten is very low.",
+            "assertionText": "Tungsten metal is used for making filaments of incandescent lamps.",
+            "reasonText": "The melting point of tungsten is very low.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch12_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): If a graph is plotted between potential difference and current the graph is a straight line passing through the origin. | Reason (R): Current is directly proportional to the potential difference.",
+            "assertionText": "If a graph is plotted between potential difference and current the graph is a straight line passing through the origin.",
+            "reasonText": "Current is directly proportional to the potential difference.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch12_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): Longer wires have greater resistance and the smaller wires have lesser resistance. | Reason (R): Resistance is inversely proportional to the length of the wire.",
+            "assertionText": "Longer wires have greater resistance and the smaller wires have lesser resistance.",
+            "reasonText": "Resistance is inversely proportional to the length of the wire.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch12_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Alloys are commonly used in electrical heating devices, like electrical iron, toasters etc. | Reason (R): Alloys do not oxidise (burn) readily at high temperatures.",
+            "assertionText": "Alloys are commonly used in electrical heating devices, like electrical iron, toasters etc.",
+            "reasonText": "Alloys do not oxidise (burn) readily at high temperatures.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch12_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): Bending a wire does not affect electrical resistance. | Reason (R): Resistance of a wire is proportional to resistivity of material.",
+            "assertionText": "Bending a wire does not affect electrical resistance.",
+            "reasonText": "Resistance of a wire is proportional to resistivity of material.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch12_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): A cell converts chemical energy into electrical energy. | Reason (R): A cell maintains a potential difference across its terminals due to chemical reactions.",
+            "assertionText": "A cell converts chemical energy into electrical energy.",
+            "reasonText": "A cell maintains a potential difference across its terminals due to chemical reactions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch12_cs1_q1",
+            "type": "case_study",
+            "text": "Which is a better conductor of electric current?",
+            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "options": [
+              "Silver",
+              "Copper",
+              "Tungsten",
+              "Mercury"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Silver is a better conductor because it has the lowest resistivity on the chart (1.60 × 10⁻⁸ Ωm)."
+          },
+          {
+            "id": "ch12_cs1_q2",
+            "type": "case_study",
+            "text": "Which element will be used for electrical transmission lines?",
+            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "options": [
+              "Iron",
+              "Copper",
+              "Tungsten",
+              "Mercury"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Copper is used because it has very low resistivity (second only to silver), is highly ductile, less oxidative, and much more economical than silver."
+          },
+          {
+            "id": "ch12_cs1_q3",
+            "type": "case_study",
+            "text": "Nichrome is used in the heating elements of electric heating devices because:",
+            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "options": [
+              "It has high resistivity",
+              "It does not oxidise readily at high temperature",
+              "Both of the above",
+              "None of the above"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Nichrome is an alloy with a high resistivity (generating more heat when current passes through) and it does not easily burn/oxidize at high temperatures."
+          },
+          {
+            "id": "ch12_cs1_q4",
+            "type": "case_study",
+            "text": "Series arrangement is not used for domestic circuits because:",
+            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "options": [
+              "Current drawn is less",
+              "Current drawn is more",
+              "Neither of the above",
+              "Both of the above"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "In a series arrangement, the equivalent resistance of the entire circuit becomes very high. According to Ohm's law, a higher resistance means the total current drawn from the mains becomes much less, preventing appliances from operating properly. Additionally, if one appliance fails, the whole circuit breaks."
+          }
+        ]
+      },
+      {
+        "id": "ch13",
+        "title": "Magnetic Effects of Electric Current",
+        "chapterNum": 13,
+        "questions": [
+          {
+            "id": "ch13_mcq_q1",
+            "type": "mcq",
+            "text": "Choose the incorrect statement from the following regarding magnetic lines of field:",
+            "options": [
+              "The direction of the magnetic field at a point is taken to be the direction in which the north pole of a magnetic compass needle points.",
+              "Magnetic field lines are closed curves.",
+              "If magnetic field lines are parallel and equidistant, they represent zero field strength.",
+              "Relative strength of magnetic field is shown by the degree of closeness of the field lines."
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Parallel and equidistant magnetic field lines represent a"
+          },
+          {
+            "id": "ch13_mcq_q2",
+            "type": "mcq",
+            "text": "The phenomenon of electromagnetic induction is:",
+            "options": [
+              "the process of charging a body.",
+              "the process of generating magnetic field due to a current passing through a coil.",
+              "producing induced current in a coil due to relative motion between a magnet and the coil.",
+              "the process of rotating a coil of an electric motor."
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch13_mcq_q3",
+            "type": "mcq",
+            "text": "Which of the following correctly describes the magnetic field near a long straight current-carrying wire?",
+            "options": [
+              "The field consists of straight lines perpendicular to the wire.",
+              "The field consists of straight lines parallel to the wire.",
+              "The field consists of radial lines originating from the wire.",
+              "The field consists of concentric circles centered on the wire."
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch13_mcq_q4",
+            "type": "mcq",
+            "text": "The device used for producing electric current is called a:",
+            "options": [
+              "generator.",
+              "galvanometer.",
+              "ammeter.",
+              "motor."
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch13_mcq_q5",
+            "type": "mcq",
+            "text": "The strength of magnetic field inside a long current-carrying straight solenoid is:",
+            "options": [
+              "More at the ends than at the centre",
+              "Minimum in the middle",
+              "Same at all points",
+              "Found to increase from one end to the other"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "The magnetic field inside a long straight solenoid is uniform, meaning it is the same at all points."
+          },
+          {
+            "id": "ch13_mcq_q6",
+            "type": "mcq",
+            "text": "The essential difference between an AC generator and a DC generator is that:",
+            "options": [
+              "AC generator has an electromagnet while a DC generator has a permanent magnet.",
+              "DC generator will generate a higher voltage.",
+              "AC generator will generate a higher voltage.",
+              "AC generator has slip rings while the DC generator has a commutator."
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch13_mcq_q7",
+            "type": "mcq",
+            "text": "Choose the incorrect statements from the following regarding magnetic lines of field:",
+            "options": [
+              "the direction of magnetic field at a point is taken to be the direction in which the north pole of a magnetic compass needle points",
+              "magnetic field lines are closed curves",
+              "if magnetic field lines are parallel and equidistant, they represent zero field strength",
+              "relative strength of magnetic field is shown by the degree of closeness of the field lines."
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch13_mcq_q8",
+            "type": "mcq",
+            "text": "What should be the core of an electromagnet?",
+            "options": [
+              "Soft iron",
+              "Hard iron",
+              "Rusted iron",
+              "None of above"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Soft iron is used because it easily loses its magnetism when the current is switched off."
+          },
+          {
+            "id": "ch13_mcq_q9",
+            "type": "mcq",
+            "text": "The most important safety method used for protecting home appliances from short-circuiting or overloading is:",
+            "options": [
+              "earthing",
+              "use of stabilisers",
+              "use of fuse",
+              "use of electric metre"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch13_mcq_q10",
+            "type": "mcq",
+            "text": "No force acts on a current carrying conductor when it is placed:",
+            "options": [
+              "Perpendicular to the magnetic field",
+              "Parallel to the magnetic field",
+              "Far away from the magnetic field",
+              "Inside a magnetic field"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "The magnetic force is zero when the conductor is placed parallel (or anti-parallel) to the direction of the magnetic field."
+          },
+          {
+            "id": "ch13_mcq_q11",
+            "type": "mcq",
+            "text": "The direction of force on a current carrying conductor in a magnetic field is given by:",
+            "options": [
+              "Fleming’s left-hand rule.",
+              "Fleming’s right-hand rule.",
+              "Right hand thumb rule.",
+              "Left hand thumb rule."
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch13_mcq_q12",
+            "type": "mcq",
+            "text": "Switches are connected to:",
+            "options": [
+              "live wire.",
+              "neutral wire.",
+              "earth wire.",
+              "anyone."
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Switches are always connected to the live wire so that when the switch is off, the appliance is completely disconnected from the high voltage supply."
+          },
+          {
+            "id": "ch13_mcq_q13",
+            "type": "mcq",
+            "text": "Two magnetic field lines:",
+            "options": [
+              "Intersect at neutral point",
+              "Never intersect each other",
+              "Intersect near north-pole or south pole",
+              "Intersect at the midpoint of the magnet"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch13_cs1_q3",
+            "type": "case_study",
+            "text": "Ramus performs an experiment to study the magnetic effect of current around a current-carrying straight conductor with the help of a magnetic compass. He reports that:",
+            "passage": ": The region around a magnet where magnetism acts is represented by the magnetic field. The force of magnetism is due to moving charge or some magnetic material. Like stationary charges produce an electric field proportional to the magnitude of charge, moving charges produce magnetic fields proportional to the current. In other words, a current carrying conductor produces a magnetic field around it. The subatomic particles in the conductor like the electrons moving in atomic orbitals, are responsible for the production of magnetic field. The magnetic field lines around a straight conductor (straight wire) carrying current are concentric circles whose centres lie on the wire.",
+            "options": [
+              "The degree of deflection of magnetic compass increases when the compass is moved away from the conductor.",
+              "The degree of deflection of the magnetic compass increases when the current through the conductor is increased. Which of the above observations of the student appears to be wrong and why?",
+              "—",
+              "—"
+            ],
+            "correctOptionIndex": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "color": "violet",
+    "chapters": [
+      {
+        "id": "ch1",
+        "title": "Chemical Reactions and Equations",
+        "chapterNum": 1,
+        "questions": [
+          {
+            "id": "ch1_mcq_q1",
+            "type": "mcq",
+            "text": "When Ag is exposed to air it gets a black coating of:",
+            "options": [
+              "AgNO3",
+              "Ag2S",
+              "Ag2O",
+              "Ag2CO3"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Silver reacts with hydrogen sulphide (H2S) in the air to form a black coating of silver sulphide (Ag2S)."
+          },
+          {
+            "id": "ch1_mcq_q2",
+            "type": "mcq",
+            "text": "Which of the reactions is used in black and white photography?",
+            "options": [
+              "Combination Reaction",
+              "Decomposition Reaction",
+              "Displacement reaction",
+              "Oxidation reaction"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "The decomposition of silver chloride or silver bromide in the presence of sunlight is used in black and white photography."
+          },
+          {
+            "id": "ch1_mcq_q3",
+            "type": "mcq",
+            "text": "Identify the substance oxidized in the below equation: MnO2 + 4HCl → MnCl2 + 2H2O + Cl2",
+            "options": [
+              "MnCl2",
+              "HCl",
+              "H2O",
+              "MnO2"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "HCl is oxidized to Cl2 because it loses hydrogen (removal of hydrogen is oxidation)."
+          },
+          {
+            "id": "ch1_mcq_q4",
+            "type": "mcq",
+            "text": "Zinc reacts with silver nitrate to form which compounds?",
+            "options": [
+              "Zn(NO3)2 + Ag",
+              "ZnNO3 + Ag",
+              "AgNO3 + Zn(NO3)2",
+              "Ag + Zn(NO3)3"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Zinc is more reactive than silver, so it displaces silver from silver nitrate to form zinc nitrate and silver metal."
+          },
+          {
+            "id": "ch1_mcq_q5",
+            "type": "mcq",
+            "text": "In the double displacement reaction between aqueous potassium iodide and aqueous lead nitrate, a yellow precipitate of lead iodide is forme",
+            "options": [
+              "Lead sulphate (insoluble)",
+              "Lead acetate",
+              "Ammonium nitrate",
+              "While performing the activity if lead nitrate is not available, which of the following can be used in place of lead nitrate?"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "You need another soluble lead salt to provide the lead ions. Lead acetate is soluble in water, whereas lead sulphate is not."
+          },
+          {
+            "id": "ch1_mcq_q6",
+            "type": "mcq",
+            "text": "The brown gas evolved on heating of copper nitrate is:",
+            "options": [
+              "O2",
+              "NO2",
+              "N2",
+              "NO"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch1_mcq_q7",
+            "type": "mcq",
+            "text": "Electrolysis of water is a decomposition reaction. The mole ratio of hydrogen and oxygen gases liberated during electrolysis of water is:",
+            "options": [
+              "1:1",
+              "2:1",
+              "4:1",
+              "1:2"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Water (H2O) contains two parts hydrogen for every one part oxygen."
+          },
+          {
+            "id": "ch1_mcq_q8",
+            "type": "mcq",
+            "text": "A substance ‘X’ is used in white-washing and is obtained by heating limestone in the absence of air. Identify ‘X’.",
+            "options": [
+              "CaOCl2",
+              "Ca(OH)2",
+              "CaO",
+              "CaCO3"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Heating limestone (CaCO3) produces quicklime (CaO). Quicklime is then added to water to form slaked lime (Ca(OH)2) for white-washing."
+          },
+          {
+            "id": "ch1_mcq_q9",
+            "type": "mcq",
+            "text": "2HNO3 + Ca(OH)2 → Ca(NO3)2 + 2H2O; is an example of: (i) displacement reaction (ii) double displacement reaction (iii) neutralisation reaction (iv) combination reaction.",
+            "options": [
+              "(i) and (ii)",
+              "(ii) and (iii)",
+              "(iii) and (iv)",
+              "(i) and (iv)"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch1_mcq_q10",
+            "type": "mcq",
+            "text": "A substance X which is a group 2 element is used intensively in the cement industry. This element is present in bones also. On treatment with water, it forms a solution which turns red litmus blue. Element X is:",
+            "options": [
+              "Cu",
+              "Ca",
+              "Na",
+              "Al"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch1_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Photosynthesis is considered as an endothermic reaction. | Reason (R): Energy gets released in the process of photosynthesis.",
+            "assertionText": "Photosynthesis is considered as an endothermic reaction.",
+            "reasonText": "Energy gets released in the process of photosynthesis.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch1_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): When HCl is added to zinc granules, a chemical reaction occurs. | Reason (R): Evolution of a gas indicates that the chemical reaction is taking place.",
+            "assertionText": "When HCl is added to zinc granules, a chemical reaction occurs.",
+            "reasonText": "Evolution of a gas indicates that the chemical reaction is taking place.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch1_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): White silver chloride turns grey in sunlight. | Reason (R): Decomposition of silver chloride in presence of sunlight takes place to form silver metal and chlorine gas.",
+            "assertionText": "White silver chloride turns grey in sunlight.",
+            "reasonText": "Decomposition of silver chloride in presence of sunlight takes place to form silver metal and chlorine gas.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch1_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Chemical reaction changes the physical and chemical properties of a substance. | Reason (R): Chemical change involves a change in the chemical composition of matter, and a new substance is formed.",
+            "assertionText": "Chemical reaction changes the physical and chemical properties of a substance.",
+            "reasonText": "Chemical change involves a change in the chemical composition of matter, and a new substance is formed.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch1_cs1_q1",
+            "type": "case_study",
+            "text": "When hydrogen sulphide gas is passed through a blue solution of copper sulphate, a black precipitate of copper sulphide is obtained, and the sulphuric acid so formed remains in the solution. The reaction is an example of a:",
+            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "options": [
+              "combination reaction",
+              "displacement reaction",
+              "decomposition reaction",
+              "double displacement reaction"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch1_cs1_q15",
+            "type": "case_study",
+            "text": "Identify A in the following reaction: AlCl3 (aq) + 3NH4OH (aq) → A + 3NH4Cl (aq)",
+            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "options": [
+              "Al(OH)3",
+              "Al2O3",
+              "AlH3",
+              "AlN"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch1_cs1_q16",
+            "type": "case_study",
+            "text": "Consider the following reaction: BaCl2 + Na2SO4 → BaSO4 + 2NaCl. Which of the following is true about the precipitate formed in this reaction?",
+            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "options": [
+              "A yellow precipitate of BaSO4 is formed.",
+              "A white precipitate of BaSO4 is formed.",
+              "A brown precipitate of BaSO4 is formed.",
+              "No precipitate is formed; it is purely a neutralisation reaction."
+            ],
+            "correctOptionIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "ch2",
+        "title": "Acids, Bases and Salts",
+        "chapterNum": 2,
+        "questions": [
+          {
+            "id": "ch2_mcq_q1",
+            "type": "mcq",
+            "text": "The colour of phenolphthalein in acidic medium is:",
+            "options": [
+              "Yellow",
+              "Pink",
+              "Colourless",
+              "Blue"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_mcq_q2",
+            "type": "mcq",
+            "text": "Generally, when certain metals react with an acid, they release gas:",
+            "options": [
+              "Nitrogen",
+              "Oxygen",
+              "Hydrogen",
+              "Argon"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_mcq_q3",
+            "type": "mcq",
+            "text": "Milkiness of lime water disappear when excess is passed due to the formation of:",
+            "options": [
+              "Calcium hydroxide",
+              "Calcium chloride",
+              "Calcium bicarbonate",
+              "Calcium carbonate"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Initially, turns lime water milky due to insoluble calcium carbonate (). With excess , it forms calcium bicarbonate , which is soluble in water, making the milkiness disappear."
+          },
+          {
+            "id": "ch2_mcq_q4",
+            "type": "mcq",
+            "text": "What is formed when zinc reacts with sodium hydroxide?",
+            "options": [
+              "Zinc hydroxide and sodium",
+              "Sodium zincate and hydrogen gas",
+              "Sodium zinc-oxide and hydrogen gas",
+              "Sodium zincate and water"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch2_mcq_q5",
+            "type": "mcq",
+            "text": "The common name for the substance used as antacid is:",
+            "options": [
+              "Washing soda",
+              "Plaster of Paris",
+              "Bleaching powder",
+              "Baking soda"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch2_mcq_q6",
+            "type": "mcq",
+            "text": "Rain is called acid rain when its:",
+            "options": [
+              "pH falls below 7",
+              "pH falls below 6",
+              "pH falls below 5.6",
+              "pH is above 7"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_mcq_q7",
+            "type": "mcq",
+            "text": "When you clean a metal vessel with tamarind the reaction taking place is: Metal oxide + X Salt + Water. What is X here?",
+            "options": [
+              "Acid",
+              "Base",
+              "Hydrogen",
+              "Carbon dioxide"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Tamarind contains tartaric acid. The basic metal oxide reacts with the acid to undergo a neutralization reaction, forming salt and water."
+          },
+          {
+            "id": "ch2_mcq_q8",
+            "type": "mcq",
+            "text": "Sodium hydroxide turns phenolphthalein solution:",
+            "options": [
+              "pink",
+              "yellow",
+              "colourless",
+              "orange"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch2_mcq_q9",
+            "type": "mcq",
+            "text": "Sodium carbonate is a basic salt because it is a salt of a:",
+            "options": [
+              "strong acid and strong base",
+              "weak acid and weak base",
+              "strong acid and weak base",
+              "weak acid and strong base"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Sodium carbonate () is formed from carbonic acid (a weak acid) and sodium hydroxide (a strong base)."
+          },
+          {
+            "id": "ch2_mcq_q10",
+            "type": "mcq",
+            "text": "Which one of the given is true, if a substance has a pH value of 7?",
+            "options": [
+              "The substance is a base",
+              "The substance is an acid",
+              "The substance is a neutral substance",
+              "Either (A) or (B)"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): The acid must be added to water with constant stirring. | Reason (R): Mixing of an acid with water decreases the concentration of ions per unit volume.",
+            "assertionText": "The acid must be added to water with constant stirring.",
+            "reasonText": "Mixing of an acid with water decreases the concentration of ions per unit volume.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch2_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): On heating, colour of hydrated copper sulphate changes from blue to white. | Reason (R): On strong heating, Copper sulphate crystals lose all the water of crystallisation and form anhydrous salt.",
+            "assertionText": "On heating, colour of hydrated copper sulphate changes from blue to white.",
+            "reasonText": "On strong heating, Copper sulphate crystals lose all the water of crystallisation and form anhydrous salt.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch2_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): The aqueous solution of glucose and alcohol do not show acidic character. | Reason (R): Aqueous solution of glucose and alcohol do not give ions.",
+            "assertionText": "The aqueous solution of glucose and alcohol do not show acidic character.",
+            "reasonText": "Aqueous solution of glucose and alcohol do not give ions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch2_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): gas does not change the colour of dry blue litmus paper. | Reason (R): gas dissolves in the water present in wet litmus paper to form ions.",
+            "assertionText": "gas does not change the colour of dry blue litmus paper.",
+            "reasonText": "gas dissolves in the water present in wet litmus paper to form ions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch2_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Weak acids have low electrical conductivity. | Reason (R): Strong acids and weak acids have equal concentration of ions in their solutions.",
+            "assertionText": "Weak acids have low electrical conductivity.",
+            "reasonText": "Strong acids and weak acids have equal concentration of ions in their solutions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_cs1_q2",
+            "type": "case_study",
+            "text": "Which of the following does not form an acidic salt?",
+            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "options": [
+              "Phosphoric acid",
+              "Carbonic acid",
+              "Hydrochloric acid",
+              "Sulphuric acid"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch2_cs1_q3",
+            "type": "case_study",
+            "text": "Which of the following salts has no water of crystallization?",
+            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "options": [
+              "Copper sulphate",
+              "Washing soda",
+              "Baking soda",
+              "Gypsum"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_cs1_q4",
+            "type": "case_study",
+            "text": "The formula of baking soda is:",
+            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "options": [
+              "(b)",
+              "—",
+              "(d)",
+              "—"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch2_cs1_q5",
+            "type": "case_study",
+            "text": "Which of the following is treated with chlorine to obtain bleaching powder?",
+            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "options": [
+              "(b)",
+              "—",
+              "(d)",
+              "—"
+            ],
+            "correctOptionIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "ch3",
+        "title": "Metals and Non-metals",
+        "chapterNum": 3,
+        "questions": [
+          {
+            "id": "ch3_mcq_q1",
+            "type": "mcq",
+            "text": "The most abundant metal in the earth’s crust is:",
+            "options": [
+              "Iron",
+              "Aluminium",
+              "Calcium",
+              "Sodium"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q2",
+            "type": "mcq",
+            "text": "The electronic configuration of three elements X, Y and Z are as follows: X = 2, 4 | Y = 2, 7 | Z = 2, 1. Which two elements will combine to form an ionic compound and write the correct formula?",
+            "options": [
+              "X2Y",
+              "ZY",
+              "XZ3",
+              "Y2Z"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q3",
+            "type": "mcq",
+            "text": "Which of the following property is generally not shown by metals?",
+            "options": [
+              "Electrical conduction",
+              "Sonorous",
+              "Dullness",
+              "Ductility"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q4",
+            "type": "mcq",
+            "text": "Which one of the following metals do not react with cold as well as hot water?",
+            "options": [
+              "Na",
+              "Ca",
+              "Mg",
+              "Fe"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_mcq_q5",
+            "type": "mcq",
+            "text": "Which of the following pair of metals exist in their native state in nature?",
+            "options": [
+              "Ag and Au",
+              "Ag and Zn",
+              "Au and Hg",
+              "Au and Fe"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_mcq_q6",
+            "type": "mcq",
+            "text": "Which property of metals is used for making bells and strings of musical instruments like Sitar and Violin?",
+            "options": [
+              "Sonorousness",
+              "Malleability",
+              "Ductility",
+              "Conductivity"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_mcq_q7",
+            "type": "mcq",
+            "text": "The atomic number of an element ‘X’ is 12. Which inert gas is nearest to X?",
+            "options": [
+              "He",
+              "Ar",
+              "Ne",
+              "Kr"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q8",
+            "type": "mcq",
+            "text": "The process in which a carbonate ore is heated strongly in the absence of air to convert it into metal oxide is called:",
+            "options": [
+              "Roasting",
+              "Reduction",
+              "Calcination",
+              "Smelting"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q9",
+            "type": "mcq",
+            "text": "Which of the following metals exist in their native state in nature? (i) Cu (ii) Au (iii) Zn (iv) Ag",
+            "options": [
+              "(i) and (ii)",
+              "(ii) and (iii)",
+              "(ii) and (iv)",
+              "(iii) and (iv)"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q10",
+            "type": "mcq",
+            "text": "The chemical reaction between a piece of copper and nitric acid is given by the chemical equations: Cu + HNO3 → Cu(NO3)2 + H2 H2 + HNO3 → H2O + NO2 What can be inferred from the chemical equation?",
+            "options": [
+              "Copper causes the oxidation of HNO3 to form NO2.",
+              "Hydrogen gas gets oxidized by HNO3 to form water.",
+              "Gas reacts with oxygen in the air to form water.",
+              "Nitrate reacts with hydrogen to form NO2 and H2O."
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q11",
+            "type": "mcq",
+            "text": "Which of the following is the correct arrangement of the given metals in descending order of their reactivity? (Zinc, Iron, Magnesium, Sodium)",
+            "options": [
+              "Zinc > Iron > Magnesium > Sodium",
+              "Sodium > Magnesium > Iron > Zinc",
+              "Sodium > Zinc > Magnesium > Iron",
+              "Sodium > Magnesium > Zinc > Iron"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_mcq_q12",
+            "type": "mcq",
+            "text": "Which one among the following is an acidic oxide?",
+            "options": [
+              "Na2O",
+              "CO",
+              "CO2",
+              "Al2O3"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q13",
+            "type": "mcq",
+            "text": "Which of the given non-metal is a liquid?",
+            "options": [
+              "Hydrogen",
+              "Bromine",
+              "Chlorine",
+              "Mercury"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q14",
+            "type": "mcq",
+            "text": "Metallic oxide are generally _______ in nature.",
+            "options": [
+              "Acidic",
+              "Basic",
+              "Neutral",
+              "Amphoteric"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q15",
+            "type": "mcq",
+            "text": "Galvanisation is a method of protecting iron from rusting by coating with a thin layer of:",
+            "options": [
+              "Gallium",
+              "Aluminium",
+              "Zinc",
+              "Silver"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch3_mcq_q16",
+            "type": "mcq",
+            "text": "Non-metals form covalent chlorides because:",
+            "options": [
+              "they can give electrons to chlorine",
+              "they can share electrons with chlorine",
+              "they can give electrons to chlorine atoms to form chloride ions",
+              "they cannot share electrons with chlorine atoms"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q17",
+            "type": "mcq",
+            "text": "An element X is soft and can be cut with a knife. This is very reactive to air and cannot be kept open in air. It reacts vigorously with water. Identify the element from the following.",
+            "options": [
+              "Mg",
+              "Na",
+              "P",
+              "Ca"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q18",
+            "type": "mcq",
+            "text": "Sodium chloride is a _________ compoun",
+            "options": [
+              "Covalent",
+              "Ionic",
+              "Non-ionic",
+              "None of these"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q19",
+            "type": "mcq",
+            "text": "A student adds some metallic ash in water taken in a test tube. The ash gets completely dissolved in water and the solution changes its colour. What should the student do next to test the chemical properties of the product formed?",
+            "options": [
+              "Evaporate the solution to get crystals.",
+              "Measure the temperature change using a thermometer.",
+              "Test the acidity using a blue litmus paper.",
+              "Test the basicity using a red litmus paper."
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_mcq_q11",
+            "type": "mcq",
+            "text": "in your original text).",
+            "options": [
+              "Zinc > Iron > Magnesium > Sodium",
+              "Sodium > Magnesium > Iron > Zinc",
+              "Sodium > Zinc > Magnesium > Iron",
+              "Sodium > Magnesium > Zinc > Iron"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_mcq_q21",
+            "type": "mcq",
+            "text": "Which of the following are not ionic compounds? (i) KCl (ii) HCl (iii) CCl4 (iv) NaCl",
+            "options": [
+              "(i) and (ii)",
+              "(ii) and (iii)",
+              "(iii) and (iv)",
+              "(i) and (iii)"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q22",
+            "type": "mcq",
+            "text": "Reaction between X and Y forms compound Z. X loses electron and Y gains electron. Which of the following properties is not shown by Z?",
+            "options": [
+              "Has high melting point",
+              "Has low melting point",
+              "Conducts electricity in molten state",
+              "Occurs as solid"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch3_mcq_q23",
+            "type": "mcq",
+            "text": "The ability of metals to be drawn into thin wire is known as:",
+            "options": [
+              "ductility",
+              "malleability",
+              "sonorousity",
+              "conductivity"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_mcq_q24",
+            "type": "mcq",
+            "text": "Aluminium is used for making cooking utensils. Which of the following properties of aluminium are responsible for the same? (i) Good thermal conductivity (ii) Good electrical conductivity (iii) Ductility (iv) High melting point",
+            "options": [
+              "(i) and (ii)",
+              "(i) and (iii)",
+              "(ii) and (iii)",
+              "(i) and (iv)"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_mcq_q25",
+            "type": "mcq",
+            "text": "A student makes an electric circuit using an LED, a battery and connecting wires to test the conductivity of distilled water. The student notices that the LED does not glow. He replaces the distilled water with a salt solution and observes that the LED glows. How does the salt solution help the LED to glow?",
+            "options": [
+              "Salt solution is covalent in nature and conducts electricity.",
+              "Salt solution has a low melting point which allows the current to flow through it.",
+              "Salt solution has a high boiling point which allows the flow of current in the circuit without getting hot.",
+              "Salt solution contains ions which makes it conductive and allows the electricity to flow through it."
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Iron is found in the free state in nature. | Reason (R): Iron is a highly reactive element.",
+            "assertionText": "Iron is found in the free state in nature.",
+            "reasonText": "Iron is a highly reactive element.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Ionic compounds have high melting and boiling points. | Reason (R): A large amount of energy is required to break the strong inter-ionic attraction in ionic compounds.",
+            "assertionText": "Ionic compounds have high melting and boiling points.",
+            "reasonText": "A large amount of energy is required to break the strong inter-ionic attraction in ionic compounds.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): Silver becomes black in colour when exposed to the atmosphere. | Reason (R): Silver reacts with H2S gas to form Ag2S which is black in colour.",
+            "assertionText": "Silver becomes black in colour when exposed to the atmosphere.",
+            "reasonText": "Silver reacts with H2S gas to form Ag2S which is black in colour.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): Ionic compounds and solids are somewhat hard. | Reason (R): They are electrovalent compounds and have strong force of attraction between oppositely charged ions.",
+            "assertionText": "Ionic compounds and solids are somewhat hard.",
+            "reasonText": "They are electrovalent compounds and have strong force of attraction between oppositely charged ions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): Rusting of iron is a slow combustion. | Reason (R): Iron slowly reacts with oxygen and form iron oxide.",
+            "assertionText": "Rusting of iron is a slow combustion.",
+            "reasonText": "Iron slowly reacts with oxygen and form iron oxide.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): Nitrogen is a non-metal. | Reason (R): Nitrogen has",
+            "assertionText": "Nitrogen is a non-metal.",
+            "reasonText": "Nitrogen has",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q9",
+            "type": "assertion",
+            "text": "Assertion (A): Iron is the most widely used metal. But it is never used in its pure state. | Reason (R): Pure iron is very soft and stretches easily when hot.",
+            "assertionText": "Iron is the most widely used metal. But it is never used in its pure state.",
+            "reasonText": "Pure iron is very soft and stretches easily when hot.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_ar_q10",
+            "type": "assertion",
+            "text": "Assertion (A): All non-metals are insulators. | Reason (R): Graphite is a good conductor of electricity.",
+            "assertionText": "All non-metals are insulators.",
+            "reasonText": "Graphite is a good conductor of electricity.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch3_cs1_q2",
+            "type": "case_study",
+            "text": "Which of the following represents the correct order of reactivity for the given metals?",
+            "passage": "1 in your original text). On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be are active metal. On the other hand, if a meal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
+            "options": [
+              "Na > Mg > Al > Cu",
+              "Mg > Na > Al > Cu",
+              "Na > Mg > Cu > Al",
+              "Mg > Al > Na > Cu"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch3_cs1_q3",
+            "type": "case_study",
+            "text": "Hydrogen gas is not evolved when a metal reacts with nitric aci",
+            "passage": "1 in your original text). On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be are active metal. On the other hand, if a meal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
+            "options": [
+              "Pb, Cu (b) Na, K (c) Mg, Mn (d) Al, Zn",
+              "—",
+              "—",
+              "It is because HNO3 is a strong oxidising agent. It oxidises the H2 produced to water and itself gets reduced to any of the nitrogen oxides (N2O, NO, NO2). But ___________ and ___________ react with very dilute HNO3 to evolve H2 gas."
+            ],
+            "correctOptionIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "ch4",
+        "title": "Carbon and Its Compounds",
+        "chapterNum": 4,
+        "questions": [
+          {
+            "id": "ch4_mcq_q1",
+            "type": "mcq",
+            "text": "Pentane has the molecular formula C5H12. It has:",
+            "options": [
+              "5 covalent bonds",
+              "12 covalent bonds",
+              "16 covalent bonds",
+              "17 covalent bonds"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Pentane has 4 carbon-carbon (C-C) single bonds and 12 carbon-hydrogen (C-H) bonds. 4 + 12 = 16."
+          },
+          {
+            "id": "ch4_mcq_q2",
+            "type": "mcq",
+            "text": "Identify the unsaturated compounds from the following: (i) Propane (ii) Propene (iii) Propyne (iv) Chloropropane",
+            "options": [
+              "(i) and (ii)",
+              "(ii) and (iv)",
+              "(iii) and (iv)",
+              "(ii) and (iii)"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Unsaturated hydrocarbons contain double or triple bonds. Propene has a double bond (-ene) and propyne has a triple bond (-yne)."
+          },
+          {
+            "id": "ch4_mcq_q3",
+            "type": "mcq",
+            "text": "In which of the following compounds, —OH is the functional group?",
+            "options": [
+              "Butanone",
+              "Butanol",
+              "Butanoic acid",
+              "Butanal"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch4_mcq_q4",
+            "type": "mcq",
+            "text": "The hetero atoms present in CH3-CH2-O-CH2-CH2-Cl are: (i) oxygen (ii) carbon (iii) hydrogen (iv) chlorine",
+            "options": [
+              "(i) and (ii)",
+              "(ii) and (iii)",
+              "(iii) and (iv)",
+              "(i) and (iv)"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "A heteroatom is any atom in an organic molecule that is not carbon or hydrogen. Here, oxygen and chlorine are the heteroatoms."
+          },
+          {
+            "id": "ch4_mcq_q5",
+            "type": "mcq",
+            "text": "Oils on treating with hydrogen in the presence of palladium or nickel catalyst forms fats. This is an example of:",
+            "options": [
+              "addition reaction",
+              "substitution reaction",
+              "displacement reaction",
+              "oxidation reaction"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch4_mcq_q6",
+            "type": "mcq",
+            "text": "The carbon exist in the atmosphere in the form of:",
+            "options": [
+              "Carbon monoxide only",
+              "Carbon monoxide in traces and carbon dioxide",
+              "carbon dioxide only",
+              "coal"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch4_mcq_q7",
+            "type": "mcq",
+            "text": "Buckminsterfullerene is an allotropic form of:",
+            "options": [
+              "phosphorus",
+              "sulphur",
+              "carbon",
+              "tin"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_mcq_q8",
+            "type": "mcq",
+            "text": "The functional group present in propanal is:",
+            "options": [
+              "-OH",
+              "-COOH",
+              "-CO-",
+              "-CHO"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "The suffix \"-al\" indicates an aldehyde, which corresponds to the -CHO functional group."
+          },
+          {
+            "id": "ch4_mcq_q9",
+            "type": "mcq",
+            "text": "When vegetable oil is treated with hydrogen in the presence of nickel or (Palladium) as a catalyst, it forms vegetable ghee. This process shows:",
+            "options": [
+              "Anodising reaction",
+              "Substitution reaction",
+              "Displacement reaction",
+              "Addition reaction"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch4_mcq_q10",
+            "type": "mcq",
+            "text": "The number of structural isomers for alkane with a molecular weight 72 is:",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "An alkane with a molecular weight of 72 is Pentane (C5H12). Pentane has 3 structural isomers: n-pentane, isopentane, and neopentane."
+          },
+          {
+            "id": "ch4_mcq_q11",
+            "type": "mcq",
+            "text": "Which of the following is incorrectly matched?",
+            "options": [
+              "Vinegar → carboxylic acid",
+              "C2H6 → alkane",
+              "Ethanol → alcohol",
+              "Methanol → ketone"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Methanol is an alcohol, not a ketone."
+          },
+          {
+            "id": "ch4_mcq_q12",
+            "type": "mcq",
+            "text": "While cooking, if bottom of the vessel is getting blackened on the outside, it means that:",
+            "options": [
+              "The food is not cooked properly",
+              "The fuel is not burning properly",
+              "The fuel is wet",
+              "The fuel is burning completely"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch4_mcq_q13",
+            "type": "mcq",
+            "text": "The chemical reaction shows the addition of chlorine gas to hydrocarbon in the presence of sunlight. CHCl3 + Cl2 → CCl4 + HCl How does chlorine react to a hydrocarbon compound in the presence of sunlight?",
+            "options": [
+              "it adds hydrogen into the compound",
+              "it adds an oxygen atom into the compound",
+              "it substitutes hydrogen atom from the compound",
+              "it breaks double and triple bonds into a single bond"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_mcq_q14",
+            "type": "mcq",
+            "text": "A carbon compound contains two atoms of carbon. Which name should the carbon compound bear?",
+            "options": [
+              "Butane",
+              "Ethane",
+              "Methane",
+              "Propane"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch4_mcq_q15",
+            "type": "mcq",
+            "text": "The electronic configuration of an element is found to be 2, 4. How many bonds can one carbon atom form in a compound?",
+            "options": [
+              "1",
+              "2",
+              "4",
+              "6"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Carbon is the only element that can form large number of compounds. | Reason (R): Carbon is tetravalent and shows the property of catenation.",
+            "assertionText": "Carbon is the only element that can form large number of compounds.",
+            "reasonText": "Carbon is tetravalent and shows the property of catenation.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch4_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Diamond and graphite are allotropes of carbon. | Reason (R): Some elements can have several different structural forms while in the same physical state. These differing forms are called allotropes.",
+            "assertionText": "Diamond and graphite are allotropes of carbon.",
+            "reasonText": "Some elements can have several different structural forms while in the same physical state. These differing forms are called allotropes.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch4_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): In alkanes, alkenes and alkynes the valency of carbon is always four. | Reason (R): All hydrocarbons except alkanes contain double bonds.",
+            "assertionText": "In alkanes, alkenes and alkynes the valency of carbon is always four.",
+            "reasonText": "All hydrocarbons except alkanes contain double bonds.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): The functional group present in alcohols is –OH. | Reason (R): It is the same group as present in water, hence water and alcohol have similar properties.",
+            "assertionText": "The functional group present in alcohols is –OH.",
+            "reasonText": "It is the same group as present in water, hence water and alcohol have similar properties.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Carbon monoxide is extremely poisonous in nature. | Reason (R): Carbon monoxide is formed by complete combustion of carbon.",
+            "assertionText": "Carbon monoxide is extremely poisonous in nature.",
+            "reasonText": "Carbon monoxide is formed by complete combustion of carbon.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch4_cs1_q1",
+            "type": "case_study",
+            "text": "From the given alternatives, whose chemical and physical properties are not same?",
+            "passage": "3 Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.",
+            "options": [
+              "Graphite and Diamond",
+              "Phosphorous and Sulphur",
+              "Carbon and Hydrogen",
+              "Methyl alcohol and Acetic acid"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch4_cs1_q2",
+            "type": "case_study",
+            "text": "Which of the following statements is not correct?",
+            "passage": "3 Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.",
+            "options": [
+              "Graphite is much less dense than diamond",
+              "Graphite is black and soft",
+              "Graphite has low melting point",
+              "Graphite feels smooth and slippery"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Graphite actually has an extremely high melting point (over 3600°C) due to its strong network of covalent bonds."
+          },
+          {
+            "id": "ch4_cs1_q3",
+            "type": "case_study",
+            "text": "Which of the following are isomers?",
+            "passage": "3 Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.",
+            "options": [
+              "Butane and isobutene",
+              "Ethane and ethene",
+              "Propane and propyne",
+              "Butane and isobutane"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch4_cs1_q4",
+            "type": "case_study",
+            "text": "Which one of the following is not an allotrope of carbon?",
+            "passage": "3 Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.",
+            "options": [
+              "Soot",
+              "Graphite",
+              "Diamond",
+              "Carborundum"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Carborundum is silicon carbide (SiC), not pure carbon."
+          },
+          {
+            "id": "ch4_cs1_q6",
+            "type": "case_study",
+            "text": "(See passage above)",
+            "passage": "3 Food, clothes, medicines, books, or many of the things are all based on this versatile element carbon. In addition, all living structures are carbon based. The earth’s crust has only 0.02% carbon in the form of minerals. The element carbon occurs in different forms in nature with widely varying physical properties. Both diamond and graphite are formed by carbon atoms, the difference lies in the manner in which the carbon atoms are bonded to one another. Carbon has the unique ability to form bonds with other atoms of carbon, giving rise to large molecules. This property is called catenation.",
+            "options": [
+              "5 covalent bonds",
+              "12 covalent bonds",
+              "16 covalent bonds",
+              "17 covalent bonds"
+            ],
+            "correctOptionIndex": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biology",
+    "name": "Biology",
+    "color": "emerald",
+    "chapters": [
+      {
+        "id": "ch5",
+        "title": "Life Processes",
+        "chapterNum": 5,
+        "questions": [
+          {
+            "id": "ch5_mcq_q1",
+            "type": "mcq",
+            "text": "The breakdown of pyruvate to give carbon dioxide, water and energy takes place in:",
+            "options": [
+              "cytoplasm.",
+              "mitochondria.",
+              "chloroplast.",
+              "nucleus."
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_mcq_q2",
+            "type": "mcq",
+            "text": "In which of the following groups of organisms, food materials are broken down outside the body and absorbed?",
+            "options": [
+              "Mushroom, green plants, Amoeba",
+              "Yeast, mushroom, bread mould",
+              "Paramecium, Amoeba, Cuscuta",
+              "Cuscuta, lice, tapeworm"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_mcq_q3",
+            "type": "mcq",
+            "text": "Which of the following statements about the autotrophs is incorrect?",
+            "options": [
+              "They synthesise carbohydrates from carbon dioxide and water in the presence of sunlight and chlorophyll",
+              "They store carbohydrates in the form of starch",
+              "They convert carbon dioxide and water into carbohydrates in the absence of sunlight",
+              "They constitute the first trophic level in food chains"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_mcq_q4",
+            "type": "mcq",
+            "text": "The opening and closing of the stomatal pore depends upon:",
+            "options": [
+              "Oxygen",
+              "Temperature",
+              "water in the guard cells",
+              "concentration of CO2"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_mcq_q5",
+            "type": "mcq",
+            "text": "Choose the correct path of urine in our body:",
+            "options": [
+              "kidney → ureter → urethra → urinary bladder",
+              "kidney → urinary bladder → urethra → ureter",
+              "kidney → ureters → urinary bladder → urethra",
+              "urinary bladder → kidney → ureter → urethra"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_mcq_q7",
+            "type": "mcq",
+            "text": "In normal expiration, the diaphragm is:",
+            "options": [
+              "Arched",
+              "Flattened",
+              "Perforated",
+              "None of these"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_mcq_q8",
+            "type": "mcq",
+            "text": "How is food transported from phloem to the tissues according to plants’ needs?",
+            "options": [
+              "food is transported along with the water in the plant’s body.",
+              "food is transported in only one direction like water in the plant body through xylem.",
+              "food is transported from a region with low concentration to higher concentration.",
+              "food is transported from a region where it is produced to other parts of the plants."
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_mcq_q9",
+            "type": "mcq",
+            "text": "The correct pathway of blood in circulatory system is:",
+            "options": [
+              "atria → ventricles → arteries → veins",
+              "ventricles → atria → veins → arteries",
+              "ventricles → veins → arteries → atria",
+              "veins → ventricles → atria → arteries"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_mcq_q10",
+            "type": "mcq",
+            "text": "Which of the following events in the mouth cavity will be affected if salivary amylase is lacking in the saliva?",
+            "options": [
+              "Starch breaking down into sugars.",
+              "Proteins breaking down into amino acids.",
+              "Absorption of vitamins.",
+              "Fats breaking down into fatty acids and glycerol."
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_mcq_q11",
+            "type": "mcq",
+            "text": "Full form of ATP?",
+            "options": [
+              "Adenosine Triphosphate",
+              "Adenosine Tetraphosphate",
+              "Adenine Triphosphate",
+              "Adinosine Tripolymer"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_mcq_q12",
+            "type": "mcq",
+            "text": "Name the substances whose build up in the muscles during vigorous physical exercise may cause cramps?",
+            "options": [
+              "Ethanol + Carbon dioxide + Energy",
+              "Lactic acid + Energy",
+              "Carbon dioxide + Water + Energy",
+              "Pyruvate"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_mcq_q13",
+            "type": "mcq",
+            "text": "Why blood is red?",
+            "options": [
+              "due to presence of oxygen",
+              "due to presence of haemoglobin",
+              "due to presence of CO2",
+              "due to presence of WBC"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_mcq_q14",
+            "type": "mcq",
+            "text": "Single circulation, i.e., blood flows through the heart only once during one cycle of passage through the body, is exhibited by which of the following:",
+            "options": [
+              "hyla, rana, draco",
+              "whale, dolphin, turtle",
+              "labeo, chameleon, salamander",
+              "hippocampus, exocoetus, anabas"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_mcq_q15",
+            "type": "mcq",
+            "text": "The autotrophic mode of nutrition requires:",
+            "options": [
+              "carbon dioxide and water.",
+              "chlorophyll.",
+              "sunlight.",
+              "all of the above"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_mcq_q16",
+            "type": "mcq",
+            "text": "Identify the correct path of urine in the human body.",
+            "options": [
+              "Kidney → urinary bladder → urethra → ureter",
+              "Urinary bladder → ureter → kidney → urethra",
+              "Kidney → ureter → urethra → urinary bladder",
+              "Kidney → ureter → urinary bladder → urethra"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_mcq_q17",
+            "type": "mcq",
+            "text": "Chyme is:",
+            "options": [
+              "Digestive enzyme secreted by stomach.",
+              "Hormone secreted by islets of Pancreas",
+              "food which enters into the intestine from the stomach.",
+              "Part of bile juice which stores in gall bladder"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_mcq_q18",
+            "type": "mcq",
+            "text": "Water absorption in plants can be increased by keeping the potted plants:",
+            "options": [
+              "in the shade",
+              "in dim light",
+              "under the fan",
+              "covered with a polythene bag"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_mcq_q19",
+            "type": "mcq",
+            "text": "Which is the correct sequence of parts in the human alimentary canal?",
+            "options": [
+              "Mouth → stomach → small intestine → oesophagus → large intestine",
+              "Mouth → oesophagus → stomach → large intestine → small intestine",
+              "Mouth → stomach → oesophagus → small intestine → large intestine",
+              "Mouth → oesophagus → stomach → small intestine → large intestine"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_mcq_q20",
+            "type": "mcq",
+            "text": "Coagulation of blood in a cut or wound is brought about by:",
+            "options": [
+              "plasma",
+              "platelets",
+              "WBC",
+              "RBC"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Diffusion does not meet high energy requirements of multi-cellular organisms. | Reason (R): Diffusion is a fast process but occurs at the surface of the body.",
+            "assertionText": "Diffusion does not meet high energy requirements of multi-cellular organisms.",
+            "reasonText": "Diffusion is a fast process but occurs at the surface of the body.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Kidneys perform a dual function in our body. | Reason (R): Selective reabsorption occurs in the glomerulus.",
+            "assertionText": "Kidneys perform a dual function in our body.",
+            "reasonText": "Selective reabsorption occurs in the glomerulus.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): Mammals have double circulation. | Reason (R): Higher energy need due to endothermy (warm blooded).",
+            "assertionText": "Mammals have double circulation.",
+            "reasonText": "Higher energy need due to endothermy (warm blooded).",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): The purpose of making urine is to filter out undigested food from intestine. | Reason (R): Kidneys filter the waste and produce urine.",
+            "assertionText": "The purpose of making urine is to filter out undigested food from intestine.",
+            "reasonText": "Kidneys filter the waste and produce urine.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Arteries always carry oxygenated blood. | Reason (R): Arteries transport blood from the heart to different parts of the body.",
+            "assertionText": "Arteries always carry oxygenated blood.",
+            "reasonText": "Arteries transport blood from the heart to different parts of the body.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch5_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): The inner lining of the small intestine has numerous finger-like projections called villi. | Reason (R): The villi increase the surface area for absorption.",
+            "assertionText": "The inner lining of the small intestine has numerous finger-like projections called villi.",
+            "reasonText": "The villi increase the surface area for absorption.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch5_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): Photosynthesis takes place in green parts of the plants. | Reason (R): Photosynthesis always takes place in leaves.",
+            "assertionText": "Photosynthesis takes place in green parts of the plants.",
+            "reasonText": "Photosynthesis always takes place in leaves.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_ar_q8",
+            "type": "assertion",
+            "text": "Assertion (A): Ureters are the tubes which carry urine from kidneys to the bladder. | Reason (R): Urine is stored in the urethra.",
+            "assertionText": "Ureters are the tubes which carry urine from kidneys to the bladder.",
+            "reasonText": "Urine is stored in the urethra.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch5_ar_q9",
+            "type": "assertion",
+            "text": "Assertion (A): Tracheal cartilage is present in the throat. | Reason (R): The larynx plays an important role in human speech.",
+            "assertionText": "Tracheal cartilage is present in the throat.",
+            "reasonText": "The larynx plays an important role in human speech.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch5_ar_q10",
+            "type": "assertion",
+            "text": "Assertion (A): During transpiration the evaporating water carries away heat energy. | Reason (R): Due to water loss the osmotic pressure inside leaves increases.",
+            "assertionText": "During transpiration the evaporating water carries away heat energy.",
+            "reasonText": "Due to water loss the osmotic pressure inside leaves increases.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "ch6",
+        "title": "Control and Coordination",
+        "chapterNum": 6,
+        "questions": [
+          {
+            "id": "ch6_mcq_q1",
+            "type": "mcq",
+            "text": "Which of the following statements is correct about receptors?",
+            "options": [
+              "Gustatory receptors detect taste while olfactory receptors detect smell",
+              "Both gustatory and olfactory receptors detect smell",
+              "Auditory receptors detect smell and olfactory receptors detect taste",
+              "Olfactory receptors detect taste and gustatory receptors smell"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_mcq_q2",
+            "type": "mcq",
+            "text": "Cerebellum is situated in ___________.",
+            "options": [
+              "fore brain",
+              "midbrain",
+              "hindbrain",
+              "partly in A and B each"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_mcq_q3",
+            "type": "mcq",
+            "text": "In a synapse, chemical signal is transmitted from:",
+            "options": [
+              "dendritic end of one neuron to axonal end of another neuron",
+              "axon to cell body of the same neuron",
+              "cell body to axonal end of the same neuron",
+              "axonal end of one neuron to dendritic end of another neuron"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q4",
+            "type": "mcq",
+            "text": "A doctor advised a person to take an injection of insulin because:",
+            "options": [
+              "His blood pressure was low",
+              "His heart was beating slowly",
+              "He was suffering from goitre",
+              "His sugar level in blood was high"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q5",
+            "type": "mcq",
+            "text": "Which is the correct sequence of the components of a reflex arc?",
+            "options": [
+              "Receptors → Muscles → Sensory neuron → Motor neuron → Spinal cord",
+              "Receptors → Motor neuron → Spinal cord → Sensory neuron → Muscle",
+              "Receptors → Spinal cord → Sensory neuron → Motor neuron → Muscle",
+              "Receptors → Sensory neuron → Spinal cord → Motor neuron → Muscle"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q6",
+            "type": "mcq",
+            "text": "In reflex action, the reflex arc is formed by:",
+            "options": [
+              "Muscles → receptor → brain",
+              "Muscles → effector → brain",
+              "Receptor → spinal cord → muscles",
+              "Spinal cord → receptor → muscles"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_mcq_q7",
+            "type": "mcq",
+            "text": "Posture and balance of the body is controlled by:",
+            "options": [
+              "cerebrum",
+              "cerebellum",
+              "medulla",
+              "pons"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_mcq_q8",
+            "type": "mcq",
+            "text": "Damage of cerebellum will mostly affect the career of:",
+            "options": [
+              "architect",
+              "teacher",
+              "librarian",
+              "athlete"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "The cerebellum controls voluntary motor movements, posture, balance, and coordination, which are most critical for an athlete."
+          },
+          {
+            "id": "ch6_mcq_q9",
+            "type": "mcq",
+            "text": "The movement of shoot towards light is:",
+            "options": [
+              "geotropism",
+              "hydrotropism",
+              "chemotropism",
+              "phototropism"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q10",
+            "type": "mcq",
+            "text": "The substance that triggers the fall of mature leaves and fruits from plants is due to:",
+            "options": [
+              "Auxin",
+              "Gibberellins",
+              "Cytokinin",
+              "Abscisic acid"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q11",
+            "type": "mcq",
+            "text": "Which of the following is not associated with growth of plant?",
+            "options": [
+              "Auxin",
+              "Gibberellins",
+              "Cytokinins",
+              "Abscisic acid"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Abscisic acid is a growth inhibitor, whereas the others are growth promoters."
+          },
+          {
+            "id": "ch6_mcq_q12",
+            "type": "mcq",
+            "text": "The plant hormone which is essential for cell division is:",
+            "options": [
+              "Ethylene",
+              "Auxin",
+              "Gibberellin",
+              "Cytokinin"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q13",
+            "type": "mcq",
+            "text": "Choose the incorrect statement about insulin:",
+            "options": [
+              "It is produced from pancreas",
+              "It regulates growth and development of the body",
+              "It regulates blood sugar level",
+              "Insufficient secretion of insulin will cause diabetes"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Growth and development are primarily regulated by Growth Hormone (from the pituitary gland) and Thyroxine (from the thyroid gland), not insulin."
+          },
+          {
+            "id": "ch6_mcq_q14",
+            "type": "mcq",
+            "text": "The gap between two neurons is known as:",
+            "options": [
+              "synapse",
+              "synopsis",
+              "impulse",
+              "synaptic node"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_mcq_q15",
+            "type": "mcq",
+            "text": "The shape of guard cells changes due to change in the:",
+            "options": [
+              "protein composition of cells",
+              "temperature of cells",
+              "amount of water in cells",
+              "position of nucleus in the cells"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_mcq_q16",
+            "type": "mcq",
+            "text": "The substance that accelerates the growth in the stem is:",
+            "options": [
+              "auxin",
+              "cytokinin",
+              "enzyme",
+              "vitamin"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_mcq_q17",
+            "type": "mcq",
+            "text": "The growth of pollen tubes towards ovules is due to:",
+            "options": [
+              "hydrotropism",
+              "chemotropism",
+              "geotropism",
+              "phototropism"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_mcq_q18",
+            "type": "mcq",
+            "text": "In a synapse, chemical signal is transmitted from:",
+            "options": [
+              "dendritic end of one neuron to axonal end of another neuron",
+              "axon to cell body of the same neuron",
+              "cell body to axonal end of the same neuron",
+              "axonal end of one neuron to dendritic end of another neuron"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_mcq_q19",
+            "type": "mcq",
+            "text": "The substance that triggers the fall of mature leaves and fruits from plants is due to:",
+            "options": [
+              "auxin",
+              "gibberellin",
+              "abscisic acid",
+              "cytokinin"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_mcq_q20",
+            "type": "mcq",
+            "text": "Growth hormone is produced in ___________.",
+            "options": [
+              "hypothalamus",
+              "pituitary",
+              "pancreas",
+              "thyroid"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Insulin regulates blood sugar level. | Reason (R): Insufficient secretion of insulin will cause diabetes.",
+            "assertionText": "Insulin regulates blood sugar level.",
+            "reasonText": "Insufficient secretion of insulin will cause diabetes.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): A growing plant appears to bend towards the direction of light. | Reason (R): The plant hormone auxin diffuses towards the shady side of the root/shoot.",
+            "assertionText": "A growing plant appears to bend towards the direction of light.",
+            "reasonText": "The plant hormone auxin diffuses towards the shady side of the root/shoot.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): The effect of auxin hormone on the growth of root is exactly opposite to that on a stem. | Reason (R): Auxin hormone increases the rate of growth in root and decreases the rate of growth in stem.",
+            "assertionText": "The effect of auxin hormone on the growth of root is exactly opposite to that on a stem.",
+            "reasonText": "Auxin hormone increases the rate of growth in root and decreases the rate of growth in stem.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): The use of iodised salt prevents risk of goitre. | Reason (R): Iodised salt provides iodine needed by thyroid gland to make sufficient thyroxin for our body.",
+            "assertionText": "The use of iodised salt prevents risk of goitre.",
+            "reasonText": "Iodised salt provides iodine needed by thyroid gland to make sufficient thyroxin for our body.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): The brain is also known as the central nervous system. | Reason (R): Central nervous system controls and regulates the voluntary actions.",
+            "assertionText": "The brain is also known as the central nervous system.",
+            "reasonText": "Central nervous system controls and regulates the voluntary actions.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch6_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): Animals can react to stimuli in different ways. | Reason (R): All animals have a nervous system and an endocrine system involving hormones.",
+            "assertionText": "Animals can react to stimuli in different ways.",
+            "reasonText": "All animals have a nervous system and an endocrine system involving hormones.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): A receptor is a specialized group of cells in a sense organ that perceive a particular type of stimulus. | Reason (R): Different sense organs have different receptors for detecting stimuli.",
+            "assertionText": "A receptor is a specialized group of cells in a sense organ that perceive a particular type of stimulus.",
+            "reasonText": "Different sense organs have different receptors for detecting stimuli.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_cs1_q1",
+            "type": "case_study",
+            "text": "Humans respond to changes in their surrounding environment. The changes are known as:",
+            "passage": "2 All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.",
+            "options": [
+              "reactions",
+              "stimuli",
+              "receptors",
+              "impulses"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_cs1_q2",
+            "type": "case_study",
+            "text": "You close your eyes when your friend points a torchlight towards your eye. Which sensory organ is involved?",
+            "passage": "2 All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.",
+            "options": [
+              "Skin",
+              "Eyes",
+              "Ears",
+              "Nose"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch6_cs1_q3",
+            "type": "case_study",
+            "text": "A baby cries when it hears thunder. What is the stimulus that is involved?",
+            "passage": "2 All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.",
+            "options": [
+              "sound",
+              "light",
+              "touch",
+              "pain"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch6_cs1_q4",
+            "type": "case_study",
+            "text": "Based on the situations below, which situations show a human responding to stimuli? I - A boy pulls his hand when touching a hot object. II - A girl is reading a book. III - A girl closes her ear when hearing thunder. IV - A boy is walking to school.",
+            "passage": "2 All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.",
+            "options": [
+              "I and II",
+              "II and IV",
+              "I and III",
+              "III and IV"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch6_cs1_q5",
+            "type": "case_study",
+            "text": "A response is:",
+            "passage": "2 All living organisms (plants and animals) respond and react to changes in the environment around them. The changes in the environment to which the organisms respond and react are called stimuli (singular: stimulus). The living organisms show response to stimuli such as light, heat, cold, sound, smell, taste, touch, pressure, pain, water, and force of gravity, etc. The response of organisms to a stimulus is usually in the form of some movement of their body parts. For example, if a man touches a very hot utensil accidently, he quickly pulls his hand away from the hot utensil. Here, heat is the stimulus and the man reacts by moving his hand away from the hot utensil. Similarly, when the Sun is bright, we close our eyes. In this case, light is the stimulus and we react by closing the eyes.",
+            "options": [
+              "The resting state of an organism",
+              "The internal condition of the body",
+              "A reaction to a change in the environment",
+              "A specialized nerve cell"
+            ],
+            "correctOptionIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "ch7",
+        "title": "How Do Organisms Reproduce?",
+        "chapterNum": 7,
+        "questions": [
+          {
+            "id": "ch7_mcq_q1",
+            "type": "mcq",
+            "text": "The two oviducts in a human female unite into an elastic bag-like structure known as:",
+            "options": [
+              "Vagina",
+              "Uterus",
+              "Fallopian tube",
+              "Cervix"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_mcq_q2",
+            "type": "mcq",
+            "text": "Where does fertilisation occur in human females?",
+            "options": [
+              "Uterus",
+              "Cervix",
+              "Oviduct",
+              "None of these"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_mcq_q3",
+            "type": "mcq",
+            "text": "IUCD is for:",
+            "options": [
+              "Vegetative propagation",
+              "Contraception",
+              "Increasing fertility",
+              "Avoiding miscarriage"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_mcq_q4",
+            "type": "mcq",
+            "text": "Which is the portion on which grafting is done that provides the roots?",
+            "options": [
+              "Stock",
+              "Scion",
+              "Both a and b",
+              "None of these"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_mcq_q5",
+            "type": "mcq",
+            "text": "When an animal is cut into pieces and each piece grows into a complex organism. What is the process?",
+            "options": [
+              "Budding",
+              "Fragmentation",
+              "Spore formation",
+              "Regeneration"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch7_mcq_q6",
+            "type": "mcq",
+            "text": "Which among the following does NOT reproduce by spore formation:",
+            "options": [
+              "Penicillium fungus",
+              "Yeast fungus",
+              "Mucor fungus",
+              "Rhizopus fungus"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_mcq_q7",
+            "type": "mcq",
+            "text": "What is the puberty age in human males?",
+            "options": [
+              "8-10",
+              "10-12",
+              "12-14",
+              "14-16"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_mcq_q8",
+            "type": "mcq",
+            "text": "Reason for the greater similarities among the offspring produced by asexual reproduction, is: (i) Asexual reproduction involves only one parent (ii) Asexual reproduction involves two parents (iii) Asexual reproduction involves gametes (iv) Asexual reproduction does not involve gametes",
+            "options": [
+              "(i) and (ii)",
+              "(i) and (iii)",
+              "(ii) and (iv)",
+              "(i) and (iv)"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch7_mcq_q9",
+            "type": "mcq",
+            "text": "Fruits are formed from:",
+            "options": [
+              "Stamen",
+              "Stigma",
+              "Ovary",
+              "Ovule"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_mcq_q10",
+            "type": "mcq",
+            "text": "An organism capable of reproducing by two asexual reproduction methods—one similar to the reproduction in yeast and the other similar to the reproduction in Planaria—is:",
+            "options": [
+              "Spirogyra",
+              "Hydra",
+              "Bryophyllum",
+              "Paramecium"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Unisexual flowers have separate male and female organs. | Reason (R): Cucumber, pumpkin, and watermelon are examples of unisexual flowers.",
+            "assertionText": "Unisexual flowers have separate male and female organs.",
+            "reasonText": "Cucumber, pumpkin, and watermelon are examples of unisexual flowers.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Condom is a safe contraceptive method to prevent pregnancy. | Reason (R): Condom prevents transmission of infection during the sexual act.",
+            "assertionText": "Condom is a safe contraceptive method to prevent pregnancy.",
+            "reasonText": "Condom prevents transmission of infection during the sexual act.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): Testes lie outside the body. | Reason (R): Sperms require a temperature lower than the body temperature for development.",
+            "assertionText": "Testes lie outside the body.",
+            "reasonText": "Sperms require a temperature lower than the body temperature for development.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_ar_q4",
+            "type": "assertion",
+            "text": "Assertion (A): Spores are unicellular bodies. | Reason (R): The parent body simply breaks up into smaller pieces on maturation.",
+            "assertionText": "Spores are unicellular bodies.",
+            "reasonText": "The parent body simply breaks up into smaller pieces on maturation.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_ar_q5",
+            "type": "assertion",
+            "text": "Assertion (A): Ovary is not an organ in the female reproductive system. | Reason (R): Ovary secretes female sex hormones estrogen and progesterone.",
+            "assertionText": "Ovary is not an organ in the female reproductive system.",
+            "reasonText": "Ovary secretes female sex hormones estrogen and progesterone.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch7_ar_q6",
+            "type": "assertion",
+            "text": "Assertion (A): Surgical methods are highly effective methods of contraception. | Reason (R): Surgical methods block gametes’ transport and hence prevent fertilization.",
+            "assertionText": "Surgical methods are highly effective methods of contraception.",
+            "reasonText": "Surgical methods block gametes’ transport and hence prevent fertilization.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_ar_q7",
+            "type": "assertion",
+            "text": "Assertion (A): Fertilisation will not occur in the absence of pollination. | Reason (R): Pollination brings male gametes closer to the female reproductive part of the flower.",
+            "assertionText": "Fertilisation will not occur in the absence of pollination.",
+            "reasonText": "Pollination brings male gametes closer to the female reproductive part of the flower.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_ar_q8",
+            "type": "assertion",
+            "text": "Assertion (A): Asexual reproduction is a primitive type of reproduction. | Reason (R): Asexual reproduction involves only mitotic cell division.",
+            "assertionText": "Asexual reproduction is a primitive type of reproduction.",
+            "reasonText": "Asexual reproduction involves only mitotic cell division.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_ar_q9",
+            "type": "assertion",
+            "text": "Assertion (A): Sexual reproduction involves two parents of different sexes, a male and a female. | Reason (R): Male and female gametes fuse to form a zygote in sexual reproduction.",
+            "assertionText": "Sexual reproduction involves two parents of different sexes, a male and a female.",
+            "reasonText": "Male and female gametes fuse to form a zygote in sexual reproduction.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_ar_q10",
+            "type": "assertion",
+            "text": "Assertion (A): In internal fertilization, male and female gametes fuse inside the female body. | Reason (R): In all fishes, fertilization takes place internally.",
+            "assertionText": "In internal fertilization, male and female gametes fuse inside the female body.",
+            "reasonText": "In all fishes, fertilization takes place internally.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_ar_q11",
+            "type": "assertion",
+            "text": "Assertion (A): The size of the human population is a cause for concern for many people. | Reason (R): An expanding population makes it harder to improve everybody’s standard of living.",
+            "assertionText": "The size of the human population is a cause for concern for many people.",
+            "reasonText": "An expanding population makes it harder to improve everybody’s standard of living.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_ar_q12",
+            "type": "assertion",
+            "text": "Assertion (A): Urethra in the human male acts as a urino-genital canal. | Reason (R): Urethra carries only urine while sperms are carried by vas deferens only.",
+            "assertionText": "Urethra in the human male acts as a urino-genital canal.",
+            "reasonText": "Urethra carries only urine while sperms are carried by vas deferens only.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_ar_q13",
+            "type": "assertion",
+            "text": "Assertion (A): The offspring produced by sexual reproduction is likely to adjust better in environmental fluctuation. | Reason (R): During the fusion of gametes, there is a mixing of genetic material from two parents.",
+            "assertionText": "The offspring produced by sexual reproduction is likely to adjust better in environmental fluctuation.",
+            "reasonText": "During the fusion of gametes, there is a mixing of genetic material from two parents.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch7_ar_q14",
+            "type": "assertion",
+            "text": "Assertion (A): Ovary lies at the lower part of the stamen. | Reason (R): Ovary in the flower produces ovules.",
+            "assertionText": "Ovary lies at the lower part of the stamen.",
+            "reasonText": "Ovary in the flower produces ovules.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch7_ar_q15",
+            "type": "assertion",
+            "text": "Assertion (A): Warts is a sexually transmitted disease. | Reason (R): Warts are caused by bacteria.",
+            "assertionText": "Warts is a sexually transmitted disease.",
+            "reasonText": "Warts are caused by bacteria.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_cs1_q1",
+            "type": "case_study",
+            "text": "What should be maintained for a healthy society?",
+            "passage": "2 The growing size of the human population is a cause of concern for all people. The rate of birth and death in a given population will determine its size. Reproduction is the process by which organisms increase their population. The process of sexual maturation for reproduction is gradual and takes place while general body growth is still going on. Some degree of sexual maturation does not necessarily mean that the mind or body is ready for sexual acts or for having and bringing up children. Various contraceptive devices are being used by human beings to control the size of the population.",
+            "options": [
+              "Rate of birth and death rate",
+              "Male and female sex ratio",
+              "Child sex ratio",
+              "None of these"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch7_cs1_q2",
+            "type": "case_study",
+            "text": "Which contraceptive method changes the hormonal balance of the body?",
+            "passage": "2 The growing size of the human population is a cause of concern for all people. The rate of birth and death in a given population will determine its size. Reproduction is the process by which organisms increase their population. The process of sexual maturation for reproduction is gradual and takes place while general body growth is still going on. Some degree of sexual maturation does not necessarily mean that the mind or body is ready for sexual acts or for having and bringing up children. Various contraceptive devices are being used by human beings to control the size of the population.",
+            "options": [
+              "Condoms",
+              "Diaphragms",
+              "Oral pills",
+              "Both a and b"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_cs1_q3",
+            "type": "case_study",
+            "text": "A common sign of sexual maturation in girls is:",
+            "passage": "2 The growing size of the human population is a cause of concern for all people. The rate of birth and death in a given population will determine its size. Reproduction is the process by which organisms increase their population. The process of sexual maturation for reproduction is gradual and takes place while general body growth is still going on. Some degree of sexual maturation does not necessarily mean that the mind or body is ready for sexual acts or for having and bringing up children. Various contraceptive devices are being used by human beings to control the size of the population.",
+            "options": [
+              "Low pitch voice",
+              "Appearance of moustache and beard",
+              "Development of mammary glands",
+              "Broadening of shoulders"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch7_cs1_q4",
+            "type": "case_study",
+            "text": "What are common signs of sexual maturation in boys?",
+            "passage": "2 The growing size of the human population is a cause of concern for all people. The rate of birth and death in a given population will determine its size. Reproduction is the process by which organisms increase their population. The process of sexual maturation for reproduction is gradual and takes place while general body growth is still going on. Some degree of sexual maturation does not necessarily mean that the mind or body is ready for sexual acts or for having and bringing up children. Various contraceptive devices are being used by human beings to control the size of the population.",
+            "options": [
+              "Broadening of shoulders",
+              "Development of mammary glands",
+              "Broadening of waist",
+              "High pitch of voice"
+            ],
+            "correctOptionIndex": 0
+          }
+        ]
+      },
+      {
+        "id": "ch8",
+        "title": "Heredity and Evolution",
+        "chapterNum": 8,
+        "questions": [
+          {
+            "id": "ch8_mcq_q1",
+            "type": "mcq",
+            "text": "Mendel went on to study science and mathematics at the:",
+            "options": [
+              "University of Vienna",
+              "University of Austria",
+              "University of Australia",
+              "None"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch8_mcq_q2",
+            "type": "mcq",
+            "text": "In human males all the chromosomes are paired perfectly except one pair. This/these unpaired chromosome is/are: (i) large chromosome (ii) small chromosome (iii) Y-chromosome (iv) X-chromosome",
+            "options": [
+              "(i) and (ii)",
+              "(iii) only",
+              "(iii) and (iv)",
+              "(ii) and (iv)"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Human females have a perfect pair of sex chromosomes (XX), but human males have a mismatched pair (XY), making both the X and the Y imperfectly paired in males."
+          },
+          {
+            "id": "ch8_mcq_q3",
+            "type": "mcq",
+            "text": "If a normal cell of human body contains 46 chromosomes, then the number of chromosomes in a sex cell of a human being is most likely to be:",
+            "options": [
+              "60",
+              "23",
+              "22",
+              "40"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Sex cells (gametes like sperm and eggs) are haploid, meaning they carry exactly half the number of chromosomes of a normal body cell."
+          },
+          {
+            "id": "ch8_mcq_q4",
+            "type": "mcq",
+            "text": "Which part of the DNA provides information for a protein?",
+            "options": [
+              "Chromosome",
+              "Mitochondria",
+              "RNA",
+              "Gene"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch8_mcq_q5",
+            "type": "mcq",
+            "text": "In peas, a pure tall plant (TT) is crossed with a pure short plant (tt). The ratio of pure tall plants to pure short plants in F2 generation will be:",
+            "options": [
+              "1 : 3",
+              "3 : 1",
+              "1 : 1",
+              "2 : 1"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "This is a great trick question! The overall phenotypic ratio of tall to short in the F2 generation is 3:1. However, the genotype ratio is 1(TT) : 2(Tt) : 1(tt). The question specifically asks for the ratio of"
+          },
+          {
+            "id": "ch8_mcq_q6",
+            "type": "mcq",
+            "text": "A trait in an organism is influenced by:",
+            "options": [
+              "paternal DNA only",
+              "maternal DNA only",
+              "both maternal and paternal DNA",
+              "neither by paternal nor by maternal DNA"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch8_mcq_q7",
+            "type": "mcq",
+            "text": "Which of the following determines the sex of a child?",
+            "options": [
+              "The length of the mother’s pregnancy",
+              "The length of time between ovulation and copulation",
+              "The presence of an X chromosome in an ovum",
+              "The presence of a Y chromosome in a sperm"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "All eggs (ova) carry an X chromosome. It is the sperm that carries either an X or a Y, thus determining the biological sex of the child."
+          },
+          {
+            "id": "ch8_mcq_q8",
+            "type": "mcq",
+            "text": "Which chromosome is not in a perfect pair in human males?",
+            "options": [
+              "Chromosome 13",
+              "X chromosome",
+              "Y chromosome",
+              "Both (b) and (c)"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch8_mcq_q9",
+            "type": "mcq",
+            "text": "What is the scientific/ancient name for all human beings?",
+            "options": [
+              "Monkey",
+              "Chimpanzee",
+              "Homo sapiens",
+              "Invertebrates"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch8_mcq_q10",
+            "type": "mcq",
+            "text": "The genetic constitution of an individual organism is known as its:",
+            "options": [
+              "phenotype",
+              "homozygous",
+              "genotype",
+              "allele"
+            ],
+            "correctOptionIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "ch9",
+        "title": "Our Environment",
+        "chapterNum": 9,
+        "questions": [
+          {
+            "id": "ch9_mcq_q1",
+            "type": "mcq",
+            "text": "In a given food chain if the amount of energy at the fourth trophic level is 6 kJ, what will be the energy available at the producer level?",
+            "options": [
+              "6000 kJ",
+              "20 kJ",
+              "60 kJ",
+              "600 kJ"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "According to the 10% law, energy multiplies by 10 as you move down the trophic levels. T4 = 6 kJ → T3 = 60 kJ → T2 = 600 kJ → T1 (Producer) = 6000 kJ."
+          },
+          {
+            "id": "ch9_mcq_q2",
+            "type": "mcq",
+            "text": "Environment includes:",
+            "options": [
+              "Land, air, water",
+              "Light, temperature, rainfall",
+              "Plants, animals, microbes",
+              "All of these"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch9_mcq_q3",
+            "type": "mcq",
+            "text": "Which of the following is a biodegradable waste?",
+            "options": [
+              "DDT",
+              "Aluminum can",
+              "Plastic bag",
+              "Cow dung"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch9_mcq_q4",
+            "type": "mcq",
+            "text": "Which of the following is the best way for disposal of vegetable and fruit peels?",
+            "options": [
+              "Landfill",
+              "Recycling",
+              "Composting",
+              "Burning"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch9_mcq_q5",
+            "type": "mcq",
+            "text": "Which group of waste materials can be classified as Non-biodegradable?",
+            "options": [
+              "Plant waste, used tea bags",
+              "Polythene bags, plastic toys",
+              "Used tea bags, paper straw",
+              "Old clothes, broken footwear"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch9_mcq_q6",
+            "type": "mcq",
+            "text": "Accumulation of non-biodegradable pesticides in the food chain in increasing amount at each higher trophic level is known as:",
+            "options": [
+              "Eutrophication",
+              "Pollution",
+              "Biomagnification",
+              "Accumulation"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch9_mcq_q7",
+            "type": "mcq",
+            "text": "The % of solar radiation absorbed by all green plants for photosynthesis is about:",
+            "options": [
+              "1%",
+              "5%",
+              "8%",
+              "10%"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "Plants capture only about 1% of the sunlight that falls on their leaves to convert into food energy."
+          },
+          {
+            "id": "ch9_mcq_q8",
+            "type": "mcq",
+            "text": "In an ecosystem, the 10% of energy available for transfer from one trophic level to the next is in the form of:",
+            "options": [
+              "heat energy",
+              "light energy",
+              "chemical energy",
+              "mechanical energy"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch9_mcq_q9",
+            "type": "mcq",
+            "text": "Which of the statements is incorrect?",
+            "options": [
+              "All green plants and blue-green algae are producers",
+              "Green plants get their food from organic compounds",
+              "Producers prepare their own food from inorganic compounds",
+              "Plants convert solar energy into chemical energy"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "This statement is incorrect because plants synthesize their food using"
+          },
+          {
+            "id": "ch9_mcq_q10",
+            "type": "mcq",
+            "text": "If a grasshopper is eaten by a frog, then the energy transfer will be from:",
+            "options": [
+              "producers to decomposers",
+              "producer to primary consumer",
+              "primary consumer to secondary consumer",
+              "secondary consumer to primary consumer"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch9_mcq_q11",
+            "type": "mcq",
+            "text": "What will happen if Deer is missing in the food chain given below? Grass → Deer → Tiger",
+            "options": [
+              "The population of tiger increases",
+              "The population of grass decreases",
+              "Tiger will start eating grass",
+              "The population of tiger decreases and the population of grass increases"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch9_mcq_q12",
+            "type": "mcq",
+            "text": "The transfer of Energy in a food chain is always:",
+            "options": [
+              "Unidirectional",
+              "Methane",
+              "Bi-directional",
+              "Random"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch9_mcq_q13",
+            "type": "mcq",
+            "text": "When is the World Environment Day celebrated?",
+            "options": [
+              "16 June",
+              "5 December",
+              "5 June",
+              "5 July"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch9_mcq_q14",
+            "type": "mcq",
+            "text": "Which of these is a greenhouse gas?",
+            "options": [
+              "Hydrogen Sulphide",
+              "Methane",
+              "Ozone",
+              "Carbon monoxide"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch9_mcq_q15",
+            "type": "mcq",
+            "text": "The decomposers are not included in the food chain. The correct reason for the same is because decomposers:",
+            "options": [
+              "Act at every trophic level of the food chain",
+              "Do not breakdown organic compounds",
+              "Convert organic material to inorganic forms",
+              "Release enzymes outside their body to convert organic material to inorganic forms"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch9_ar_q1",
+            "type": "assertion",
+            "text": "Assertion (A): Garden is an artificial ecosystem. | Reason (R): Biotic and abiotic components are manipulated by humans.",
+            "assertionText": "Garden is an artificial ecosystem.",
+            "reasonText": "Biotic and abiotic components are manipulated by humans.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch9_ar_q2",
+            "type": "assertion",
+            "text": "Assertion (A): Food chain is responsible for the entry of harmful chemicals in our bodies. | Reason (R): The length and complexity of food chains vary greatly.",
+            "assertionText": "Food chain is responsible for the entry of harmful chemicals in our bodies.",
+            "reasonText": "The length and complexity of food chains vary greatly.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch9_ar_q3",
+            "type": "assertion",
+            "text": "Assertion (A): Biotic components of the ecosystem continuously require energy to carry on life processes. | Reason (R): Abiotic components are non-living factors of the ecosystem.",
+            "assertionText": "Biotic components of the ecosystem continuously require energy to carry on life processes.",
+            "reasonText": "Abiotic components are non-living factors of the ecosystem.",
+            "options": [
+              "Both A and R are true and R is the correct explanation of A",
+              "Both A and R are true but R is not the correct explanation of A",
+              "A is true but R is false",
+              "A is false but R is true"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch9_cs1_q1",
+            "type": "case_study",
+            "text": "Ozone holes are more pronounced at the:",
+            "passage": "2 The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is \"good\" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.",
+            "options": [
+              "Equator",
+              "Tropic of cancer",
+              "Tropic of Capricorn",
+              "Poles"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch9_cs1_q2",
+            "type": "case_study",
+            "text": "Ozone molecules consists of:",
+            "passage": "2 The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is \"good\" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.",
+            "options": [
+              "Three oxygen atoms only",
+              "two oxygen atoms only",
+              "Only one atom of oxygen",
+              "None of the above"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch9_cs1_q3",
+            "type": "case_study",
+            "text": "U-V rays can cause diseases in humans like:",
+            "passage": "2 The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is \"good\" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.",
+            "options": [
+              "Skin cancer only",
+              "Cataract only",
+              "Lung cancer",
+              "Both (a) and (b)"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch9_cs1_q4",
+            "type": "case_study",
+            "text": "Which of the following is an ozone-depleting substance?",
+            "passage": "2 The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is \"good\" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.",
+            "options": [
+              "Sulphur dioxide",
+              "Methyl chloride",
+              "Carbon dioxide",
+              "Methane"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch9_cs1_q5",
+            "type": "case_study",
+            "text": "Depletion of the ozone layer is mainly due to:",
+            "passage": "2 The atmosphere is a blanket of air and a precious natural resource for sustaining life on the Earth. Unfortunately, human activities based on national/personal interests are causing harm to this common resource, notably by depleting the fragile ozone layer, which acts as a protective shield for life on the Earth. Ozone molecules consist of three oxygen atoms. Ozone molecules are exceedingly rare: fewer than ten in every million molecules of air. However, for nearly a billion years, their presence in the atmosphere has played a vital role in safeguarding life on Earth. The ozone in the troposphere (up to 110 kilometres above the Earth's surface) is 'bad' ozone which can damage lung tissues and plants. But about 90 per cent of ozone found in the stratosphere (between 10 and 40 kilometres above the Earth's surface) is \"good\" ozone which plays a beneficial role by absorbing dangerous ultraviolet (UV-B) radiations from the Sun. Without this beneficial ozone layer, humans would be more susceptible to certain diseases due to the increased incidence of ultraviolet rays from the Sun.",
+            "options": [
+              "Use of CFCs",
+              "Use of halogens",
+              "Both (a) and (b)",
+              "None of the above"
+            ],
+            "correctOptionIndex": 0
+          }
+        ]
+      }
+    ]
+  }
+]

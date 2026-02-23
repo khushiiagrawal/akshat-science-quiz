@@ -1,0 +1,211 @@
+Chapter - 10
+The Human Eye and the Colourful World
+
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. Colour of sky appears blue, due to the:**
+(A) atmospheric refraction
+(B) presence of plants in water
+(C) scattering of light
+(D) none of these
+
+* **ANSWER: C (scattering of light)**
+
+**Q.2. Twinkling of stars is due to:**
+(A) Reflection of light by clouds
+(B) scattering of light by dust particles
+(C) dispersion of light by water drops
+(D) atmospheric refraction of starlight
+
+* **ANSWER: D (atmospheric refraction of starlight)**
+
+**Q.3. Red colour is used as danger sign as:**
+(A) red colour scattered least by smoke
+(B) red colour scattered most by smoke
+(C) Red colour absorbs by the smoke
+(D) red colour moves fast in air
+
+* **ANSWER: A (red colour scattered least by smoke)**
+* *Explanation: Because red light has the longest wavelength in the visible spectrum, it is scattered the least by fog, smoke, or rain, allowing it to be seen from the farthest distance.*
+
+**Q.4. The scattering of light by colloidal particles is called:**
+(A) Tyndall effect
+(B) dispersion
+(C) atmospheric refraction
+(D) internal reflection
+
+* **ANSWER: A (Tyndall effect)**
+
+**Q.5. Which colour of light refracts most when passes through a prism?**
+(A) yellow
+(B) Red
+(C) orange
+(D) indigo
+
+* **ANSWER: D (indigo)**
+* *Explanation: Violet refracts the most. Since violet is not an option here, indigo is the next closest colour that bends the most among the choices provided.*
+
+**Q.6. Which of the following controls the amount of light entering the eye?**
+(A) pupil
+(B) iris
+(C) cornea
+(D) lens
+
+* **ANSWER: B (iris)**
+* *Explanation: The iris controls the amount of light by expanding or contracting to adjust the size of the pupil.*
+
+**Q.7. When white light passes through a prism, the component colour which undergoes maximum bending is:**
+(A) red
+(B) green
+(C) violet
+(D) blue
+
+* **ANSWER: C (violet)**
+
+**Q.8. The change of focal length of eye lens is caused by the action of the:**
+(A) ciliary muscles
+(B) iris
+(C) cornea
+(D) pupil
+
+* **ANSWER: A (ciliary muscles)**
+
+**Q.9. Sunlight is passed through a transparent medium having very fine particles. These particles scatter light. Which among the given components of light undergoes more scattering?**
+(A) red
+(B) orange
+(C) yellow
+(D) blue
+
+* **ANSWER: D (blue)**
+
+**Q.10. The least distance of distinct vision for a young adult with normal vision is about:**
+(A) 25 m
+(B) 2.5 cm
+(C) 25 cm
+(D) 2.5 m
+
+* **ANSWER: C (25 cm)**
+
+---
+
+### **ASSERTION AND REASON BASED QUESTIONS**
+
+**Instructions:** A statement of assertion (A) followed by a statement of reason (R) is given. Choose the correct answer out of the following choices.
+(A) Both Assertion and Reason are true and the reason is the correct explanation of assertion.
+(B) Both Assertion and Reason are true and the reason is not the correct explanation of assertion.
+(C) Assertion is true but the Reason is false.
+(D) Assertion is false but Reason is true.
+
+**1. Assertion (A):** A rainbow is a natural spectrum appearing in the sky after a rain shower.
+**Reason (R):** A rainbow is always formed in a direction opposite to that of the Sun.
+
+* **ANSWER: B** *(Both statements are true, but the direction of the rainbow is not the scientific explanation for why it is a natural spectrum).*
+
+**2. Assertion (A):** Myopia is called far-sightedness.
+**Reason (R):** Myopia is corrected by using a concave lens in front of eye lens.
+
+* **ANSWER: D** *(Assertion is false; Myopia is near-sightedness).*
+
+**3. Assertion (A):** When a beam of light strike fine particles of smoke, the path of the beam becomes visible.
+**Reason (R):** Fine particles of smoke scatter light.
+
+* **ANSWER: A**
+
+**4. Assertion (A):** White light is dispersed into its seven-colour components by a prism.
+**Reason (R):** Different colours of light bend through different angles with respect to the incident ray, as they pass through a prism.
+
+* **ANSWER: A**
+
+**5. Assertion (A):** The stars twinkle, while the planets do not.
+**Reason (R):** The stars are much bigger in size than the planets.
+
+* **ANSWER: C** *(Reason is factually considered false in this optical context; planets do not twinkle because they are much closer to Earth and act as extended light sources, whereas stars act as point sources).*
+
+**6. Assertion (A):** Cataract can be corrected by using bi-focal lens.
+**Reason (R):** The crystalline lens of old peoples become milky and cloudy; this is due to the age of person.
+
+* **ANSWER: D** *(Assertion is false; Cataracts require surgery to replace the cloudy lens. Bi-focal lenses are used for Presbyopia).*
+
+**7. Assertion (A):** Atmospheric refraction is responsible for advance sunrise and delayed sunset.
+**Reason (R):** This is happening due to the temperature difference between the layers of air.
+
+* **ANSWER: A** *(Explanation added: The temperature differences in the atmosphere create layers of varying optical density. Light from the sun bends as it passes through these layers, allowing us to see the sun slightly before it physically rises and after it physically sets).*
+
+---
+
+### **CASE STUDY BASED QUESTIONS**
+
+#### **Case Study 1**
+
+One of nature's most splendid masterpieces is the rainbow. A rainbow is an excellent demonstration of the dispersion of light and one more piece of evidence that visible light is composed of a spectrum of wavelengths, each associated with a distinct colour. To view a rainbow, the sun must be at your back as you look at an approximately 40 degree angle above the ground into a region of the atmosphere with suspended droplets of water or even a light mist. Each individual droplet of water acts as a tiny prism that both disperses the light and reflects it back to your eye.
+
+**Q(i) Formation of rainbow involves some natural phenomena which are in the correct order respectively is:**
+(A) refraction, dispersion, internal reflection and refraction
+(B) refraction, dispersion, internal reflection
+(C) reflection, refraction, dispersion and refraction
+(D) dispersion, reflection, refraction and internal reflection
+
+* **ANSWER: A (refraction, dispersion, internal reflection and refraction)**
+
+**Q(ii) During the formation of a rainbow the position of observer and sun is:**
+(A) Observer behind sun
+(B) sun behind the observer
+(C) Observer facing sun
+(D) at any position
+
+* **ANSWER: B (sun behind the observer)**
+
+**Q(iii) During the formation of rainbow, dispersion of sunlight is done by:**
+(A) tiny air molecules
+(B) dust particles of atmosphere
+(C) tiny droplets of rain water suspended in air
+(D) air and water
+
+* **ANSWER: C (tiny droplets of rain water suspended in air)**
+
+**Q(iv) The dispersion of light into its components by prism is due to:**
+(A) each component get deviated by the same angle by refraction
+(B) each component gets deviated by a different angle by refraction
+(C) reflection of each component light by different angle
+(D) reflection of each component light by same angle
+
+* **ANSWER: B (each component gets deviated by a different angle by refraction)**
+
+#### **Case Study 2**
+
+When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.
+
+**Q(i) For which colour the angle of deviation is minimum?**
+(A) Red
+(B) Blue
+(C) Violet
+(D) Yellow
+
+* **ANSWER: A (Red)**
+
+**Q(ii) When a white light falls on a prism, the ray at its surface suffers:**
+(A) Refraction only
+(B) dispersion only
+(C) deviation only
+(D) all of above
+
+* **ANSWER: D (all of above)**
+
+**Q(iii) In nature, dispersion of light is happening in:**
+(A) Blue colour of sky
+(B) Formation of rainbow
+(C) Twinkling of stars
+(D) advance sunrise
+
+* **ANSWER: B (Formation of rainbow)**
+
+**Q(iv) The cause of dispersion of light is:**
+(A) All colours of light travel with the speed more than the speed of light
+(B) All colours have different angle of deviation
+(C) All the colours of light do not travel with same speed
+(D) All the colours have same wavelength
+
+* **ANSWER: C (All the colours of light do not travel with same speed in the medium)**
+

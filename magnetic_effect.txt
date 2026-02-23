@@ -1,0 +1,143 @@
+Chapter - 12
+Magnetic Effects of Electric Current
+
+
+
+### **MULTIPLE CHOICE QUESTIONS**
+
+**Q.1. Choose the incorrect statement from the following regarding magnetic lines of field:**
+(a) The direction of the magnetic field at a point is taken to be the direction in which the north pole of a magnetic compass needle points.
+(b) Magnetic field lines are closed curves.
+(c) If magnetic field lines are parallel and equidistant, they represent zero field strength.
+(d) Relative strength of magnetic field is shown by the degree of closeness of the field lines.
+
+* **ANSWER: c**
+* *Explanation: Parallel and equidistant magnetic field lines represent a **uniform** magnetic field, not zero field strength.*
+
+**Q.2. The phenomenon of electromagnetic induction is:**
+(a) the process of charging a body.
+(b) the process of generating magnetic field due to a current passing through a coil.
+(c) producing induced current in a coil due to relative motion between a magnet and the coil.
+(d) the process of rotating a coil of an electric motor.
+
+* **ANSWER: c**
+
+**Q.3. Which of the following correctly describes the magnetic field near a long straight current-carrying wire?**
+(a) The field consists of straight lines perpendicular to the wire.
+(b) The field consists of straight lines parallel to the wire.
+(c) The field consists of radial lines originating from the wire.
+(d) The field consists of concentric circles centered on the wire.
+
+* **ANSWER: d**
+
+**Q.4. The device used for producing electric current is called a:**
+(a) generator.
+(b) galvanometer.
+(c) ammeter.
+(d) motor.
+
+* **ANSWER: a**
+
+**Q.5. The strength of magnetic field inside a long current-carrying straight solenoid is:**
+(a) More at the ends than at the centre
+(b) Minimum in the middle
+(c) Same at all points
+(d) Found to increase from one end to the other
+
+* **ANSWER: c**
+* *Explanation: The magnetic field inside a long straight solenoid is uniform, meaning it is the same at all points.*
+
+**Q.6. The essential difference between an AC generator and a DC generator is that:**
+(a) AC generator has an electromagnet while a DC generator has a permanent magnet.
+(b) DC generator will generate a higher voltage.
+(c) AC generator will generate a higher voltage.
+(d) AC generator has slip rings while the DC generator has a commutator.
+
+* **ANSWER: d**
+
+**Q.7. Choose the incorrect statements from the following regarding magnetic lines of field:**
+*(Note: This is a duplicate of Q.1)*
+(a) the direction of magnetic field at a point is taken to be the direction in which the north pole of a magnetic compass needle points
+(b) magnetic field lines are closed curves
+(c) if magnetic field lines are parallel and equidistant, they represent zero field strength
+(d) relative strength of magnetic field is shown by the degree of closeness of the field lines.
+
+* **ANSWER: c**
+
+**Q.8. What should be the core of an electromagnet?**
+(a) Soft iron
+(b) Hard iron
+(c) Rusted iron
+(d) None of above
+
+* **ANSWER: a**
+* *Explanation: Soft iron is used because it easily loses its magnetism when the current is switched off.*
+
+**Q.9. The most important safety method used for protecting home appliances from short-circuiting or overloading is:**
+(a) earthing
+(b) use of stabilisers
+(c) use of fuse
+(d) use of electric metre
+
+* **ANSWER: c**
+
+**Q.10. No force acts on a current carrying conductor when it is placed:**
+(a) Perpendicular to the magnetic field
+(b) Parallel to the magnetic field
+(c) Far away from the magnetic field
+(d) Inside a magnetic field
+
+* **ANSWER: b**
+* *Explanation: The magnetic force is zero when the conductor is placed parallel (or anti-parallel) to the direction of the magnetic field.*
+
+**Q.11. The direction of force on a current carrying conductor in a magnetic field is given by:**
+(a) Fleming’s left-hand rule.
+(b) Fleming’s right-hand rule.
+(c) Right hand thumb rule.
+(d) Left hand thumb rule.
+
+* **ANSWER: a**
+
+**Q.12. Switches are connected to:**
+(a) live wire.
+(b) neutral wire.
+(c) earth wire.
+(d) anyone.
+
+* **ANSWER: a**
+* *Explanation: Switches are always connected to the live wire so that when the switch is off, the appliance is completely disconnected from the high voltage supply.*
+
+**Q.13. Two magnetic field lines:**
+(a) Intersect at neutral point
+(b) Never intersect each other
+(c) Intersect near north-pole or south pole
+(d) Intersect at the midpoint of the magnet
+
+* **ANSWER: b**
+
+---
+
+### **CASE STUDY QUESTION**
+
+**Case Study:**
+The region around a magnet where magnetism acts is represented by the magnetic field. The force of magnetism is due to moving charge or some magnetic material. Like stationary charges produce an electric field proportional to the magnitude of charge, moving charges produce magnetic fields proportional to the current. In other words, a current carrying conductor produces a magnetic field around it. The subatomic particles in the conductor like the electrons moving in atomic orbitals, are responsible for the production of magnetic field. The magnetic field lines around a straight conductor (straight wire) carrying current are concentric circles whose centres lie on the wire.
+
+**Q.1. The magnetic field associated with a current-carrying straight conductor is in an anti-clockwise direction. If the conductor was held horizontally along east-west direction, what is the direction of current through it?**
+
+* **ANSWER:** The direction of current will be from East to West.
+
+**Q.2. Name and state the rule applied to determine the direction of magnetic field in a straight current-carrying conductor.**
+
+* **ANSWER:** **Right-Hand Thumb Rule**. Imagine that you are holding a straight current-carrying conductor in your right hand so that your thumb points in the direction of the current; the direction of your fingers encircling the wire will give the direction of the magnetic field.
+
+**Q.3. Ramus performs an experiment to study the magnetic effect of current around a current-carrying straight conductor with the help of a magnetic compass. He reports that:**
+(a) The degree of deflection of magnetic compass increases when the compass is moved away from the conductor.
+(b) The degree of deflection of the magnetic compass increases when the current through the conductor is increased.
+**Which of the above observations of the student appears to be wrong and why?**
+
+* **ANSWER:** Observation (a) is wrong because as the distance from the conductor increases, the strength of the magnetic field decreases. Therefore, the deflection of the compass should decrease, not increase.
+
+**Q.4. What type of field is produced by stationary and moving charges respectively?**
+
+* **ANSWER:** Stationary charges produce an electric field proportional to the magnitude of the charge, while moving charges produce a magnetic field proportional to the current.
+
