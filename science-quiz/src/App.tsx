@@ -50,8 +50,8 @@ export default function App() {
               letterSpacing: '0.04em',
             }}
           >
-            <span style={{ fontSize: '1.25rem' }}>⚛️</span>
-            <span>SciQuest</span>
+            <span style={{ fontSize: '1.25rem' }}>🧑🏼‍🔬</span>
+            <span>Science Quiz</span>
           </button>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>

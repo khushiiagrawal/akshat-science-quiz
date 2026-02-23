@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import { useQuiz } from '../context/QuizContext';
 import type { ViewState, Question } from '../data/types';
 import { ChevronLeft, ChevronRight, Send } from 'lucide-react';
@@ -11,56 +11,230 @@ interface Props {
 
 const OPTION_LABELS = ['A', 'B', 'C', 'D'];
 
-// ── Section label badges ────────────────────────────────────────────────────
-const TYPE_BADGE: Record<string, { label: string; color: string }> = {
-    mcq: { label: 'MCQ', color: 'var(--accent)' },
-    assertion: { label: 'Assertion & Reason', color: '#8b5cf6' },
-    case_study: { label: 'Case Study', color: '#0891b2' },
+// ── Question group types ────────────────────────────────────────────────────
+type QuestionGroup =
+    | { kind: 'mcq'; question: Question }
+    | { kind: 'assertion'; question: Question }
+    | { kind: 'case_study'; passage: string; questions: Question[] };
+
+function buildGroups(questions: Question[]): QuestionGroup[] {
+    const groups: QuestionGroup[] = [];
+    let i = 0;
+    while (i < questions.length) {
+        const q = questions[i];
+        if (q.type === 'case_study' && q.passage) {
+            // Collect all consecutive case study questions with the same passage
+            const passageQuestions: Question[] = [q];
+            let j = i + 1;
+            while (j < questions.length && questions[j].type === 'case_study' && questions[j].passage === q.passage) {
+                passageQuestions.push(questions[j]);
+                j++;
+            }
+            groups.push({ kind: 'case_study', passage: q.passage, questions: passageQuestions });
+            i = j;
+        } else if (q.type === 'assertion') {
+            groups.push({ kind: 'assertion', question: q });
+            i++;
+        } else {
+            groups.push({ kind: 'mcq', question: q });
+            i++;
+        }
+    }
+    return groups;
+}
+
+// ── Styles ──────────────────────────────────────────────────────────────────
+const sectionHeadingStyle: React.CSSProperties = {
+    display: 'flex',
+    alignItems: 'center',
+    gap: 8,
+    fontWeight: 800,
+    fontSize: '0.85rem',
+    letterSpacing: '0.08em',
+    textTransform: 'uppercase',
+    marginBottom: '0.75rem',
 };
 
-// ── Assertion-Reason question card ──────────────────────────────────────────
-function AssertionCard({ q }: { q: Question }) {
+// ── Option button for a single question ────────────────────────────────────
+function OptionButton({ opt, idx, chosen, onSelect }: {
+    opt: string; idx: number; chosen: boolean; onSelect: () => void;
+}) {
     return (
-        <div className="space-y-2 mb-4">
+        <button
+            onClick={onSelect}
+            className="w-full text-left px-3 py-2.5 rounded-xl border-2 transition-all flex items-start gap-2.5 hover:scale-[1.01] active:scale-100"
+            style={{
+                borderColor: chosen ? 'var(--accent)' : 'var(--border)',
+                background: chosen ? 'var(--accent-light)' : 'var(--card)',
+            }}
+        >
+            <span className="flex-shrink-0 w-5 h-5 rounded-full border-2 flex items-center justify-center text-xs font-bold mt-0.5"
+                style={{
+                    borderColor: chosen ? 'var(--accent)' : 'var(--border)',
+                    background: chosen ? 'var(--accent)' : 'transparent',
+                    color: chosen ? 'white' : 'var(--text-muted)',
+                }}>
+                {OPTION_LABELS[idx]}
+            </span>
+            <span className="leading-snug flex-1 text-base" style={{ color: 'var(--text)' }}>{opt}</span>
+        </button>
+    );
+}
+
+// ── Case Study Group ────────────────────────────────────────────────────────
+function CaseStudyGroupCard({ group, answers, onSelect }: {
+    group: Extract<QuestionGroup, { kind: 'case_study' }>;
+    answers: Record<string, number | null>;
+    onSelect: (qId: string, idx: number) => void;
+}) {
+    const romanNumerals = ['(i)', '(ii)', '(iii)', '(iv)', '(v)', '(vi)', '(vii)', '(viii)'];
+
+    return (
+        <div className="card p-4 space-y-4">
+            {/* Heading */}
+            <div style={{ ...sectionHeadingStyle, color: '#0891b2' }}>
+                <span>📖</span>
+                <span>Case Study Questions</span>
+            </div>
+
+            {/* Passage */}
+            <div className="rounded-xl p-4 text-sm leading-relaxed"
+                style={{ background: 'rgba(8,145,178,0.08)', border: '1px solid rgba(8,145,178,0.2)', color: 'var(--text)' }}>
+                {group.passage}
+            </div>
+
+            {/* Sub-questions */}
+            <div className="space-y-5">
+                {group.questions.map((q, qi) => {
+                    const chosen = answers[q.id] ?? null;
+                    return (
+                        <div key={q.id} className="space-y-2">
+                            {/* Sub-question text */}
+                            <p className="font-semibold text-base leading-snug" style={{ color: 'var(--text)' }}>
+                                <span style={{ color: '#0891b2', marginRight: 6 }}>{romanNumerals[qi] ?? `(${qi + 1})`}</span>
+                                {q.text}
+                            </p>
+                            {/* Options */}
+                            <div className="space-y-1.5 pl-5">
+                                {q.options.map((opt, i) => (
+                                    <OptionButton
+                                        key={i}
+                                        opt={opt}
+                                        idx={i}
+                                        chosen={chosen === i}
+                                        onSelect={() => onSelect(q.id, i)}
+                                    />
+                                ))}
+                            </div>
+                        </div>
+                    );
+                })}
+            </div>
+        </div>
+    );
+}
+
+// ── Assertion Reasoning Group ───────────────────────────────────────────────
+function AssertionGroupCard({ group, answers, onSelect }: {
+    group: Extract<QuestionGroup, { kind: 'assertion' }>;
+    answers: Record<string, number | null>;
+    onSelect: (qId: string, idx: number) => void;
+}) {
+    const q = group.question;
+    const chosen = answers[q.id] ?? null;
+
+    return (
+        <div className="card p-4 space-y-4">
+            {/* Heading */}
+            <div style={{ ...sectionHeadingStyle, color: '#8b5cf6' }}>
+                <span>🧠</span>
+                <span>Assertion Reasoning</span>
+            </div>
+
+            {/* Assertion block */}
             <div className="rounded-xl p-3 text-sm"
                 style={{ background: 'rgba(139,92,246,0.1)', border: '1px solid rgba(139,92,246,0.25)' }}>
                 <span className="font-bold text-xs uppercase tracking-wide" style={{ color: '#8b5cf6' }}>Assertion (A)</span>
-                <p className="mt-1" style={{ color: 'var(--text)' }}>{q.assertionText}</p>
+                <p className="mt-1 text-base leading-relaxed" style={{ color: 'var(--text)' }}>{q.assertionText}</p>
             </div>
+
+            {/* Reason block */}
             <div className="rounded-xl p-3 text-sm"
                 style={{ background: 'rgba(6,182,212,0.08)', border: '1px solid rgba(6,182,212,0.2)' }}>
                 <span className="font-bold text-xs uppercase tracking-wide" style={{ color: '#0891b2' }}>Reason (R)</span>
-                <p className="mt-1" style={{ color: 'var(--text)' }}>{q.reasonText}</p>
+                <p className="mt-1 text-base leading-relaxed" style={{ color: 'var(--text)' }}>{q.reasonText}</p>
+            </div>
+
+            <p className="text-xs font-medium" style={{ color: 'var(--text-muted)' }}>
+                Choose the correct statement about Assertion (A) and Reason (R):
+            </p>
+
+            {/* Options */}
+            <div className="space-y-2">
+                {q.options.map((opt, i) => (
+                    <OptionButton
+                        key={i}
+                        opt={opt}
+                        idx={i}
+                        chosen={chosen === i}
+                        onSelect={() => onSelect(q.id, i)}
+                    />
+                ))}
             </div>
         </div>
     );
 }
 
-// ── Case Study passage card ──────────────────────────────────────────────────
-function PassageCard({ passage }: { passage: string }) {
-    const [expanded, setExpanded] = useState(false);
-    const isLong = passage.length > 300;
-    const shown = isLong && !expanded ? passage.slice(0, 300) + '…' : passage;
+// ── MCQ Card ────────────────────────────────────────────────────────────────
+function MCQCard({ group, groupIdx, totalGroups, answers, onSelect }: {
+    group: Extract<QuestionGroup, { kind: 'mcq' }>;
+    groupIdx: number;
+    totalGroups: number;
+    answers: Record<string, number | null>;
+    onSelect: (qId: string, idx: number) => void;
+}) {
+    const q = group.question;
+    const chosen = answers[q.id] ?? null;
+
     return (
-        <div className="rounded-xl p-3 mb-4 text-sm"
-            style={{ background: 'rgba(8,145,178,0.08)', border: '1px solid rgba(8,145,178,0.2)' }}>
-            <span className="font-bold text-xs uppercase tracking-wide" style={{ color: '#0891b2' }}>📖 Case Study Passage</span>
-            <p className="mt-1 leading-relaxed" style={{ color: 'var(--text)' }}>{shown}</p>
-            {isLong && (
-                <button className="text-xs font-semibold mt-1" style={{ color: '#0891b2' }}
-                    onClick={() => setExpanded(e => !e)}>
-                    {expanded ? 'Show less ▲' : 'Read more ▼'}
-                </button>
-            )}
+        <div className="card p-4 space-y-4">
+            {/* Header */}
+            <div className="flex items-center gap-2">
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-full"
+                    style={{ background: 'var(--accent-light)', color: 'var(--accent)' }}>
+                    Q {groupIdx + 1} / {totalGroups}
+                </span>
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-full"
+                    style={{ background: 'rgba(79,159,255,0.15)', color: 'var(--accent)' }}>
+                    MCQ
+                </span>
+            </div>
+
+            <p className="text-base font-medium leading-relaxed" style={{ color: 'var(--text)' }}>{q.text}</p>
+
+            <div className="space-y-2">
+                {q.options.map((opt, i) => (
+                    <OptionButton
+                        key={i}
+                        opt={opt}
+                        idx={i}
+                        chosen={chosen === i}
+                        onSelect={() => onSelect(q.id, i)}
+                    />
+                ))}
+            </div>
         </div>
     );
 }
 
+// ── Main Component ───────────────────────────────────────────────────────────
 export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) {
     const { state, subjects, saveAnswer, updateTime, submitQuiz } = useQuiz();
 
     const chapter = subjects.flatMap(s => s.chapters).find(c => c.id === chapterId);
-    const [current, setCurrent] = useState(0);
+    const groups = useMemo(() => buildGroups(chapter?.questions ?? []), [chapter]);
+
+    const [currentGroup, setCurrentGroup] = useState(0);
     const [showPalette, setShowPalette] = useState(false);
     const [timeMs, setTimeMs] = useState(state.chaptersData[chapterId]?.timeTakenMs ?? 0);
     const timerRef = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
@@ -79,10 +253,9 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
         return () => clearInterval(t);
     }, [chapterId, timeMs, updateTime]);
 
-    const handleSelect = useCallback((idx: number) => {
-        if (!chapter) return;
-        saveAnswer(chapterId, chapter.questions[current].id, idx);
-    }, [chapter, chapterId, current, saveAnswer]);
+    const handleSelect = useCallback((qId: string, idx: number) => {
+        saveAnswer(chapterId, qId, idx);
+    }, [chapterId, saveAnswer]);
 
     const handleSubmit = () => {
         if (!chapter) return;
@@ -93,20 +266,22 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
 
     if (!chapter) return <div>Chapter not found</div>;
 
-    const q = chapter.questions[current];
-    const selectedIdx = answers[q.id] ?? null;
-    const answeredCount = Object.values(answers).filter(v => v !== null).length;
-    const badge = TYPE_BADGE[q.type] ?? TYPE_BADGE.mcq;
-
     const fmt = (ms: number) => {
         const s = Math.floor(ms / 1000);
         return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
     };
 
-    // Detect if next question has the same passage (to avoid re-showing it)
-    const prevQ = current > 0 ? chapter.questions[current - 1] : null;
-    const showPassage = q.type === 'case_study' && q.passage &&
-        (!prevQ || prevQ.type !== 'case_study' || prevQ.passage !== q.passage);
+    const totalQuestions = chapter.questions.length;
+    const answeredCount = Object.values(answers).filter(v => v !== null && v !== undefined).length;
+
+    // For question palette — map each question to its group index
+    const questionToGroup: Record<string, number> = {};
+    groups.forEach((g, gi) => {
+        if (g.kind === 'case_study') g.questions.forEach(q => { questionToGroup[q.id] = gi; });
+        else questionToGroup[g.question.id] = gi;
+    });
+
+    const group = groups[currentGroup];
 
     return (
         <div className="fade-in space-y-3">
@@ -117,7 +292,7 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
                         {chapter.title}
                     </div>
                     <div className="text-xs" style={{ color: 'var(--text-muted)' }}>
-                        {answeredCount}/{chapter.questions.length} answered
+                        {answeredCount}/{totalQuestions} answered
                     </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -144,12 +319,14 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
                         {chapter.questions.map((qp, i) => {
                             const ans = answers[qp.id];
                             const isAnswered = ans !== null && ans !== undefined;
+                            const isCurrentGroup = questionToGroup[qp.id] === currentGroup;
                             return (
-                                <button key={qp.id} onClick={() => { setCurrent(i); setShowPalette(false); }}
+                                <button key={qp.id}
+                                    onClick={() => { setCurrentGroup(questionToGroup[qp.id]); setShowPalette(false); }}
                                     className="w-8 h-8 rounded-md text-xs font-semibold transition-all hover:scale-110"
                                     style={{
-                                        background: i === current ? 'var(--accent)' : isAnswered ? '#10b981' : 'var(--border)',
-                                        color: (isAnswered || i === current) ? 'white' : 'var(--text-muted)',
+                                        background: isCurrentGroup ? 'var(--accent)' : isAnswered ? '#10b981' : 'var(--border)',
+                                        color: (isAnswered || isCurrentGroup) ? 'white' : 'var(--text-muted)',
                                     }}
                                 >
                                     {i + 1}
@@ -162,78 +339,37 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
 
             {/* Progress bar */}
             <div className="progress-bar" style={{ height: '0.3rem' }}>
-                <div className="progress-fill" style={{ width: `${((current + 1) / chapter.questions.length) * 100}%` }} />
+                <div className="progress-fill" style={{ width: `${((currentGroup + 1) / groups.length) * 100}%` }} />
             </div>
 
-            {/* Question card */}
-            <div className="card p-4">
-                {/* Header row */}
-                <div className="flex items-center justify-between gap-2 mb-3">
-                    <div className="flex items-center gap-2">
-                        <span className="text-xs font-semibold px-2 py-0.5 rounded-full"
-                            style={{ background: 'var(--accent-light)', color: 'var(--accent)' }}>
-                            Q {current + 1} / {chapter.questions.length}
-                        </span>
-                        <span className="text-xs font-semibold px-2 py-0.5 rounded-full"
-                            style={{ background: `${badge.color}20`, color: badge.color }}>
-                            {badge.label}
-                        </span>
-                    </div>
-                </div>
-
-                {/* Case study passage */}
-                {showPassage && q.passage && <PassageCard passage={q.passage} />}
-
-                {/* Assertion-reason display */}
-                {q.type === 'assertion' ? (
-                    <>
-                        <AssertionCard q={q} />
-                        <p className="text-xs font-medium mb-3" style={{ color: 'var(--text-muted)' }}>
-                            Choose the correct statement about Assertion (A) and Reason (R):
-                        </p>
-                    </>
-                ) : (
-                    <p className="text-base font-medium leading-relaxed mb-4" style={{ color: 'var(--text)' }}>
-                        {q.text}
-                    </p>
-                )}
-
-                {/* Options */}
-                <div className="space-y-2">
-                    {q.options.map((opt, i) => {
-                        const chosen = selectedIdx === i;
-                        return (
-                            <button key={i} onClick={() => handleSelect(i)}
-                                className="w-full text-left px-3 py-2.5 rounded-xl border-2 transition-all flex items-start gap-2.5 hover:scale-[1.01] active:scale-100"
-                                style={{
-                                    borderColor: chosen ? 'var(--accent)' : 'var(--border)',
-                                    background: chosen ? 'var(--accent-light)' : 'var(--card)',
-                                }}
-                            >
-                                <span className="flex-shrink-0 w-5 h-5 rounded-full border-2 flex items-center justify-center text-xs font-bold mt-0.5"
-                                    style={{
-                                        borderColor: chosen ? 'var(--accent)' : 'var(--border)',
-                                        background: chosen ? 'var(--accent)' : 'transparent',
-                                        color: chosen ? 'white' : 'var(--text-muted)',
-                                    }}>
-                                    {OPTION_LABELS[i]}
-                                </span>
-                                <span className="leading-snug flex-1 text-base" style={{ color: 'var(--text)' }}>{opt}</span>
-                            </button>
-                        );
-                    })}
-                </div>
+            {/* Group counter badge */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-full"
+                    style={{ background: 'var(--accent-light)', color: 'var(--accent)' }}>
+                    Section {currentGroup + 1} / {groups.length}
+                </span>
             </div>
+
+            {/* Render the current group */}
+            {group.kind === 'case_study' && (
+                <CaseStudyGroupCard group={group} answers={answers} onSelect={handleSelect} />
+            )}
+            {group.kind === 'assertion' && (
+                <AssertionGroupCard group={group} answers={answers} onSelect={handleSelect} />
+            )}
+            {group.kind === 'mcq' && (
+                <MCQCard group={group} groupIdx={currentGroup} totalGroups={groups.length} answers={answers} onSelect={handleSelect} />
+            )}
 
             {/* Navigation */}
             <div className="flex items-center justify-between gap-2">
-                <button className="btn-outline" disabled={current === 0}
-                    onClick={() => setCurrent(c => c - 1)}
-                    style={{ opacity: current === 0 ? 0.4 : 1 }}>
+                <button className="btn-outline" disabled={currentGroup === 0}
+                    onClick={() => setCurrentGroup(g => g - 1)}
+                    style={{ opacity: currentGroup === 0 ? 0.4 : 1 }}>
                     <ChevronLeft size={14} /> Prev
                 </button>
-                {current < chapter.questions.length - 1 ? (
-                    <button className="btn-primary" onClick={() => setCurrent(c => c + 1)}>
+                {currentGroup < groups.length - 1 ? (
+                    <button className="btn-primary" onClick={() => setCurrentGroup(g => g + 1)}>
                         Next <ChevronRight size={14} />
                     </button>
                 ) : (
@@ -244,10 +380,10 @@ export default function ActiveQuiz({ chapterId, subjectId, onNavigate }: Props) 
             </div>
 
             {/* Early submit */}
-            {answeredCount > 0 && current < chapter.questions.length - 1 && (
+            {answeredCount > 0 && currentGroup < groups.length - 1 && (
                 <button className="w-full text-sm font-semibold py-2.5 rounded-xl"
                     style={{ background: '#10b981', color: 'white' }} onClick={handleSubmit}>
-                    Submit Quiz ({answeredCount}/{chapter.questions.length} answered)
+                    Submit Quiz ({answeredCount}/{totalQuestions} answered)
                 </button>
             )}
         </div>

@@ -203,15 +203,123 @@
             "correctOptionIndex": 0
           },
           {
+            "id": "ch10_cs_reflec_q1",
+            "type": "case_study",
+            "text": "Which type of mirror is used outside the driver's side of a vehicle?",
+            "passage": "Light is a form of energy which induces sensation of vision to our eyes. The phenomenon of bouncing back of light rays in the same medium on striking a smooth surface is called reflection of light. If a parallel beam of incident rays remains parallel even after reflection and goes only in one direction, it is known as regular reflection. It takes place mostly in plane mirrors or highly polished metal surfaces. The mirror outside the driver side of a vehicle is usually a spherical mirror and printed on such a mirror is usually the warning 'vehicles in this mirror are closer than they appear.'",
+            "options": [
+              "Plane mirror",
+              "Concave mirror",
+              "Convex mirror",
+              "Magic mirror"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "A convex mirror is used because it has a wider field of view, allowing the driver to see more of the road behind."
+          },
+          {
+            "id": "ch10_cs_reflec_q2",
+            "type": "case_study",
+            "text": "No matter how far you stand from a mirror, your image appears erect. The mirror can be:",
+            "passage": "Light is a form of energy which induces sensation of vision to our eyes. The phenomenon of bouncing back of light rays in the same medium on striking a smooth surface is called reflection of light. If a parallel beam of incident rays remains parallel even after reflection and goes only in one direction, it is known as regular reflection. It takes place mostly in plane mirrors or highly polished metal surfaces. The mirror outside the driver side of a vehicle is usually a spherical mirror and printed on such a mirror is usually the warning 'vehicles in this mirror are closer than they appear.'",
+            "options": [
+              "Plane",
+              "Concave",
+              "Convex",
+              "Either plane or convex"
+            ],
+            "correctOptionIndex": 3
+          },
+          {
+            "id": "ch10_cs_reflec_q3",
+            "type": "case_study",
+            "text": "If an object is placed at 10 cm from a convex mirror of radius of curvature 60 cm, find the position of the image.",
+            "passage": "Light is a form of energy which induces sensation of vision to our eyes. The phenomenon of bouncing back of light rays in the same medium on striking a smooth surface is called reflection of light. If a parallel beam of incident rays remains parallel even after reflection and goes only in one direction, it is known as regular reflection. It takes place mostly in plane mirrors or highly polished metal surfaces. The mirror outside the driver side of a vehicle is usually a spherical mirror and printed on such a mirror is usually the warning 'vehicles in this mirror are closer than they appear.'",
+            "options": [
+              "4 cm",
+              "7.5 cm",
+              "10 cm",
+              "12.5 cm"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "f = R/2 = 30 cm. Using mirror formula 1/v + 1/u = 1/f, with u = -10 cm and f = +30 cm, we get v = 7.5 cm."
+          },
+          {
+            "id": "ch10_cs_reflec_q4",
+            "type": "case_study",
+            "text": "The focal length of a mirror is 12 cm. The radius of curvature is:",
+            "passage": "Light is a form of energy which induces sensation of vision to our eyes. The phenomenon of bouncing back of light rays in the same medium on striking a smooth surface is called reflection of light. If a parallel beam of incident rays remains parallel even after reflection and goes only in one direction, it is known as regular reflection. It takes place mostly in plane mirrors or highly polished metal surfaces. The mirror outside the driver side of a vehicle is usually a spherical mirror and printed on such a mirror is usually the warning 'vehicles in this mirror are closer than they appear.'",
+            "options": [
+              "12 cm",
+              "24 cm",
+              "20 cm",
+              "36 cm"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Radius of curvature R = 2f = 2 × 12 = 24 cm."
+          },
+          {
+            "id": "ch10_cs_lens_q1",
+            "type": "case_study",
+            "text": "The location of image formed by a convex lens when the object is placed at infinity is:",
+            "passage": "When a ray is incident parallel to the principal axis, then after refraction, it passes through the focus or appears to come from the focus. When a ray goes through the optical centre of the lens, it passes without any deviation. If the object is placed between the focus and optical center of the convex lens, an erect and magnified image is formed. As the object is brought closer to the convex lens from infinity to focus, the image moves away from the convex lens from focus to infinity. A concave lens always gives a virtual, erect and diminished image irrespective of the position of the object.",
+            "options": [
+              "At focus",
+              "At 2F",
+              "At optical center",
+              "Between F and 2F"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_cs_lens_q2",
+            "type": "case_study",
+            "text": "When the object is placed at the focus of a concave lens, the image formed is:",
+            "passage": "When a ray is incident parallel to the principal axis, then after refraction, it passes through the focus or appears to come from the focus. When a ray goes through the optical centre of the lens, it passes without any deviation. If the object is placed between the focus and optical center of the convex lens, an erect and magnified image is formed. As the object is brought closer to the convex lens from infinity to focus, the image moves away from the convex lens from focus to infinity. A concave lens always gives a virtual, erect and diminished image irrespective of the position of the object.",
+            "options": [
+              "Real and smaller",
+              "Virtual and smaller",
+              "Virtual and inverted",
+              "Real and erect"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch10_cs_lens_q3",
+            "type": "case_study",
+            "text": "The size of image formed by a convex lens when the object is placed at the focus of convex lens is:",
+            "passage": "When a ray is incident parallel to the principal axis, then after refraction, it passes through the focus or appears to come from the focus. When a ray goes through the optical centre of the lens, it passes without any deviation. If the object is placed between the focus and optical center of the convex lens, an erect and magnified image is formed. As the object is brought closer to the convex lens from infinity to focus, the image moves away from the convex lens from focus to infinity. A concave lens always gives a virtual, erect and diminished image irrespective of the position of the object.",
+            "options": [
+              "Highly magnified",
+              "Point in size",
+              "Small",
+              "Same as that of object"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch10_cs_lens_q4",
+            "type": "case_study",
+            "text": "When the object is placed at 2F in front of a convex lens, the location of image is:",
+            "passage": "When a ray is incident parallel to the principal axis, then after refraction, it passes through the focus or appears to come from the focus. When a ray goes through the optical centre of the lens, it passes without any deviation. If the object is placed between the focus and optical center of the convex lens, an erect and magnified image is formed. As the object is brought closer to the convex lens from infinity to focus, the image moves away from the convex lens from focus to infinity. A concave lens always gives a virtual, erect and diminished image irrespective of the position of the object.",
+            "options": [
+              "At F",
+              "Between F and optical center",
+              "At infinity",
+              "At 2F on opposite side"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "When object is at 2F, image is formed at 2F on the other side of the lens — same size, real, and inverted."
+          },
+          {
             "id": "ch10_cs1_q1",
             "type": "case_study",
-            "text": "How is absolute refractive index () related to the speed of light in a vacuum () and the speed of light in the medium ()?",
-            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "text": "How is absolute refractive index (μ) related to the speed of light in a vacuum (c) and the speed of light in the medium (vm)?",
+            "passage": "The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by, μ = sin i/sin r. Absolute refractive indices of some of the materials A, B, C and D are given in the following table:\n\nMedium A: 1.54 | Medium B: 1.33 | Medium C: 2.42 | Medium D: 1.65",
             "options": [
-              "(b)",
-              "—",
-              "(d)",
-              "—"
+              "μ = C/vm",
+              "μ = cvm",
+              "μ = Vm",
+              "vμ = c"
             ],
             "correctOptionIndex": 3
           },
@@ -219,7 +327,7 @@
             "id": "ch10_cs1_q2",
             "type": "case_study",
             "text": "In which of the materials given in the above table, does light travel fastest?",
-            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "passage": "The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by, μ = sin i/sin r. Absolute refractive indices of some of the materials A, B, C and D are given in the following table:\n\nMedium A: 1.54 | Medium B: 1.33 | Medium C: 2.42 | Medium D: 1.65",
             "options": [
               "A",
               "B",
@@ -231,8 +339,8 @@
           {
             "id": "ch10_cs1_q3",
             "type": "case_study",
-            "text": "The speed of light in air is 3 × 10⁸ m/s and that in medium A is",
-            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "text": "The speed of light in air is 3 × 10⁸ m/s and that in medium A is 2.5 × 10⁸ m/s. The refractive index of A will be:",
+            "passage": "The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by, μ = sin i/sin r. Absolute refractive indices of some of the materials A, B, C and D are given in the following table:\n\nMedium A: 1.54 | Medium B: 1.33 | Medium C: 2.42 | Medium D: 1.65",
             "options": [
               "1.2",
               "0.5",
@@ -245,7 +353,7 @@
             "id": "ch10_cs1_q4",
             "type": "case_study",
             "text": "When light travels from air to glass:",
-            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "passage": "The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by, μ = sin i/sin r. Absolute refractive indices of some of the materials A, B, C and D are given in the following table:\n\nMedium A: 1.54 | Medium B: 1.33 | Medium C: 2.42 | Medium D: 1.65",
             "options": [
               "angle of incidence > angle of refraction",
               "angle of incidence < angle of refraction",
@@ -257,8 +365,8 @@
           {
             "id": "ch10_cs1_q7",
             "type": "case_study",
-            "text": "Find the refractive index of Q with respect to P.",
-            "passage": "3 The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by Snell's Law as . Absolute refractive indices of some of the materials A, B, C and D are given in the following table: | Medium | Refractive Index | | --- | --- | | A | 1.54 | | B | 1.33 | | C | 2.42 | | D | 1.65 |",
+            "text": "The refractive index of P with respect to Q is 2. Find the refractive index of Q with respect to P.",
+            "passage": "The refractive index of a medium with respect to vacuum is called the absolute refractive index of the medium. It is given by, μ = sin i/sin r. Absolute refractive indices of some of the materials A, B, C and D are given in the following table:\n\nMedium A: 1.54 | Medium B: 1.33 | Medium C: 2.42 | Medium D: 1.65",
             "options": [
               "0.5",
               "0.2",
@@ -496,10 +604,62 @@
             "correctOptionIndex": 0
           },
           {
+            "id": "ch11_cs_rainbow_q1",
+            "type": "case_study",
+            "text": "Formation of rainbow involves some natural phenomena which are in the correct order respectively:",
+            "passage": "One of nature's most splendid masterpieces is the rainbow. A rainbow is an excellent demonstration of the dispersion of light and one more piece of evidence that visible light is composed of a spectrum of wavelengths, each associated with a distinct colour. To view a rainbow, the sun must be at your back as you look at an approximately 40 degree angle above the ground into a region of the atmosphere with suspended droplets of water or even a light mist. Each individual droplet of water acts as a tiny prism that both disperses the light and reflects it back to your eye.",
+            "options": [
+              "Refraction, dispersion, internal reflection and refraction",
+              "Refraction, dispersion, internal reflection",
+              "Reflection, refraction, dispersion and refraction",
+              "Dispersion, reflection, refraction and internal reflection"
+            ],
+            "correctOptionIndex": 0
+          },
+          {
+            "id": "ch11_cs_rainbow_q2",
+            "type": "case_study",
+            "text": "During the formation of a rainbow the position of observer and sun is:",
+            "passage": "One of nature's most splendid masterpieces is the rainbow. A rainbow is an excellent demonstration of the dispersion of light and one more piece of evidence that visible light is composed of a spectrum of wavelengths, each associated with a distinct colour. To view a rainbow, the sun must be at your back as you look at an approximately 40 degree angle above the ground into a region of the atmosphere with suspended droplets of water or even a light mist. Each individual droplet of water acts as a tiny prism that both disperses the light and reflects it back to your eye.",
+            "options": [
+              "Observer behind sun",
+              "Sun behind the observer",
+              "Observer facing sun",
+              "At any position"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
+            "id": "ch11_cs_rainbow_q3",
+            "type": "case_study",
+            "text": "During the formation of rainbow, dispersion of sunlight is done by:",
+            "passage": "One of nature's most splendid masterpieces is the rainbow. A rainbow is an excellent demonstration of the dispersion of light and one more piece of evidence that visible light is composed of a spectrum of wavelengths, each associated with a distinct colour. To view a rainbow, the sun must be at your back as you look at an approximately 40 degree angle above the ground into a region of the atmosphere with suspended droplets of water or even a light mist. Each individual droplet of water acts as a tiny prism that both disperses the light and reflects it back to your eye.",
+            "options": [
+              "Tiny air molecules",
+              "Dust particles of atmosphere",
+              "Tiny droplets of rain water suspended in air",
+              "Air and water"
+            ],
+            "correctOptionIndex": 2
+          },
+          {
+            "id": "ch11_cs_rainbow_q4",
+            "type": "case_study",
+            "text": "The dispersion of light into its components by prism is due to:",
+            "passage": "One of nature's most splendid masterpieces is the rainbow. A rainbow is an excellent demonstration of the dispersion of light and one more piece of evidence that visible light is composed of a spectrum of wavelengths, each associated with a distinct colour. To view a rainbow, the sun must be at your back as you look at an approximately 40 degree angle above the ground into a region of the atmosphere with suspended droplets of water or even a light mist. Each individual droplet of water acts as a tiny prism that both disperses the light and reflects it back to your eye.",
+            "options": [
+              "Each component gets deviated by the same angle by refraction",
+              "Each component gets deviated by a different angle by refraction",
+              "Reflection of each component light by different angle",
+              "Reflection of each component light by same angle"
+            ],
+            "correctOptionIndex": 1
+          },
+          {
             "id": "ch11_cs1_q1",
             "type": "case_study",
             "text": "For which colour the angle of deviation is minimum?",
-            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "passage": "When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
             "options": [
               "Red",
               "Blue",
@@ -512,7 +672,7 @@
             "id": "ch11_cs1_q2",
             "type": "case_study",
             "text": "When a white light falls on a prism, the ray at its surface suffers:",
-            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "passage": "When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
             "options": [
               "Refraction only",
               "dispersion only",
@@ -525,7 +685,7 @@
             "id": "ch11_cs1_q3",
             "type": "case_study",
             "text": "In nature, dispersion of light is happening in:",
-            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "passage": "When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
             "options": [
               "Blue colour of sky",
               "Formation of rainbow",
@@ -538,7 +698,7 @@
             "id": "ch11_cs1_q4",
             "type": "case_study",
             "text": "The cause of dispersion of light is:",
-            "passage": "2 When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
+            "passage": "When a ray of light incident on a prism it will split in seven colours that is called dispersion of light. A prism is a transparent refracting body bounded by plane faces which are inclined to each other at a particular angle called angle of prism. When a ray of light passes through a prism, it suffers refraction twice and hence the ray deviates through a certain angle from its original path. The angle between the incident ray and emergent ray is called angle of deviation.",
             "options": [
               "All colours of light travel with the speed more than the speed of light",
               "All colours have different angle of deviation",
@@ -806,7 +966,7 @@
             "id": "ch12_cs1_q1",
             "type": "case_study",
             "text": "Which is a better conductor of electric current?",
-            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "passage": "Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions.\n\nSilver: 1.60 × 10⁻⁸ Ωm | Copper: 1.62 × 10⁻⁸ Ωm | Tungsten: 5.20 × 10⁻⁸ Ωm | Mercury: 94.0 × 10⁻⁸ Ωm | Iron: 10.0 × 10⁻⁸ Ωm | Nichrome: 100 × 10⁻⁸ Ωm",
             "options": [
               "Silver",
               "Copper",
@@ -820,7 +980,7 @@
             "id": "ch12_cs1_q2",
             "type": "case_study",
             "text": "Which element will be used for electrical transmission lines?",
-            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "passage": "Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions.\n\nSilver: 1.60 × 10⁻⁸ Ωm | Copper: 1.62 × 10⁻⁸ Ωm | Tungsten: 5.20 × 10⁻⁸ Ωm | Mercury: 94.0 × 10⁻⁸ Ωm | Iron: 10.0 × 10⁻⁸ Ωm | Nichrome: 100 × 10⁻⁸ Ωm",
             "options": [
               "Iron",
               "Copper",
@@ -834,7 +994,7 @@
             "id": "ch12_cs1_q3",
             "type": "case_study",
             "text": "Nichrome is used in the heating elements of electric heating devices because:",
-            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "passage": "Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions.\n\nSilver: 1.60 × 10⁻⁸ Ωm | Copper: 1.62 × 10⁻⁸ Ωm | Tungsten: 5.20 × 10⁻⁸ Ωm | Mercury: 94.0 × 10⁻⁸ Ωm | Iron: 10.0 × 10⁻⁸ Ωm | Nichrome: 100 × 10⁻⁸ Ωm",
             "options": [
               "It has high resistivity",
               "It does not oxidise readily at high temperature",
@@ -848,7 +1008,7 @@
             "id": "ch12_cs1_q4",
             "type": "case_study",
             "text": "Series arrangement is not used for domestic circuits because:",
-            "passage": ": Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions. | Material | Resistivity at 20°C | | --- | --- | | Silver | 1.60 × 10⁻⁸ Ωm | | Copper | 1.62 × 10⁻⁸ Ωm | | Tungsten | 5.20 × 10⁻⁸ Ωm | | Mercury | 94.0 × 10⁻⁸ Ωm | | Iron | 10.0 × 10⁻⁸ Ωm | | Nichrome | 100 × 10⁻⁸ Ωm |",
+            "passage": "Electrical resistivities of some substances at 20°C are given in the table. Based on the info in the table, answer the given questions.\n\nSilver: 1.60 × 10⁻⁸ Ωm | Copper: 1.62 × 10⁻⁸ Ωm | Tungsten: 5.20 × 10⁻⁸ Ωm | Mercury: 94.0 × 10⁻⁸ Ωm | Iron: 10.0 × 10⁻⁸ Ωm | Nichrome: 100 × 10⁻⁸ Ωm",
             "options": [
               "Current drawn is less",
               "Current drawn is more",
@@ -1240,7 +1400,7 @@
             "id": "ch1_cs1_q1",
             "type": "case_study",
             "text": "When hydrogen sulphide gas is passed through a blue solution of copper sulphate, a black precipitate of copper sulphide is obtained, and the sulphuric acid so formed remains in the solution. The reaction is an example of a:",
-            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "passage": "Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
             "options": [
               "combination reaction",
               "displacement reaction",
@@ -1253,7 +1413,7 @@
             "id": "ch1_cs1_q15",
             "type": "case_study",
             "text": "Identify A in the following reaction: AlCl3 (aq) + 3NH4OH (aq) → A + 3NH4Cl (aq)",
-            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "passage": "Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
             "options": [
               "Al(OH)3",
               "Al2O3",
@@ -1266,7 +1426,7 @@
             "id": "ch1_cs1_q16",
             "type": "case_study",
             "text": "Consider the following reaction: BaCl2 + Na2SO4 → BaSO4 + 2NaCl. Which of the following is true about the precipitate formed in this reaction?",
-            "passage": "2 Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
+            "passage": "Those reactions in which two compounds react by an exchange of ions to form two new compounds are called double displacement reactions. A double displacement reaction usually occurs in solution and one of the products, being insoluble, precipitate out (separates as a solid). Any reaction in which an insoluble solid (called precipitate) is formed that separates from the solution is called a precipitation reaction. The reaction in which acid or acidic oxide reacts with base or basic oxide to form salt and water is called neutralisation reaction. For example: 2NaOH + H2SO4 → Na2SO4 + 2H2O.",
             "options": [
               "A yellow precipitate of BaSO4 is formed.",
               "A white precipitate of BaSO4 is formed.",
@@ -1479,7 +1639,7 @@
             "id": "ch2_cs1_q2",
             "type": "case_study",
             "text": "Which of the following does not form an acidic salt?",
-            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "passage": "Salt of a strong acid and strong base is neutral with a pH value of 7. Common salt is formed by a combination of hydrochloric acid and sodium hydroxide solution. This is the salt that is used in food. Some salt is called rock salt which was formed when seas of bygone ages dried up. The common salt thus obtained is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, and bleaching powder.",
             "options": [
               "Phosphoric acid",
               "Carbonic acid",
@@ -1492,7 +1652,7 @@
             "id": "ch2_cs1_q3",
             "type": "case_study",
             "text": "Which of the following salts has no water of crystallization?",
-            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "passage": "Salt of a strong acid and strong base is neutral with a pH value of 7. Common salt is formed by a combination of hydrochloric acid and sodium hydroxide solution. This is the salt that is used in food. Some salt is called rock salt which was formed when seas of bygone ages dried up. The common salt thus obtained is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, and bleaching powder.",
             "options": [
               "Copper sulphate",
               "Washing soda",
@@ -1505,12 +1665,12 @@
             "id": "ch2_cs1_q4",
             "type": "case_study",
             "text": "The formula of baking soda is:",
-            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "passage": "Salt of a strong acid and strong base is neutral with a pH value of 7. Common salt is formed by a combination of hydrochloric acid and sodium hydroxide solution. This is the salt that is used in food. Some salt is called rock salt which was formed when seas of bygone ages dried up. The common salt thus obtained is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, and bleaching powder.",
             "options": [
-              "(b)",
-              "—",
-              "(d)",
-              "—"
+              "Na2CO3",
+              "Na2SO4",
+              "NaHCO3",
+              "NaOH"
             ],
             "correctOptionIndex": 2
           },
@@ -1518,12 +1678,12 @@
             "id": "ch2_cs1_q5",
             "type": "case_study",
             "text": "Which of the following is treated with chlorine to obtain bleaching powder?",
-            "passage": "3 Salt of a strong acid and strong base is neutral with a pH value of",
+            "passage": "Salt of a strong acid and strong base is neutral with a pH value of 7. Common salt is formed by a combination of hydrochloric acid and sodium hydroxide solution. This is the salt that is used in food. Some salt is called rock salt which was formed when seas of bygone ages dried up. The common salt thus obtained is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, and bleaching powder.",
             "options": [
-              "(b)",
-              "—",
-              "(d)",
-              "—"
+              "NaOH",
+              "Ca(OH)2",
+              "CaO",
+              "Na2CO3"
             ],
             "correctOptionIndex": 1
           }
@@ -1950,7 +2110,7 @@
             "id": "ch3_cs1_q2",
             "type": "case_study",
             "text": "Which of the following represents the correct order of reactivity for the given metals?",
-            "passage": "1 in your original text). On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be are active metal. On the other hand, if a meal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
+            "passage": "On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be a reactive metal. On the other hand, if a metal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
             "options": [
               "Na > Mg > Al > Cu",
               "Mg > Na > Al > Cu",
@@ -1962,13 +2122,13 @@
           {
             "id": "ch3_cs1_q3",
             "type": "case_study",
-            "text": "Hydrogen gas is not evolved when a metal reacts with nitric aci",
-            "passage": "1 in your original text). On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be are active metal. On the other hand, if a meal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
+            "text": "Hydrogen gas is not evolved when a metal reacts with nitric acid because HNO3 is a strong oxidising agent. Which two metals react with very dilute HNO3 to evolve H2 gas?",
+            "passage": "On the basis of reactivity of different metals with oxygen, water and acids as well as displacement reactions, the metals have been arranged in the decreasing order of their reactivities. This arrangement is known as activity series or reactivity series of metals. The basis of reactivity is the tendency of metals to lose electrons. If a metal can lose electrons easily to form positive ions, it will react readily with other substances. Therefore, it will be a reactive metal. On the other hand, if a metal loses electrons less rapidly to form a positive ion, it will react slowly with other substances. Therefore, such a metal will be less reactive.",
             "options": [
-              "Pb, Cu (b) Na, K (c) Mg, Mn (d) Al, Zn",
-              "—",
-              "—",
-              "It is because HNO3 is a strong oxidising agent. It oxidises the H2 produced to water and itself gets reduced to any of the nitrogen oxides (N2O, NO, NO2). But ___________ and ___________ react with very dilute HNO3 to evolve H2 gas."
+              "Pb, Cu",
+              "Na, K",
+              "Mg, Mn",
+              "Al, Zn"
             ],
             "correctOptionIndex": 2
           }
